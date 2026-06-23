@@ -1,0 +1,19 @@
+{
+    "name":  "world-cup-2026-tracker",
+    "installedAt":  1780031862235,
+    "source":  "userImport",
+    "version":  "6.0",
+    "updatedAt":  1781366064877,
+    "verifiedScore":  "100/100",
+    "verifiedAt":  "2026-06-13T03:38:00+08:00",
+    "metrics":  {
+                    "teamsWithCoach":  48,
+                    "injuryEntries":  48,
+                    "rules":  9,
+                    "stadiumsVerified":  16,
+                    "pythonScriptsPassed":  4,
+                    "multiFactorDimensions":  12,
+                    "venueDBEntries":  16,
+                    "predictionEngineLines":  2412
+                }
+}

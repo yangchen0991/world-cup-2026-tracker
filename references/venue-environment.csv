@@ -1,0 +1,17 @@
+venue_name,city,country,altitude_m,is_indoor,pitch_type,avg_temp_c_jun,avg_temp_c_jul,humidity_pct,rain_prob,wind_kmh,timezone,lat,lon,notes
+Estadio Azteca,Mexico City,Mexico,2250,0,natural,18,17,65,55,10,UTC-6,19.303,-99.150,高海拔+雷暴风险，最大环境修正
+Estadio BBVA,Monterrey,Mexico,537,0,natural,29,30,60,20,12,UTC-6,25.669,-100.291,高温干燥
+Estadio Akron,Guadalajara,Mexico,1566,0,natural,26,25,55,45,8,UTC-6,20.682,-103.463,中高海拔
+MetLife Stadium,New York NJ,USA,2,0,natural,26,28,65,35,14,UTC-4,40.814,-74.074,OPEN;温和夏季;决赛场馆
+SoFi Stadium,Los Angeles,USA,38,0,natural,23,25,55,3,10,UTC-7,33.953,-118.339,干燥;几乎无雨
+AT&T Stadium,Arlington,USA,183,1,artificial,33,35,50,20,16,UTC-5,32.748,-97.093,可闭顶;极端高温(室外);闭顶后修正回1.0
+Mercedes-Benz Stadium,Atlanta,USA,320,1,artificial,30,32,70,40,11,UTC-4,33.755,-84.401,可闭顶;高湿(室外)
+NRG Stadium,Houston,USA,13,1,artificial,33,34,75,35,13,UTC-5,29.685,-95.411,可闭顶;极端高温+高湿
+Levi's Stadium,San Francisco,USA,7,0,natural,22,23,55,5,14,UTC-7,37.403,-121.970,温和;几乎无雨
+Gillette Stadium,Boston,USA,43,0,natural,23,26,60,30,16,UTC-4,42.091,-71.265,温和;偶有雷暴
+Lumen Field,Seattle,USA,5,0,artificial,19,21,55,20,12,UTC-7,47.595,-122.332,凉爽;人工草
+Hard Rock Stadium,Miami,USA,2,0,natural,31,32,75,45,14,UTC-4,25.958,-80.239,OPEN;极端高温+高湿
+Lincoln Financial Field,Philadelphia,USA,12,0,natural,26,28,60,30,14,UTC-4,39.901,-75.168,温和;偶有雷暴
+Arrowhead Stadium,Kansas City,USA,277,0,natural,28,31,65,35,16,UTC-5,39.049,-94.484,中高温;雷暴风险
+BC Place,Vancouver,Canada,2,1,artificial,19,21,55,25,12,UTC-7,49.277,-123.112,可闭顶;温和
+BMO Field,Toronto,Canada,76,0,natural,23,26,55,25,14,UTC-4,43.633,-79.419,温和;湖风影响

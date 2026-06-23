@@ -1,0 +1,27 @@
+# 运行时状态（敏感/动态生成，不上传）
+.workbuddy/prediction_state.json
+.workbuddy/calibration_analysis.json
+.workbuddy/memory/
+.workbuddy/screenshots/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 系统文件
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 临时输出
+outputs/*.html

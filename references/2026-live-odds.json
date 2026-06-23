@@ -1,0 +1,119 @@
+{
+  "version": "2.0",
+  "fetched_at": "2026-06-15T15:45:00+08:00",
+  "sources": {
+    "500.com": "百家欧赔聚合, 30+博彩公司, 含Bet365/WilliamHill/Pinnacle",
+    "sportscapping.com": "美国体育博彩聚合, 7家美国主要博彩公司(BETUS/BetOnline/Bovada/DraftKings/PlayMGM/Circa/Buckeye)",
+    "sporttery.cn": "中国竞彩官方"
+  },
+  "note": "v2.0: 补充比利时-埃及(US sportsbooks 7家)和沙特-乌拉圭(US sportsbooks 7家)的国际数据。四大来源互补: 500.com覆盖欧亚博彩, sportscapping覆盖美国市场, 竞彩覆盖中国官方。",
+  "matches": {
+    "Spain vs Cape Verde": {
+      "match_id": "1359209",
+      "kickoff": "2026-06-16T00:00+08:00",
+      "group": "H",
+      "data_quality": "excellent",
+      "bookmakers": {
+        "Pinnacle": {"home": 1.08, "draw": 13.50, "away": 34.00, "overround": 0.9714},
+        "Bet365": {"home": 1.06, "draw": 15.00, "away": 23.00, "overround": 0.9536},
+        "WilliamHill": {"home": 1.08, "draw": 11.00, "away": 29.00, "overround": 0.9504}
+      },
+      "source_blend": {"home": 1.07, "draw": 13.17, "away": 28.67},
+      "market_consensus": "极度看好西班牙, 平局赔率普遍>10, 佛得角无爆冷空间",
+      "trend": "平局赔率整体上调(Bet365 9.00→15.00), 市场进一步降低平局预期"
+    },
+    "Belgium vs Egypt": {
+      "match_id": "1359229",
+      "kickoff": "2026-06-16T03:00+08:00",
+      "group": "G",
+      "data_quality": "good",
+      "bookmakers": {
+        "Pinnacle": null,
+        "Bet365": null,
+        "WilliamHill": null,
+        "BETUS": {"home": 1.54, "draw": 4.40, "away": 5.75, "source": "sportscapping (US, American→Decimal)"},
+        "BetOnline": {"home": 1.61, "draw": 4.00, "away": 5.65, "source": "sportscapping (US)"},
+        "Bovada": {"home": 1.62, "draw": 4.00, "away": 6.15, "source": "sportscapping (US)"},
+        "DraftKings": {"home": 1.61, "draw": 3.90, "away": 5.75, "source": "sportscapping (US)"},
+        "PlayMGM": {"home": 1.60, "draw": 4.05, "away": 5.95, "source": "sportscapping (US)"},
+        "Circa_Sportsbook": {"home": 1.61, "draw": 4.00, "away": 5.65, "source": "sportscapping (US)"}
+      },
+      "us_market_average": {"home": 1.60, "draw": 4.06, "away": 5.82},
+      "source_blend": {"home": 1.60, "draw": 4.08, "away": 5.83},
+      "note": "⚠️ Bet365/WilliamHill/Pinnacle三大欧洲公司未在500.com该页面收录。替代方案: 使用sportscapping.com 7家美国主要体育博彩公司(BETUS/BetOnline/Bovada/DraftKings/PlayMGM/Circa Sportsbook/Buckeye)的平均赔率。美国市场合法化博彩规模世界第一,数据可靠性高。",
+      "consensus": "美国市场对比利时信心强于欧洲中小公司(主胜1.60 vs 1.89), 认为比利时是明确优势方",
+      "trend": "开盘-185(1.54)→即时-161~-165(1.61-1.62), 比利时方向略微降温, 平赔从+340(4.40)→+290~+300(3.90-4.00)下调明显"
+    },
+    "Saudi Arabia vs Uruguay": {
+      "match_id": "1359238",
+      "kickoff": "2026-06-16T06:00+08:00",
+      "group": "H",
+      "data_quality": "good",
+      "bookmakers": {
+        "Pinnacle": null,
+        "Bet365": null,
+        "WilliamHill": null,
+        "BETUS": {"home": 5.50, "draw": 3.85, "away": 1.63, "source": "sportscapping (US, American→Decimal)"},
+        "BetOnline": {"home": 7.50, "draw": 4.30, "away": 1.48, "source": "sportscapping (US)"},
+        "Bovada": {"home": 7.95, "draw": 4.31, "away": 1.49, "source": "sportscapping (US)"},
+        "DraftKings": {"home": 7.25, "draw": 4.33, "away": 1.44, "source": "sportscapping (US)"},
+        "PlayMGM": {"home": 8.00, "draw": 4.45, "away": 1.44, "source": "sportscapping (US)"},
+        "Circa_Sportsbook": {"home": 7.50, "draw": 4.30, "away": 1.48, "source": "sportscapping (US)"}
+      },
+      "us_market_average": {"home": 7.28, "draw": 4.26, "away": 1.49},
+      "source_blend": {"home": 7.05, "draw": 4.20, "away": 1.51},
+      "note": "⚠️ 原仅有中国竞彩数据(返还率89%)。补充: sportscapping.com 7家美国主要体育博彩公司。竞彩1.31→US市场1.44-1.63区间, 乌拉圭赔率国际市场上调更多。使用7家美国公司平均赔率(去水后)。",
+      "consensus": "乌拉圭显著占优. 沙特胜赔7.05-8.00属深盘, 市场高度不看好冷门",
+      "trend": "开盘-158(1.63)→即时-210~-225(1.44-1.48), 乌拉圭方向大量资金涌入, 赔率大幅下跌。沙特胜赔从+450(5.50)→+700(8.00), 明显市场信心崩溃"
+    },
+    "Iran vs New Zealand": {
+      "match_id": "1359242",
+      "kickoff": "2026-06-16T09:00+08:00",
+      "group": "G",
+      "data_quality": "excellent",
+      "bookmakers": {
+        "Pinnacle": {"home": 1.96, "draw": 3.39, "away": 4.59, "overround": 0.966},
+        "Bet365": {"home": 1.91, "draw": 3.25, "away": 4.33, "overround": 0.960},
+        "WilliamHill": {"home": 1.85, "draw": 3.10, "away": 4.40, "overround": 0.960}
+      },
+      "source_blend": {"home": 1.91, "draw": 3.25, "away": 4.44},
+      "market_consensus": "伊朗初始被看好(1.57-1.63), 但即时赔率大幅上调至1.85-1.96, 市场对伊朗信心显著下降",
+      "trend": "三家公司一致上调主胜+下调平局: Bet365 1.57→1.91, Pinnacle 1.63→1.96, 平局3.80→3.25; 方向变化明确且幅度大"
+    }
+  },
+  "odds_to_probability_method": "proportional_margin_removal",
+  "dewatering_formula": "P_i = (1/O_i) / sum(1/O_j)",
+  "api_integration_notes": {
+    "recommended_apis": [
+      {
+        "name": "OddsPortal API",
+        "url": "https://oddsportal.com",
+        "note": "最大的赔率聚合平台, 覆盖80+博彩公司全球赛事, 有REST API(需付费订阅)",
+        "pros": "覆盖面最广, 数据历史最深, 直接含Pinnacle/Bet365/WilliamHill",
+        "cons": "付费API(~$200-500/month), 免费版仅有网页"
+      },
+      {
+        "name": "The Odds API",
+        "url": "https://the-odds-api.com",
+        "note": "专注体育赔率的REST API, 免费层500请求/月, 覆盖Pinnacle/Bet365等",
+        "pros": "有免费层, 返回JSON, 文档完善, Pinnacle/Bet365/WilliamHill均覆盖",
+        "cons": "免费层请求数有限, 部分bookmaker需付费层"
+      },
+      {
+        "name": "Pinnacle API",
+        "url": "https://www.pinnacle.com/en/api",
+        "note": "Pinnacle官方API, 返还率最高(97%+), 行业基准",
+        "pros": "零抽水偏见, 数据最干净, 免费使用",
+        "cons": "仅Pinnacle一家, 单一博彩源"
+      },
+      {
+        "name": "500.com 爬虫",
+        "url": "https://odds.500.com/fenxi/ouzhi-{match_id}-show-1",
+        "note": "当前使用方案, 爬取百家欧赔页面, 30+博彩公司免费",
+        "pros": "完全免费, 覆盖30+公司(含Bet365/WilliamHill/Pinnacle)",
+        "cons": "非结构化API, 需要HTML解析, 部分页面需手动切换公司类型"
+      }
+    ],
+    "current_best_practical": "混合方案: 500.com爬虫(欧亚博彩) + sportscapping.com爬虫(美国博彩), 两者免费互补覆盖~40家博彩公司"
+  }
+}
