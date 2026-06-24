@@ -164,6 +164,177 @@ def pick_winner(m):
     return max(probs, key=probs.get)
 
 
+# ===================================================================
+# v7.1 新增: ECE / RPS / Brier分解 评估指标
+# ===================================================================
+
+def ece_score(predictions, outcomes, n_bins=10):
+    """
+    Expected Calibration Error (期望校准误差)
+    
+    将预测按置信度分箱, 在每个箱内比较预测概率与实际频率的差值。
+    ECE越低越好 (0 = 完美校准)。
+    
+    Args:
+        predictions: List of (P_home, P_draw, P_away) tuples
+        outcomes: List of "home"/"draw"/"away" strings
+        n_bins: 分箱数 (默认10)
+    
+    Returns:
+        (ece, bins_detail): 总ECE和逐箱详情
+    """
+    if len(predictions) < n_bins:
+        n_bins = max(2, len(predictions) // 2)
+    
+    # 为每个预测的每个结果类别分配箱
+    bins = [[] for _ in range(n_bins)]
+    
+    for (ph, pd, pa), outcome in zip(predictions, outcomes):
+        for prob, label in [(ph, "home"), (pd, "draw"), (pa, "away")]:
+            bin_idx = min(int(prob * n_bins), n_bins - 1)
+            bins[bin_idx].append((prob, 1.0 if outcome == label else 0.0))
+    
+    ece = 0.0
+    n_total = len(predictions) * 3  # 3 classes per prediction
+    bins_detail = []
+    
+    for i, bin_data in enumerate(bins):
+        if not bin_data:
+            bins_detail.append({"bin": i, "count": 0, "avg_prob": 0, "avg_outcome": 0, "diff": 0})
+            continue
+        avg_prob = statistics.mean(p[0] for p in bin_data)
+        avg_outcome = statistics.mean(p[1] for p in bin_data)
+        diff = abs(avg_prob - avg_outcome)
+        ece += (len(bin_data) / n_total) * diff
+        bins_detail.append({
+            "bin": i, "count": len(bin_data),
+            "avg_prob": round(avg_prob, 4),
+            "avg_outcome": round(avg_outcome, 4),
+            "diff": round(diff, 4)
+        })
+    
+    return round(ece, 4), bins_detail
+
+
+def rps_score(pred_h, pred_d, pred_a, actual_result):
+    """
+    Ranked Probability Score (有序概率得分)
+    
+    RPS是Brier Score对有序分类结果的推广。对于足球(胜>平>负),
+    RPS比Brier更精细——当预测"客胜60%但结果是主胜"时,
+    RPS惩罚更重(因为跨了平局), Brier则只看单一类别。
+    
+    Args:
+        pred_h, pred_d, pred_a: 预测的主胜/平局/客胜概率
+        actual_result: "home" / "draw" / "away"
+    
+    Returns:
+        rps: 0(完美) ~ 1(最差)
+    """
+    # 累积预测概率
+    # 顺序: 客胜 → 平局 → 主胜 (按"优劣"升序, 但世界杯没有统一优劣标准
+    #        这里采用: 主胜 → 平局 → 客胜, 按主场视角)
+    # 实际更常用: 按预测方的降序排列
+    
+    if actual_result == "home":
+        obs_cum = [1.0, 1.0, 1.0]  # 主胜: 所有累积都是1
+    elif actual_result == "draw":
+        obs_cum = [0.0, 1.0, 1.0]  # 平局: 主胜=0, 主胜+平局=1
+    else:  # away
+        obs_cum = [0.0, 0.0, 1.0]  # 客胜: 只有全累积=1
+    
+    pred_cum = [pred_h, pred_h + pred_d, 1.0]
+    
+    # RPS = (1/(K-1)) * sum((pred_cum - obs_cum)^2)
+    # K=3 (三分类), K-1=2
+    rps = sum((pc - oc) ** 2 for pc, oc in zip(pred_cum, obs_cum)) / 2.0
+    return rps
+
+
+def brier_decomposition(predictions, outcomes):
+    """
+    Brier Score 分解为: 可靠性(Reliability) - 分辨度(Resolution) + 不确定性(Uncertainty)
+    
+    Brier = REL - RES + UNC
+    
+    其中:
+    - REL (Reliability): 预测概率与实际频率的校准误差 (越小越好, 0=完美)
+    - RES (Resolution): 模型区分不同结果的能力 (越大越好)
+    - UNC (Uncertainty): 数据本身的不可消除不确定性 (基线)
+    
+    Returns:
+        dict with keys: brier, reliability, resolution, uncertainty
+    """
+    n = len(predictions)
+    
+    # 总体平均概率
+    avg_h = statistics.mean(p[0] for p in predictions)
+    avg_d = statistics.mean(p[1] for p in predictions)
+    avg_a = statistics.mean(p[2] for p in predictions)
+    
+    # UNC: 实际结果的方差
+    n_home = sum(1 for o in outcomes if o == "home")
+    n_draw = sum(1 for o in outcomes if o == "draw")
+    n_away = sum(1 for o in outcomes if o == "away")
+    
+    unc = (n_home / n) * (1 - n_home / n) + \
+          (n_draw / n) * (1 - n_draw / n) + \
+          (n_away / n) * (1 - n_away / n)
+    
+    # 实际上标准Brier分解需要按预测概率分箱
+    # 这里使用简化版本: 基于分箱的可靠性分解
+    # 使用5个等宽箱
+    
+    n_bins = min(5, n)
+    bins_h = [[] for _ in range(n_bins)]
+    bins_d = [[] for _ in range(n_bins)]
+    bins_a = [[] for _ in range(n_bins)]
+    
+    for (ph, pd, pa), outcome in zip(predictions, outcomes):
+        for bins_list, prob, label in [
+            (bins_h, ph, "home"),
+            (bins_d, pd, "draw"),
+            (bins_a, pa, "away")
+        ]:
+            bin_idx = min(int(prob * n_bins), n_bins - 1)
+            bins_list[bin_idx].append((prob, 1.0 if outcome == label else 0.0))
+    
+    # 可靠性 (Reliability): 每个箱内预测vs实际的偏差
+    rel = 0.0
+    for bins_list in [bins_h, bins_d, bins_a]:
+        for bin_data in bins_list:
+            if len(bin_data) < 2:
+                continue
+            avg_p = statistics.mean(p[0] for p in bin_data)
+            avg_o = statistics.mean(p[1] for p in bin_data)
+            rel += (len(bin_data) / (n * 3)) * (avg_p - avg_o) ** 2
+    
+    # 分辨度 (Resolution): 每个箱偏离总体均值的程度
+    res = 0.0
+    for bins_list, avg_all in [(bins_h, avg_h), (bins_d, avg_d), (bins_a, avg_a)]:
+        for bin_data in bins_list:
+            if len(bin_data) < 2:
+                continue
+            avg_p = statistics.mean(p[0] for p in bin_data)
+            res += (len(bin_data) / (n * 3)) * (avg_p - avg_all) ** 2
+    
+    # 计算Brier
+    briers = [brier_score(ph, pd, pa, o) for (ph, pd, pa), o in zip(predictions, outcomes)]
+    avg_brier = statistics.mean(briers)
+    
+    return {
+        "brier": round(avg_brier, 4),
+        "reliability": round(rel, 4),
+        "resolution": round(res, 4),
+        "uncertainty": round(unc, 4),
+        "interpretation": (
+            f"Brier={avg_brier:.4f} = REL({rel:.4f}) - RES({res:.4f}) + UNC({unc:.4f})\n"
+            f"  可靠性(REL): {'良好' if rel < 0.02 else ('一般' if rel < 0.05 else '差')} — {'预测概率接近实际频率' if rel < 0.02 else '预测概率与实际频率有偏差'}\n"
+            f"  分辨度(RES): {'良好' if res > 0.02 else ('一般' if res > 0.005 else '差')} — {'模型能区分不同结果' if res > 0.02 else '模型区分能力弱'}"
+        )
+    }
+
+
 print("=" * 80)
 print("2026世界杯预测引擎 — 12场赛后校准分析")
 print("=" * 80)
@@ -374,10 +545,53 @@ print(f"""
   E. 博彩接入优先级: 尽快接入实时赔率(当前仅1/12场有Pinnacle)
 """)
 
+# ---- v7.1 新增: ECE校准误差分析 ----
+print(f"\n{'='*80}")
+print("v7.1 概率校准分析 (ECE / RPS / Brier分解)")
+print(f"{'='*80}")
+
+# 准备数据
+all_preds = [(m["final_h"], m["final_d"], m["final_a"]) for m in MATCHES]
+all_outcomes = [m["result"] for m in MATCHES]
+
+# ECE
+ece, ece_bins = ece_score(all_preds, all_outcomes)
+print(f"\n📊 Expected Calibration Error (ECE): {ece:.4f}")
+print(f"   (0=完美校准, 越低越好)")
+print(f"\n   分箱详情 (10-bin):")
+print(f"   {'Bin':<6} {'样本数':<8} {'预测均值':<10} {'实际频率':<10} {'偏差':<10}")
+print(f"   {'-'*50}")
+for b in ece_bins:
+    if b["count"] > 0:
+        print(f"   [{b['bin']*10:>2}-{(b['bin']+1)*10:>3}]%  {b['count']:<8} {b['avg_prob']:<10.4f} {b['avg_outcome']:<10.4f} {b['diff']:<10.4f}")
+
+# RPS
+rps_values = [rps_score(m["final_h"], m["final_d"], m["final_a"], m["result"]) for m in MATCHES]
+avg_rps = statistics.mean(rps_values)
+print(f"\n📊 Ranked Probability Score (RPS): {avg_rps:.4f}")
+print(f"   (0=完美, 1=最差, 均匀预测基线≈0.222)")
+print(f"   最佳预测: {min(rps_values):.4f} | 最差预测: {max(rps_values):.4f}")
+# RPS按结果类型分解
+rps_by_type = {"home": [], "draw": [], "away": []}
+for m, rps_v in zip(MATCHES, rps_values):
+    rps_by_type[m["result"]].append(rps_v)
+print(f"   主胜场次平均RPS: {statistics.mean(rps_by_type['home']):.4f}" if rps_by_type["home"] else "   主胜场次: N/A")
+print(f"   平局场次平均RPS: {statistics.mean(rps_by_type['draw']):.4f}" if rps_by_type["draw"] else "   平局场次: N/A")
+print(f"   客胜场次平均RPS: {statistics.mean(rps_by_type['away']):.4f}" if rps_by_type["away"] else "   客胜场次: N/A")
+
+# Brier分解
+decomp = brier_decomposition(all_preds, all_outcomes)
+print(f"\n📊 Brier分解:")
+print(f"   Brier: {decomp['brier']:.4f}")
+print(f"   可靠性(REL): {decomp['reliability']:.4f} (越小越好)")
+print(f"   分辨度(RES): {decomp['resolution']:.4f} (越大越好)")
+print(f"   不确定性(UNC): {decomp['uncertainty']:.4f} (数据基线)")
+print(f"\n   {decomp['interpretation']}")
+
 # ---- 输出JSON校准参数 ----
 calibration = {
-    "version": "5.1.0-calibration",
-    "analyzed_at": "2026-06-15T15:00:00",
+    "version": "7.1.0-calibration",
+    "analyzed_at": "2026-06-23T16:30:00",
     "sample_size": 12,
     "results": {
         "home_wins": results["home"], "draws": results["draw"], "away_wins": results["away"],
@@ -387,6 +601,15 @@ calibration = {
         "direction_accuracy": correct_rate,
         "avg_brier": avg_brier,
         "avg_log_loss": avg_log,
+        # v7.1 新增
+        "ece": ece,
+        "avg_rps": round(avg_rps, 4),
+        "brier_decomposition": decomp,
+        "rps_by_result": {
+            "home": round(statistics.mean(rps_by_type["home"]), 4) if rps_by_type["home"] else None,
+            "draw": round(statistics.mean(rps_by_type["draw"]), 4) if rps_by_type["draw"] else None,
+            "away": round(statistics.mean(rps_by_type["away"]), 4) if rps_by_type["away"] else None,
+        },
     },
     "draw_calibrator_update": {
         "prior_alpha": prior_draws,

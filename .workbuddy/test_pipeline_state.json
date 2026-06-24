@@ -1,0 +1,51 @@
+{
+  "version": "7.1.0",
+  "updated_at": "2026-06-23T16:33:46.080302",
+  "predictions": [
+    {
+      "match": "France vs Norway",
+      "match_id": "FRA-NOR",
+      "prediction": {
+        "home_win": 0.62,
+        "draw": 0.22,
+        "away_win": 0.16
+      },
+      "actual": {
+        "score": "4-1",
+        "result": "home",
+        "recorded_at": "2026-06-23T16:33:46.080101"
+      },
+      "elo_update": {
+        "home_team": "France",
+        "away_team": "Norway",
+        "home_elo_old": 1500.0,
+        "home_elo_new": 1526.0,
+        "home_elo_delta": 26.0,
+        "away_elo_old": 1500.0,
+        "away_elo_new": 1474.0,
+        "away_elo_delta": -26.0,
+        "k_factor": 51.96,
+        "goal_factor": 1.73,
+        "stage": "group"
+      },
+      "metrics": {
+        "brier": 0.2184,
+        "rps": 0.085
+      }
+    }
+  ],
+  "draw_calibrator": {
+    "prior_draws": 30.0,
+    "prior_non_draws": 70.0,
+    "alpha": 30.0,
+    "beta": 71.0,
+    "total_matches": 1,
+    "total_draws": 0,
+    "draw_rate": 0.297029702970297
+  },
+  "elo_tracker": {
+    "teams": 1500,
+    "France": 1526.0,
+    "Norway": 1474.0
+  }
+}

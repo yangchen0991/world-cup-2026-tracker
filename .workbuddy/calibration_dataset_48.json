@@ -1,0 +1,3022 @@
+[
+  {
+    "match_id": 1,
+    "home": "Mexico",
+    "away": "South Africa",
+    "score": "2-0",
+    "result": "home",
+    "matchday": 1,
+    "round": 1,
+    "group": "A",
+    "elo_gap": 357,
+    "venue": "home",
+    "prediction": {
+      "home_win": 0.5827,
+      "draw": 0.2681,
+      "away_win": 0.1492
+    },
+    "elo_pred": {
+      "h": 0.6291,
+      "d": 0.1761,
+      "a": 0.1947
+    },
+    "poisson_pred": {
+      "h": 0.6131,
+      "d": 0.2574,
+      "a": 0.1295
+    },
+    "top_scores": [
+      [
+        "1-0",
+        0.1676
+      ],
+      [
+        "2-0",
+        0.1413
+      ],
+      [
+        "1-1",
+        0.1043
+      ],
+      [
+        "0-0",
+        0.0994
+      ],
+      [
+        "2-1",
+        0.0879
+      ]
+    ],
+    "predicted_direction": "home",
+    "direction_correct": true,
+    "draw_detected": false,
+    "brier": 0.2683,
+    "rps": 0.0982,
+    "score_hit": true,
+    "score_rank": 2,
+    "odds_probs": {
+      "home_win": 0.2458,
+      "draw": 0.1233,
+      "away_win": 0.6309
+    },
+    "odds_brier": 0.982,
+    "odds_rps": 0.4834
+  },
+  {
+    "match_id": 2,
+    "home": "South Korea",
+    "away": "Czechia",
+    "score": "2-1",
+    "result": "home",
+    "matchday": 1,
+    "round": 1,
+    "group": "A",
+    "elo_gap": 53,
+    "venue": "neutral",
+    "prediction": {
+      "home_win": 0.3741,
+      "draw": 0.2908,
+      "away_win": 0.3352
+    },
+    "elo_pred": {
+      "h": 0.3712,
+      "d": 0.2911,
+      "a": 0.3377
+    },
+    "poisson_pred": {
+      "h": 0.355,
+      "d": 0.3312,
+      "a": 0.3138
+    },
+    "top_scores": [
+      [
+        "1-0",
+        0.1358
+      ],
+      [
+        "1-1",
+        0.135
+      ],
+      [
+        "0-0",
+        0.1261
+      ],
+      [
+        "0-1",
+        0.1253
+      ],
+      [
+        "2-0",
+        0.0731
+      ]
+    ],
+    "predicted_direction": "home",
+    "direction_correct": true,
+    "draw_detected": false,
+    "brier": 0.5887,
+    "rps": 0.252,
+    "score_hit": false,
+    "score_rank": null,
+    "odds_probs": null,
+    "odds_brier": null,
+    "odds_rps": null
+  },
+  {
+    "match_id": 3,
+    "home": "Canada",
+    "away": "Bosnia & Herzegovina",
+    "score": "1-1",
+    "result": "draw",
+    "matchday": 2,
+    "round": 1,
+    "group": "B",
+    "elo_gap": 225,
+    "venue": "home",
+    "prediction": {
+      "home_win": 0.5448,
+      "draw": 0.2722,
+      "away_win": 0.183
+    },
+    "elo_pred": {
+      "h": 0.5724,
+      "d": 0.2033,
+      "a": 0.2243
+    },
+    "poisson_pred": {
+      "h": 0.5595,
+      "d": 0.2788,
+      "a": 0.1617
+    },
+    "top_scores": [
+      [
+        "1-0",
+        0.1628
+      ],
+      [
+        "2-0",
+        0.1266
+      ],
+      [
+        "1-1",
+        0.1142
+      ],
+      [
+        "0-0",
+        0.1046
+      ],
+      [
+        "2-1",
+        0.0888
+      ]
+    ],
+    "predicted_direction": "home",
+    "direction_correct": false,
+    "draw_detected": true,
+    "brier": 0.86,
+    "rps": 0.1651,
+    "score_hit": true,
+    "score_rank": 3,
+    "odds_probs": {
+      "home_win": 0.3038,
+      "draw": 0.2761,
+      "away_win": 0.4201
+    },
+    "odds_brier": 0.7929,
+    "odds_rps": 0.1344
+  },
+  {
+    "match_id": 4,
+    "home": "United States",
+    "away": "Paraguay",
+    "score": "4-1",
+    "result": "home",
+    "matchday": 2,
+    "round": 1,
+    "group": "D",
+    "elo_gap": 86,
+    "venue": "home",
+    "prediction": {
+      "home_win": 0.44,
+      "draw": 0.2779,
+      "away_win": 0.282
+    },
+    "elo_pred": {
+      "h": 0.4382,
+      "d": 0.2628,
+      "a": 0.299
+    },
+    "poisson_pred": {
+      "h": 0.4241,
+      "d": 0.319,
+      "a": 0.2569
+    },
+    "top_scores": [
+      [
+        "1-0",
+        0.1465
+      ],
+      [
+        "1-1",
+        0.1313
+      ],
+      [
+        "0-0",
+        0.1182
+      ],
+      [
+        "0-1",
+        0.1059
+      ],
+      [
+        "2-0",
+        0.0908
+      ]
+    ],
+    "predicted_direction": "home",
+    "direction_correct": true,
+    "draw_detected": false,
+    "brier": 0.4704,
+    "rps": 0.1966,
+    "score_hit": false,
+    "score_rank": null,
+    "odds_probs": {
+      "home_win": 0.4543,
+      "draw": 0.2806,
+      "away_win": 0.265
+    },
+    "odds_brier": 0.4467,
+    "odds_rps": 0.184
+  },
+  {
+    "match_id": 5,
+    "home": "Haiti",
+    "away": "Scotland",
+    "score": "0-1",
+    "result": "away",
+    "matchday": 3,
+    "round": 1,
+    "group": "C",
+    "elo_gap": 95,
+    "venue": "neutral",
+    "prediction": {
+      "home_win": 0.3212,
+      "draw": 0.2877,
+      "away_win": 0.3912
+    },
+    "elo_pred": {
+      "h": 0.3278,
+      "d": 0.2839,
+      "a": 0.3884
+    },
+    "poisson_pred": {
+      "h": 0.2987,
+      "d": 0.3287,
+      "a": 0.3726
+    },
+    "top_scores": [
+      [
+        "0-1",
+        0.1387
+      ],
+      [
+        "1-1",
+        0.1344
+      ],
+      [
+        "0-0",
+        0.124
+      ],
+      [
+        "1-0",
+        0.1201
+      ],
+      [
+        "0-2",
+        0.0776
+      ]
+    ],
+    "predicted_direction": "away",
+    "direction_correct": true,
+    "draw_detected": false,
+    "brier": 0.5566,
+    "rps": 0.237,
+    "score_hit": true,
+    "score_rank": 1,
+    "odds_probs": {
+      "home_win": 0.1691,
+      "draw": 0.2671,
+      "away_win": 0.5638
+    },
+    "odds_brier": 0.2902,
+    "odds_rps": 0.1094
+  },
+  {
+    "match_id": 6,
+    "home": "Australia",
+    "away": "Turkey",
+    "score": "2-0",
+    "result": "home",
+    "matchday": 3,
+    "round": 1,
+    "group": "D",
+    "elo_gap": 106,
+    "venue": "neutral",
+    "prediction": {
+      "home_win": 0.3095,
+      "draw": 0.3047,
+      "away_win": 0.3857
+    },
+    "elo_pred": {
+      "h": 0.3252,
+      "d": 0.282,
+      "a": 0.3929
+    },
+    "poisson_pred": {
+      "h": 0.2947,
+      "d": 0.3279,
+      "a": 0.3773
+    },
+    "top_scores": [
+      [
+        "0-1",
+        0.1395
+      ],
+      [
+        "1-1",
+        0.1342
+      ],
+      [
+        "0-0",
+        0.1234
+      ],
+      [
+        "1-0",
+        0.1188
+      ],
+      [
+        "0-2",
+        0.0788
+      ]
+    ],
+    "predicted_direction": "away",
+    "direction_correct": false,
+    "draw_detected": false,
+    "brier": 0.7184,
+    "rps": 0.3128,
+    "score_hit": false,
+    "score_rank": null,
+    "odds_probs": {
+      "home_win": 0.1775,
+      "draw": 0.2644,
+      "away_win": 0.5581
+    },
+    "odds_brier": 1.0579,
+    "odds_rps": 0.494
+  },
+  {
+    "match_id": 7,
+    "home": "Brazil",
+    "away": "Morocco",
+    "score": "1-1",
+    "result": "draw",
+    "matchday": 3,
+    "round": 1,
+    "group": "C",
+    "elo_gap": 172,
+    "venue": "neutral",
+    "prediction": {
+      "home_win": 0.4122,
+      "draw": 0.2995,
+      "away_win": 0.2883
+    },
+    "elo_pred": {
+      "h": 0.4204,
+      "d": 0.2703,
+      "a": 0.3093
+    },
+    "poisson_pred": {
+      "h": 0.4058,
+      "d": 0.3229,
+      "a": 0.2714
+    },
+    "top_scores": [
+      [
+        "1-0",
+        0.1438
+      ],
+      [
+        "1-1",
+        0.1326
+      ],
+      [
+        "0-0",
+        0.1202
+      ],
+      [
+        "0-1",
+        0.1108
+      ],
+      [
+        "2-0",
+        0.0861
+      ]
+    ],
+    "predicted_direction": "home",
+    "direction_correct": false,
+    "draw_detected": true,
+    "brier": 0.7437,
+    "rps": 0.1265,
+    "score_hit": true,
+    "score_rank": 2,
+    "odds_probs": {
+      "home_win": 0.6598,
+      "draw": 0.2126,
+      "away_win": 0.1276
+    },
+    "odds_brier": 1.0716,
+    "odds_rps": 0.2258
+  },
+  {
+    "match_id": 8,
+    "home": "Qatar",
+    "away": "Switzerland",
+    "score": "1-1",
+    "result": "draw",
+    "matchday": 3,
+    "round": 1,
+    "group": "B",
+    "elo_gap": 347,
+    "venue": "neutral",
+    "prediction": {
+      "home_win": 0.2286,
+      "draw": 0.3009,
+      "away_win": 0.4706
+    },
+    "elo_pred": {
+      "h": 0.2666,
+      "d": 0.2382,
+      "a": 0.4953
+    },
+    "poisson_pred": {
+      "h": 0.2132,
+      "d": 0.3041,
+      "a": 0.4827
+    },
+    "top_scores": [
+      [
+        "0-1",
+        0.1542
+      ],
+      [
+        "1-1",
+        0.1253
+      ],
+      [
+        "0-0",
+        0.1121
+      ],
+      [
+        "0-2",
+        0.1061
+      ],
+      [
+        "1-0",
+        0.0911
+      ]
+    ],
+    "predicted_direction": "away",
+    "direction_correct": false,
+    "draw_detected": true,
+    "brier": 0.7625,
+    "rps": 0.1368,
+    "score_hit": true,
+    "score_rank": 2,
+    "odds_probs": {
+      "home_win": 0.0806,
+      "draw": 0.1758,
+      "away_win": 0.7437
+    },
+    "odds_brier": 1.2389,
+    "odds_rps": 0.2798
+  },
+  {
+    "match_id": 9,
+    "home": "Germany",
+    "away": "Curacao",
+    "score": "7-1",
+    "result": "home",
+    "matchday": 4,
+    "round": 1,
+    "group": "E",
+    "elo_gap": 410,
+    "venue": "neutral",
+    "prediction": {
+      "home_win": 0.4946,
+      "draw": 0.2946,
+      "away_win": 0.2108
+    },
+    "elo_pred": {
+      "h": 0.5226,
+      "d": 0.2261,
+      "a": 0.2514
+    },
+    "poisson_pred": {
+      "h": 0.5102,
+      "d": 0.2958,
+      "a": 0.194
+    },
+    "top_scores": [
+      [
+        "1-0",
+        0.1575
+      ],
+      [
+        "1-1",
+        0.1217
+      ],
+      [
+        "2-0",
+        0.1134
+      ],
+      [
+        "0-0",
+        0.1094
+      ],
+      [
+        "2-1",
+        0.0877
+      ]
+    ],
+    "predicted_direction": "home",
+    "direction_correct": true,
+    "draw_detected": false,
+    "brier": 0.3867,
+    "rps": 0.1499,
+    "score_hit": false,
+    "score_rank": null,
+    "odds_probs": {
+      "home_win": 0.904,
+      "draw": 0.0633,
+      "away_win": 0.0327
+    },
+    "odds_brier": 0.0143,
+    "odds_rps": 0.0051
+  },
+  {
+    "match_id": 10,
+    "home": "Netherlands",
+    "away": "Japan",
+    "score": "2-2",
+    "result": "draw",
+    "matchday": 4,
+    "round": 1,
+    "group": "F",
+    "elo_gap": 81,
+    "venue": "neutral",
+    "prediction": {
+      "home_win": 0.3855,
+      "draw": 0.2887,
+      "away_win": 0.3258
+    },
+    "elo_pred": {
+      "h": 0.3826,
+      "d": 0.2863,
+      "a": 0.3311
+    },
+    "poisson_pred": {
+      "h": 0.3667,
+      "d": 0.3296,
+      "a": 0.3037
+    },
+    "top_scores": [
+      [
+        "1-0",
+        0.1378
+      ],
+      [
+        "1-1",
+        0.1346
+      ],
+      [
+        "0-0",
+        0.1247
+      ],
+      [
+        "0-1",
+        0.1218
+      ],
+      [
+        "2-0",
+        0.0761
+      ]
+    ],
+    "predicted_direction": "home",
+    "direction_correct": false,
+    "draw_detected": true,
+    "brier": 0.7607,
+    "rps": 0.1274,
+    "score_hit": false,
+    "score_rank": null,
+    "odds_probs": {
+      "home_win": 0.5804,
+      "draw": 0.2455,
+      "away_win": 0.1741
+    },
+    "odds_brier": 0.9363,
+    "odds_rps": 0.1836
+  },
+  {
+    "match_id": 11,
+    "home": "Ivory Coast",
+    "away": "Ecuador",
+    "score": "1-0",
+    "result": "home",
+    "matchday": 4,
+    "round": 1,
+    "group": "E",
+    "elo_gap": 283,
+    "venue": "neutral",
+    "prediction": {
+      "home_win": 0.251,
+      "draw": 0.2967,
+      "away_win": 0.4523
+    },
+    "elo_pred": {
+      "h": 0.2822,
+      "d": 0.2502,
+      "a": 0.4676
+    },
+    "poisson_pred": {
+      "h": 0.2337,
+      "d": 0.3118,
+      "a": 0.4545
+    },
+    "top_scores": [
+      [
+        "0-1",
+        0.1506
+      ],
+      [
+        "1-1",
+        0.1285
+      ],
+      [
+        "0-0",
+        0.115
+      ],
+      [
+        "0-2",
+        0.0987
+      ],
+      [
+        "1-0",
+        0.098
+      ]
+    ],
+    "predicted_direction": "away",
+    "direction_correct": false,
+    "draw_detected": false,
+    "brier": 0.8536,
+    "rps": 0.3828,
+    "score_hit": true,
+    "score_rank": 5,
+    "odds_probs": {
+      "home_win": 0.2711,
+      "draw": 0.2875,
+      "away_win": 0.4413
+    },
+    "odds_brier": 0.8087,
+    "odds_rps": 0.363
+  },
+  {
+    "match_id": 12,
+    "home": "Sweden",
+    "away": "Tunisia",
+    "score": "5-1",
+    "result": "home",
+    "matchday": 4,
+    "round": 1,
+    "group": "F",
+    "elo_gap": 30,
+    "venue": "neutral",
+    "prediction": {
+      "home_win": 0.3648,
+      "draw": 0.2924,
+      "away_win": 0.3428
+    },
+    "elo_pred": {
+      "h": 0.362,
+      "d": 0.295,
+      "a": 0.3431
+    },
+    "poisson_pred": {
+      "h": 0.3454,
+      "d": 0.3324,
+      "a": 0.3222
+    },
+    "top_scores": [
+      [
+        "1-1",
+        0.1351
+      ],
+      [
+        "1-0",
+        0.1342
+      ],
+      [
+        "0-1",
+        0.1282
+      ],
+      [
+        "0-0",
+        0.1273
+      ],
+      [
+        "2-1",
+        0.0712
+      ]
+    ],
+    "predicted_direction": "home",
+    "direction_correct": true,
+    "draw_detected": false,
+    "brier": 0.6065,
+    "rps": 0.2605,
+    "score_hit": false,
+    "score_rank": null,
+    "odds_probs": {
+      "home_win": 0.5012,
+      "draw": 0.2721,
+      "away_win": 0.2267
+    },
+    "odds_brier": 0.3742,
+    "odds_rps": 0.1501
+  },
+  {
+    "match_id": 13,
+    "home": "Spain",
+    "away": "Cape Verde",
+    "score": "0-0",
+    "result": "draw",
+    "matchday": 5,
+    "round": 1,
+    "group": "H",
+    "elo_gap": 672,
+    "venue": "neutral",
+    "prediction": {
+      "home_win": 0.5876,
+      "draw": 0.2664,
+      "away_win": 0.1459
+    },
+    "elo_pred": {
+      "h": 0.6355,
+      "d": 0.1729,
+      "a": 0.1915
+    },
+    "poisson_pred": {
+      "h": 0.619,
+      "d": 0.2549,
+      "a": 0.1262
+    },
+    "top_scores": [
+      [
+        "1-0",
+        0.1681
+      ],
+      [
+        "2-0",
+        0.1429
+      ],
+      [
+        "1-1",
+        0.1031
+      ],
+      [
+        "0-0",
+        0.0989
+      ],
+      [
+        "2-1",
+        0.0877
+      ]
+    ],
+    "predicted_direction": "home",
+    "direction_correct": false,
+    "draw_detected": true,
+    "brier": 0.9047,
+    "rps": 0.1833,
+    "score_hit": true,
+    "score_rank": 4,
+    "odds_probs": {
+      "home_win": 0.8949,
+      "draw": 0.0783,
+      "away_win": 0.0268
+    },
+    "odds_brier": 1.651,
+    "odds_rps": 0.4007
+  },
+  {
+    "match_id": 14,
+    "home": "Belgium",
+    "away": "Egypt",
+    "score": "1-1",
+    "result": "draw",
+    "matchday": 5,
+    "round": 1,
+    "group": "G",
+    "elo_gap": 191,
+    "venue": "neutral",
+    "prediction": {
+      "home_win": 0.4198,
+      "draw": 0.2979,
+      "away_win": 0.2823
+    },
+    "elo_pred": {
+      "h": 0.4284,
+      "d": 0.267,
+      "a": 0.3046
+    },
+    "poisson_pred": {
+      "h": 0.414,
+      "d": 0.3212,
+      "a": 0.2648
+    },
+    "top_scores": [
+      [
+        "1-0",
+        0.145
+      ],
+      [
+        "1-1",
+        0.132
+      ],
+      [
+        "0-0",
+        0.1193
+      ],
+      [
+        "0-1",
+        0.1086
+      ],
+      [
+        "2-0",
+        0.0882
+      ]
+    ],
+    "predicted_direction": "home",
+    "direction_correct": false,
+    "draw_detected": true,
+    "brier": 0.7489,
+    "rps": 0.128,
+    "score_hit": true,
+    "score_rank": 2,
+    "odds_probs": {
+      "home_win": 0.6593,
+      "draw": 0.2124,
+      "away_win": 0.1283
+    },
+    "odds_brier": 1.0714,
+    "odds_rps": 0.2255
+  },
+  {
+    "match_id": 15,
+    "home": "Saudi Arabia",
+    "away": "Uruguay",
+    "score": "1-1",
+    "result": "draw",
+    "matchday": 5,
+    "round": 1,
+    "group": "H",
+    "elo_gap": 255,
+    "venue": "neutral",
+    "prediction": {
+      "home_win": 0.2596,
+      "draw": 0.2993,
+      "away_win": 0.4412
+    },
+    "elo_pred": {
+      "h": 0.289,
+      "d": 0.2553,
+      "a": 0.4556
+    },
+    "poisson_pred": {
+      "h": 0.243,
+      "d": 0.3149,
+      "a": 0.4421
+    },
+    "top_scores": [
+      [
+        "0-1",
+        0.149
+      ],
+      [
+        "1-1",
+        0.1297
+      ],
+      [
+        "0-0",
+        0.1162
+      ],
+      [
+        "1-0",
+        0.1012
+      ],
+      [
+        "0-2",
+        0.0955
+      ]
+    ],
+    "predicted_direction": "away",
+    "direction_correct": false,
+    "draw_detected": true,
+    "brier": 0.753,
+    "rps": 0.131,
+    "score_hit": true,
+    "score_rank": 2,
+    "odds_probs": {
+      "home_win": 0.1169,
+      "draw": 0.2208,
+      "away_win": 0.6623
+    },
+    "odds_brier": 1.0595,
+    "odds_rps": 0.2262
+  },
+  {
+    "match_id": 16,
+    "home": "Iran",
+    "away": "New Zealand",
+    "score": "2-2",
+    "result": "draw",
+    "matchday": 5,
+    "round": 1,
+    "group": "G",
+    "elo_gap": 255,
+    "venue": "neutral",
+    "prediction": {
+      "home_win": 0.4412,
+      "draw": 0.2993,
+      "away_win": 0.2596
+    },
+    "elo_pred": {
+      "h": 0.4556,
+      "d": 0.2553,
+      "a": 0.289
+    },
+    "poisson_pred": {
+      "h": 0.4421,
+      "d": 0.3149,
+      "a": 0.243
+    },
+    "top_scores": [
+      [
+        "1-0",
+        0.149
+      ],
+      [
+        "1-1",
+        0.1297
+      ],
+      [
+        "0-0",
+        0.1162
+      ],
+      [
+        "0-1",
+        0.1012
+      ],
+      [
+        "2-0",
+        0.0955
+      ]
+    ],
+    "predicted_direction": "home",
+    "direction_correct": false,
+    "draw_detected": true,
+    "brier": 0.753,
+    "rps": 0.131,
+    "score_hit": false,
+    "score_rank": null,
+    "odds_probs": {
+      "home_win": 0.5155,
+      "draw": 0.2725,
+      "away_win": 0.2119
+    },
+    "odds_brier": 0.84,
+    "odds_rps": 0.1554
+  },
+  {
+    "match_id": 17,
+    "home": "France",
+    "away": "Senegal",
+    "score": "3-1",
+    "result": "home",
+    "matchday": 6,
+    "round": 1,
+    "group": "I",
+    "elo_gap": 193,
+    "venue": "neutral",
+    "prediction": {
+      "home_win": 0.4206,
+      "draw": 0.2977,
+      "away_win": 0.2816
+    },
+    "elo_pred": {
+      "h": 0.4293,
+      "d": 0.2666,
+      "a": 0.3042
+    },
+    "poisson_pred": {
+      "h": 0.4149,
+      "d": 0.321,
+      "a": 0.2641
+    },
+    "top_scores": [
+      [
+        "1-0",
+        0.1452
+      ],
+      [
+        "1-1",
+        0.132
+      ],
+      [
+        "0-0",
+        0.1192
+      ],
+      [
+        "0-1",
+        0.1083
+      ],
+      [
+        "2-0",
+        0.0884
+      ]
+    ],
+    "predicted_direction": "home",
+    "direction_correct": true,
+    "draw_detected": false,
+    "brier": 0.5036,
+    "rps": 0.2075,
+    "score_hit": false,
+    "score_rank": null,
+    "odds_probs": {
+      "home_win": 0.6543,
+      "draw": 0.2144,
+      "away_win": 0.1314
+    },
+    "odds_brier": 0.1827,
+    "odds_rps": 0.0684
+  },
+  {
+    "match_id": 18,
+    "home": "Iraq",
+    "away": "Norway",
+    "score": "1-4",
+    "result": "away",
+    "matchday": 6,
+    "round": 1,
+    "group": "I",
+    "elo_gap": 322,
+    "venue": "neutral",
+    "prediction": {
+      "home_win": 0.2359,
+      "draw": 0.3033,
+      "away_win": 0.4609
+    },
+    "elo_pred": {
+      "h": 0.2727,
+      "d": 0.2429,
+      "a": 0.4845
+    },
+    "poisson_pred": {
+      "h": 0.2211,
+      "d": 0.3072,
+      "a": 0.4717
+    },
+    "top_scores": [
+      [
+        "0-1",
+        0.1528
+      ],
+      [
+        "1-1",
+        0.1266
+      ],
+      [
+        "0-0",
+        0.1132
+      ],
+      [
+        "0-2",
+        0.1032
+      ],
+      [
+        "1-0",
+        0.0938
+      ]
+    ],
+    "predicted_direction": "away",
+    "direction_correct": true,
+    "draw_detected": false,
+    "brier": 0.4383,
+    "rps": 0.1732,
+    "score_hit": false,
+    "score_rank": null,
+    "odds_probs": {
+      "home_win": 0.0675,
+      "draw": 0.1352,
+      "away_win": 0.7973
+    },
+    "odds_brier": 0.0639,
+    "odds_rps": 0.0228
+  },
+  {
+    "match_id": 19,
+    "home": "Argentina",
+    "away": "Algeria",
+    "score": "3-0",
+    "result": "home",
+    "matchday": 6,
+    "round": 1,
+    "group": "J",
+    "elo_gap": 385,
+    "venue": "neutral",
+    "prediction": {
+      "home_win": 0.4851,
+      "draw": 0.2971,
+      "away_win": 0.2178
+    },
+    "elo_pred": {
+      "h": 0.5117,
+      "d": 0.2309,
+      "a": 0.2574
+    },
+    "poisson_pred": {
+      "h": 0.4993,
+      "d": 0.2992,
+      "a": 0.2015
+    },
+    "top_scores": [
+      [
+        "1-0",
+        0.1562
+      ],
+      [
+        "1-1",
+        0.1232
+      ],
+      [
+        "2-0",
+        0.1105
+      ],
+      [
+        "0-0",
+        0.1104
+      ],
+      [
+        "2-1",
+        0.0871
+      ]
+    ],
+    "predicted_direction": "home",
+    "direction_correct": true,
+    "draw_detected": false,
+    "brier": 0.4008,
+    "rps": 0.1563,
+    "score_hit": false,
+    "score_rank": null,
+    "odds_probs": {
+      "home_win": 0.6291,
+      "draw": 0.2361,
+      "away_win": 0.1349
+    },
+    "odds_brier": 0.2115,
+    "odds_rps": 0.0779
+  },
+  {
+    "match_id": 20,
+    "home": "Austria",
+    "away": "Jordan",
+    "score": "1-1",
+    "result": "draw",
+    "matchday": 6,
+    "round": 1,
+    "group": "J",
+    "elo_gap": 129,
+    "venue": "neutral",
+    "prediction": {
+      "home_win": 0.3949,
+      "draw": 0.303,
+      "away_win": 0.3021
+    },
+    "elo_pred": {
+      "h": 0.4024,
+      "d": 0.2779,
+      "a": 0.3196
+    },
+    "poisson_pred": {
+      "h": 0.3872,
+      "d": 0.3263,
+      "a": 0.2865
+    },
+    "top_scores": [
+      [
+        "1-0",
+        0.141
+      ],
+      [
+        "1-1",
+        0.1337
+      ],
+      [
+        "0-0",
+        0.1223
+      ],
+      [
+        "0-1",
+        0.1159
+      ],
+      [
+        "2-0",
+        0.0813
+      ]
+    ],
+    "predicted_direction": "home",
+    "direction_correct": false,
+    "draw_detected": true,
+    "brier": 0.733,
+    "rps": 0.1236,
+    "score_hit": true,
+    "score_rank": 2,
+    "odds_probs": {
+      "home_win": 0.7003,
+      "draw": 0.205,
+      "away_win": 0.0947
+    },
+    "odds_brier": 1.1313,
+    "odds_rps": 0.2497
+  },
+  {
+    "match_id": 21,
+    "home": "Portugal",
+    "away": "DR Congo",
+    "score": "1-1",
+    "result": "draw",
+    "matchday": 7,
+    "round": 1,
+    "group": "K",
+    "elo_gap": 426,
+    "venue": "neutral",
+    "prediction": {
+      "home_win": 0.5006,
+      "draw": 0.293,
+      "away_win": 0.2064
+    },
+    "elo_pred": {
+      "h": 0.5295,
+      "d": 0.223,
+      "a": 0.2475
+    },
+    "poisson_pred": {
+      "h": 0.5172,
+      "d": 0.2935,
+      "a": 0.1893
+    },
+    "top_scores": [
+      [
+        "1-0",
+        0.1583
+      ],
+      [
+        "1-1",
+        0.1208
+      ],
+      [
+        "2-0",
+        0.1152
+      ],
+      [
+        "0-0",
+        0.1087
+      ],
+      [
+        "2-1",
+        0.0879
+      ]
+    ],
+    "predicted_direction": "home",
+    "direction_correct": false,
+    "draw_detected": true,
+    "brier": 0.7931,
+    "rps": 0.1466,
+    "score_hit": true,
+    "score_rank": 2,
+    "odds_probs": {
+      "home_win": 0.7538,
+      "draw": 0.1703,
+      "away_win": 0.076
+    },
+    "odds_brier": 1.2624,
+    "odds_rps": 0.287
+  },
+  {
+    "match_id": 22,
+    "home": "England",
+    "away": "Croatia",
+    "score": "4-2",
+    "result": "home",
+    "matchday": 7,
+    "round": 1,
+    "group": "L",
+    "elo_gap": 110,
+    "venue": "neutral",
+    "prediction": {
+      "home_win": 0.3873,
+      "draw": 0.3044,
+      "away_win": 0.3082
+    },
+    "elo_pred": {
+      "h": 0.3945,
+      "d": 0.2813,
+      "a": 0.3242
+    },
+    "poisson_pred": {
+      "h": 0.379,
+      "d": 0.3277,
+      "a": 0.2933
+    },
+    "top_scores": [
+      [
+        "1-0",
+        0.1397
+      ],
+      [
+        "1-1",
+        0.1341
+      ],
+      [
+        "0-0",
+        0.1232
+      ],
+      [
+        "0-1",
+        0.1183
+      ],
+      [
+        "2-0",
+        0.0792
+      ]
+    ],
+    "predicted_direction": "home",
+    "direction_correct": true,
+    "draw_detected": false,
+    "brier": 0.563,
+    "rps": 0.2352,
+    "score_hit": false,
+    "score_rank": null,
+    "odds_probs": {
+      "home_win": 0.578,
+      "draw": 0.2525,
+      "away_win": 0.1695
+    },
+    "odds_brier": 0.2706,
+    "odds_rps": 0.1034
+  },
+  {
+    "match_id": 23,
+    "home": "Ghana",
+    "away": "Panama",
+    "score": "1-0",
+    "result": "home",
+    "matchday": 7,
+    "round": 1,
+    "group": "L",
+    "elo_gap": 113,
+    "venue": "neutral",
+    "prediction": {
+      "home_win": 0.3073,
+      "draw": 0.3042,
+      "away_win": 0.3885
+    },
+    "elo_pred": {
+      "h": 0.3235,
+      "d": 0.2807,
+      "a": 0.3958
+    },
+    "poisson_pred": {
+      "h": 0.2922,
+      "d": 0.3275,
+      "a": 0.3803
+    },
+    "top_scores": [
+      [
+        "0-1",
+        0.1399
+      ],
+      [
+        "1-1",
+        0.1341
+      ],
+      [
+        "0-0",
+        0.1231
+      ],
+      [
+        "1-0",
+        0.1179
+      ],
+      [
+        "0-2",
+        0.0796
+      ]
+    ],
+    "predicted_direction": "away",
+    "direction_correct": false,
+    "draw_detected": false,
+    "brier": 0.7233,
+    "rps": 0.3154,
+    "score_hit": true,
+    "score_rank": 4,
+    "odds_probs": {
+      "home_win": 0.4069,
+      "draw": 0.3058,
+      "away_win": 0.2873
+    },
+    "odds_brier": 0.5278,
+    "odds_rps": 0.2172
+  },
+  {
+    "match_id": 24,
+    "home": "Uzbekistan",
+    "away": "Colombia",
+    "score": "1-3",
+    "result": "away",
+    "matchday": 7,
+    "round": 1,
+    "group": "K",
+    "elo_gap": 270,
+    "venue": "neutral",
+    "prediction": {
+      "home_win": 0.255,
+      "draw": 0.2979,
+      "away_win": 0.4471
+    },
+    "elo_pred": {
+      "h": 0.2854,
+      "d": 0.2526,
+      "a": 0.4621
+    },
+    "poisson_pred": {
+      "h": 0.238,
+      "d": 0.3133,
+      "a": 0.4487
+    },
+    "top_scores": [
+      [
+        "0-1",
+        0.1499
+      ],
+      [
+        "1-1",
+        0.129
+      ],
+      [
+        "0-0",
+        0.1156
+      ],
+      [
+        "1-0",
+        0.0995
+      ],
+      [
+        "0-2",
+        0.0972
+      ]
+    ],
+    "predicted_direction": "away",
+    "direction_correct": true,
+    "draw_detected": false,
+    "brier": 0.4595,
+    "rps": 0.1854,
+    "score_hit": false,
+    "score_rank": null,
+    "odds_probs": {
+      "home_win": 0.0809,
+      "draw": 0.1806,
+      "away_win": 0.7384
+    },
+    "odds_brier": 0.1076,
+    "odds_rps": 0.0375
+  },
+  {
+    "match_id": 25,
+    "home": "Czechia",
+    "away": "South Africa",
+    "score": "1-1",
+    "result": "draw",
+    "matchday": 8,
+    "round": 2,
+    "group": "A",
+    "elo_gap": 231,
+    "venue": "neutral",
+    "prediction": {
+      "home_win": 0.4316,
+      "draw": 0.3014,
+      "away_win": 0.267
+    },
+    "elo_pred": {
+      "h": 0.4454,
+      "d": 0.2597,
+      "a": 0.2949
+    },
+    "poisson_pred": {
+      "h": 0.4316,
+      "d": 0.3174,
+      "a": 0.2511
+    },
+    "top_scores": [
+      [
+        "1-0",
+        0.1475
+      ],
+      [
+        "1-1",
+        0.1306
+      ],
+      [
+        "0-0",
+        0.1174
+      ],
+      [
+        "0-1",
+        0.1039
+      ],
+      [
+        "2-0",
+        0.0927
+      ]
+    ],
+    "predicted_direction": "home",
+    "direction_correct": false,
+    "draw_detected": true,
+    "brier": 0.7456,
+    "rps": 0.1288,
+    "score_hit": true,
+    "score_rank": 2,
+    "odds_probs": {
+      "home_win": 0.5124,
+      "draw": 0.2768,
+      "away_win": 0.2108
+    },
+    "odds_brier": 0.83,
+    "odds_rps": 0.1535
+  },
+  {
+    "match_id": 26,
+    "home": "Switzerland",
+    "away": "Bosnia & Herzegovina",
+    "score": "4-1",
+    "result": "home",
+    "matchday": 8,
+    "round": 2,
+    "group": "B",
+    "elo_gap": 317,
+    "venue": "neutral",
+    "prediction": {
+      "home_win": 0.4589,
+      "draw": 0.3037,
+      "away_win": 0.2373
+    },
+    "elo_pred": {
+      "h": 0.4823,
+      "d": 0.2438,
+      "a": 0.2739
+    },
+    "poisson_pred": {
+      "h": 0.4695,
+      "d": 0.3078,
+      "a": 0.2227
+    },
+    "top_scores": [
+      [
+        "1-0",
+        0.1526
+      ],
+      [
+        "1-1",
+        0.1269
+      ],
+      [
+        "0-0",
+        0.1134
+      ],
+      [
+        "2-0",
+        0.1026
+      ],
+      [
+        "0-1",
+        0.0943
+      ]
+    ],
+    "predicted_direction": "home",
+    "direction_correct": true,
+    "draw_detected": false,
+    "brier": 0.4413,
+    "rps": 0.1746,
+    "score_hit": false,
+    "score_rank": null,
+    "odds_probs": {
+      "home_win": 0.6158,
+      "draw": 0.2334,
+      "away_win": 0.1507
+    },
+    "odds_brier": 0.2248,
+    "odds_rps": 0.0852
+  },
+  {
+    "match_id": 27,
+    "home": "Canada",
+    "away": "Qatar",
+    "score": "6-0",
+    "result": "home",
+    "matchday": 8,
+    "round": 2,
+    "group": "B",
+    "elo_gap": 255,
+    "venue": "home",
+    "prediction": {
+      "home_win": 0.5556,
+      "draw": 0.2689,
+      "away_win": 0.1754
+    },
+    "elo_pred": {
+      "h": 0.5854,
+      "d": 0.1972,
+      "a": 0.2174
+    },
+    "poisson_pred": {
+      "h": 0.572,
+      "d": 0.2741,
+      "a": 0.154
+    },
+    "top_scores": [
+      [
+        "1-0",
+        0.164
+      ],
+      [
+        "2-0",
+        0.13
+      ],
+      [
+        "1-1",
+        0.112
+      ],
+      [
+        "0-0",
+        0.1034
+      ],
+      [
+        "2-1",
+        0.0888
+      ]
+    ],
+    "predicted_direction": "home",
+    "direction_correct": true,
+    "draw_detected": false,
+    "brier": 0.3006,
+    "rps": 0.1141,
+    "score_hit": false,
+    "score_rank": null,
+    "odds_probs": {
+      "home_win": 0.7697,
+      "draw": 0.1588,
+      "away_win": 0.0715
+    },
+    "odds_brier": 0.0834,
+    "odds_rps": 0.0291
+  },
+  {
+    "match_id": 28,
+    "home": "Mexico",
+    "away": "South Korea",
+    "score": "1-0",
+    "result": "home",
+    "matchday": 8,
+    "round": 2,
+    "group": "A",
+    "elo_gap": 73,
+    "venue": "co_host",
+    "prediction": {
+      "home_win": 0.4314,
+      "draw": 0.2798,
+      "away_win": 0.2888
+    },
+    "elo_pred": {
+      "h": 0.4293,
+      "d": 0.2666,
+      "a": 0.3042
+    },
+    "poisson_pred": {
+      "h": 0.4149,
+      "d": 0.321,
+      "a": 0.2641
+    },
+    "top_scores": [
+      [
+        "1-0",
+        0.1452
+      ],
+      [
+        "1-1",
+        0.132
+      ],
+      [
+        "0-0",
+        0.1192
+      ],
+      [
+        "0-1",
+        0.1083
+      ],
+      [
+        "2-0",
+        0.0884
+      ]
+    ],
+    "predicted_direction": "home",
+    "direction_correct": true,
+    "draw_detected": false,
+    "brier": 0.485,
+    "rps": 0.2034,
+    "score_hit": true,
+    "score_rank": 1,
+    "odds_probs": {
+      "home_win": 0.2902,
+      "draw": 0.2778,
+      "away_win": 0.4321
+    },
+    "odds_brier": 0.7677,
+    "odds_rps": 0.3453
+  },
+  {
+    "match_id": 29,
+    "home": "United States",
+    "away": "Australia",
+    "score": "2-0",
+    "result": "home",
+    "matchday": 9,
+    "round": 2,
+    "group": "D",
+    "elo_gap": 27,
+    "venue": "home",
+    "prediction": {
+      "home_win": 0.4643,
+      "draw": 0.2726,
+      "away_win": 0.2631
+    },
+    "elo_pred": {
+      "h": 0.4634,
+      "d": 0.252,
+      "a": 0.2846
+    },
+    "poisson_pred": {
+      "h": 0.4501,
+      "d": 0.3129,
+      "a": 0.237
+    },
+    "top_scores": [
+      [
+        "1-0",
+        0.15
+      ],
+      [
+        "1-1",
+        0.1289
+      ],
+      [
+        "0-0",
+        0.1154
+      ],
+      [
+        "0-1",
+        0.0992
+      ],
+      [
+        "2-0",
+        0.0975
+      ]
+    ],
+    "predicted_direction": "home",
+    "direction_correct": true,
+    "draw_detected": false,
+    "brier": 0.4305,
+    "rps": 0.1781,
+    "score_hit": true,
+    "score_rank": 5,
+    "odds_probs": {
+      "home_win": 0.6097,
+      "draw": 0.2308,
+      "away_win": 0.1595
+    },
+    "odds_brier": 0.2311,
+    "odds_rps": 0.0889
+  },
+  {
+    "match_id": 30,
+    "home": "Scotland",
+    "away": "Morocco",
+    "score": "0-1",
+    "result": "away",
+    "matchday": 9,
+    "round": 2,
+    "group": "C",
+    "elo_gap": 161,
+    "venue": "neutral",
+    "prediction": {
+      "home_win": 0.2918,
+      "draw": 0.3004,
+      "away_win": 0.4078
+    },
+    "elo_pred": {
+      "h": 0.3119,
+      "d": 0.2723,
+      "a": 0.4158
+    },
+    "poisson_pred": {
+      "h": 0.2752,
+      "d": 0.3238,
+      "a": 0.401
+    },
+    "top_scores": [
+      [
+        "0-1",
+        0.1431
+      ],
+      [
+        "1-1",
+        0.1329
+      ],
+      [
+        "0-0",
+        0.1207
+      ],
+      [
+        "1-0",
+        0.1121
+      ],
+      [
+        "0-2",
+        0.0848
+      ]
+    ],
+    "predicted_direction": "away",
+    "direction_correct": true,
+    "draw_detected": false,
+    "brier": 0.5261,
+    "rps": 0.2179,
+    "score_hit": true,
+    "score_rank": 1,
+    "odds_probs": {
+      "home_win": 0.1667,
+      "draw": 0.2609,
+      "away_win": 0.5724
+    },
+    "odds_brier": 0.2786,
+    "odds_rps": 0.1053
+  },
+  {
+    "match_id": 31,
+    "home": "Brazil",
+    "away": "Haiti",
+    "score": "3-0",
+    "result": "home",
+    "matchday": 9,
+    "round": 2,
+    "group": "C",
+    "elo_gap": 428,
+    "venue": "neutral",
+    "prediction": {
+      "home_win": 0.5014,
+      "draw": 0.2928,
+      "away_win": 0.2058
+    },
+    "elo_pred": {
+      "h": 0.5304,
+      "d": 0.2226,
+      "a": 0.2471
+    },
+    "poisson_pred": {
+      "h": 0.5181,
+      "d": 0.2932,
+      "a": 0.1887
+    },
+    "top_scores": [
+      [
+        "1-0",
+        0.1584
+      ],
+      [
+        "1-1",
+        0.1206
+      ],
+      [
+        "2-0",
+        0.1155
+      ],
+      [
+        "0-0",
+        0.1086
+      ],
+      [
+        "2-1",
+        0.088
+      ]
+    ],
+    "predicted_direction": "home",
+    "direction_correct": true,
+    "draw_detected": false,
+    "brier": 0.3767,
+    "rps": 0.1455,
+    "score_hit": false,
+    "score_rank": null,
+    "odds_probs": {
+      "home_win": 0.8762,
+      "draw": 0.0854,
+      "away_win": 0.0384
+    },
+    "odds_brier": 0.0241,
+    "odds_rps": 0.0084
+  },
+  {
+    "match_id": 32,
+    "home": "Turkey",
+    "away": "Paraguay",
+    "score": "0-1",
+    "result": "away",
+    "matchday": 9,
+    "round": 2,
+    "group": "D",
+    "elo_gap": 47,
+    "venue": "neutral",
+    "prediction": {
+      "home_win": 0.3717,
+      "draw": 0.2912,
+      "away_win": 0.3372
+    },
+    "elo_pred": {
+      "h": 0.3688,
+      "d": 0.2921,
+      "a": 0.3391
+    },
+    "poisson_pred": {
+      "h": 0.3525,
+      "d": 0.3315,
+      "a": 0.316
+    },
+    "top_scores": [
+      [
+        "1-0",
+        0.1354
+      ],
+      [
+        "1-1",
+        0.135
+      ],
+      [
+        "0-0",
+        0.1265
+      ],
+      [
+        "0-1",
+        0.1261
+      ],
+      [
+        "2-0",
+        0.0725
+      ]
+    ],
+    "predicted_direction": "home",
+    "direction_correct": false,
+    "draw_detected": false,
+    "brier": 0.6623,
+    "rps": 0.2888,
+    "score_hit": true,
+    "score_rank": 4,
+    "odds_probs": {
+      "home_win": 0.4692,
+      "draw": 0.2951,
+      "away_win": 0.2357
+    },
+    "odds_brier": 0.8914,
+    "odds_rps": 0.4022
+  },
+  {
+    "match_id": 33,
+    "home": "Netherlands",
+    "away": "Sweden",
+    "score": "5-1",
+    "result": "home",
+    "matchday": 10,
+    "round": 2,
+    "group": "F",
+    "elo_gap": 299,
+    "venue": "neutral",
+    "prediction": {
+      "home_win": 0.4586,
+      "draw": 0.2952,
+      "away_win": 0.2462
+    },
+    "elo_pred": {
+      "h": 0.4745,
+      "d": 0.2472,
+      "a": 0.2783
+    },
+    "poisson_pred": {
+      "h": 0.4615,
+      "d": 0.31,
+      "a": 0.2285
+    },
+    "top_scores": [
+      [
+        "1-0",
+        0.1515
+      ],
+      [
+        "1-1",
+        0.1277
+      ],
+      [
+        "0-0",
+        0.1142
+      ],
+      [
+        "2-0",
+        0.1005
+      ],
+      [
+        "0-1",
+        0.0963
+      ]
+    ],
+    "predicted_direction": "home",
+    "direction_correct": true,
+    "draw_detected": false,
+    "brier": 0.4409,
+    "rps": 0.1769,
+    "score_hit": false,
+    "score_rank": null,
+    "odds_probs": {
+      "home_win": 0.566,
+      "draw": 0.2414,
+      "away_win": 0.1926
+    },
+    "odds_brier": 0.2838,
+    "odds_rps": 0.1127
+  },
+  {
+    "match_id": 34,
+    "home": "Germany",
+    "away": "Ivory Coast",
+    "score": "2-1",
+    "result": "home",
+    "matchday": 10,
+    "round": 2,
+    "group": "E",
+    "elo_gap": 260,
+    "venue": "neutral",
+    "prediction": {
+      "home_win": 0.4432,
+      "draw": 0.2988,
+      "away_win": 0.258
+    },
+    "elo_pred": {
+      "h": 0.4578,
+      "d": 0.2544,
+      "a": 0.2878
+    },
+    "poisson_pred": {
+      "h": 0.4443,
+      "d": 0.3143,
+      "a": 0.2413
+    },
+    "top_scores": [
+      [
+        "1-0",
+        0.1493
+      ],
+      [
+        "1-1",
+        0.1295
+      ],
+      [
+        "0-0",
+        0.116
+      ],
+      [
+        "0-1",
+        0.1006
+      ],
+      [
+        "2-0",
+        0.096
+      ]
+    ],
+    "predicted_direction": "home",
+    "direction_correct": true,
+    "draw_detected": false,
+    "brier": 0.4659,
+    "rps": 0.1883,
+    "score_hit": false,
+    "score_rank": null,
+    "odds_probs": {
+      "home_win": 0.6626,
+      "draw": 0.2024,
+      "away_win": 0.135
+    },
+    "odds_brier": 0.1731,
+    "odds_rps": 0.0661
+  },
+  {
+    "match_id": 35,
+    "home": "Ecuador",
+    "away": "Curacao",
+    "score": "0-0",
+    "result": "draw",
+    "matchday": 10,
+    "round": 2,
+    "group": "E",
+    "elo_gap": 433,
+    "venue": "neutral",
+    "prediction": {
+      "home_win": 0.5033,
+      "draw": 0.2922,
+      "away_win": 0.2045
+    },
+    "elo_pred": {
+      "h": 0.5325,
+      "d": 0.2216,
+      "a": 0.2459
+    },
+    "poisson_pred": {
+      "h": 0.5202,
+      "d": 0.2925,
+      "a": 0.1872
+    },
+    "top_scores": [
+      [
+        "1-0",
+        0.1586
+      ],
+      [
+        "1-1",
+        0.1203
+      ],
+      [
+        "2-0",
+        0.1161
+      ],
+      [
+        "0-0",
+        0.1084
+      ],
+      [
+        "2-1",
+        0.088
+      ]
+    ],
+    "predicted_direction": "home",
+    "direction_correct": false,
+    "draw_detected": true,
+    "brier": 0.7961,
+    "rps": 0.1476,
+    "score_hit": true,
+    "score_rank": 4,
+    "odds_probs": {
+      "home_win": 0.8569,
+      "draw": 0.1045,
+      "away_win": 0.0386
+    },
+    "odds_brier": 1.5376,
+    "odds_rps": 0.3679
+  },
+  {
+    "match_id": 36,
+    "home": "Japan",
+    "away": "Tunisia",
+    "score": "4-0",
+    "result": "home",
+    "matchday": 10,
+    "round": 2,
+    "group": "F",
+    "elo_gap": 248,
+    "venue": "neutral",
+    "prediction": {
+      "home_win": 0.4384,
+      "draw": 0.2999,
+      "away_win": 0.2617
+    },
+    "elo_pred": {
+      "h": 0.4526,
+      "d": 0.2566,
+      "a": 0.2907
+    },
+    "poisson_pred": {
+      "h": 0.439,
+      "d": 0.3156,
+      "a": 0.2453
+    },
+    "top_scores": [
+      [
+        "1-0",
+        0.1486
+      ],
+      [
+        "1-1",
+        0.13
+      ],
+      [
+        "0-0",
+        0.1166
+      ],
+      [
+        "0-1",
+        0.102
+      ],
+      [
+        "2-0",
+        0.0947
+      ]
+    ],
+    "predicted_direction": "home",
+    "direction_correct": true,
+    "draw_detected": false,
+    "brier": 0.4738,
+    "rps": 0.1919,
+    "score_hit": false,
+    "score_rank": null,
+    "odds_probs": {
+      "home_win": 0.6751,
+      "draw": 0.2155,
+      "away_win": 0.1095
+    },
+    "odds_brier": 0.164,
+    "odds_rps": 0.0588
+  },
+  {
+    "match_id": 37,
+    "home": "Spain",
+    "away": "Saudi Arabia",
+    "score": "4-0",
+    "result": "home",
+    "matchday": 11,
+    "round": 2,
+    "group": "H",
+    "elo_gap": 537,
+    "venue": "neutral",
+    "prediction": {
+      "home_win": 0.5414,
+      "draw": 0.2813,
+      "away_win": 0.1774
+    },
+    "elo_pred": {
+      "h": 0.5776,
+      "d": 0.2009,
+      "a": 0.2215
+    },
+    "poisson_pred": {
+      "h": 0.5645,
+      "d": 0.2769,
+      "a": 0.1586
+    },
+    "top_scores": [
+      [
+        "1-0",
+        0.1633
+      ],
+      [
+        "2-0",
+        0.128
+      ],
+      [
+        "1-1",
+        0.1133
+      ],
+      [
+        "0-0",
+        0.1041
+      ],
+      [
+        "2-1",
+        0.0889
+      ]
+    ],
+    "predicted_direction": "home",
+    "direction_correct": true,
+    "draw_detected": false,
+    "brier": 0.3209,
+    "rps": 0.1209,
+    "score_hit": false,
+    "score_rank": null,
+    "odds_probs": {
+      "home_win": 0.8826,
+      "draw": 0.0852,
+      "away_win": 0.0322
+    },
+    "odds_brier": 0.0221,
+    "odds_rps": 0.0074
+  },
+  {
+    "match_id": 38,
+    "home": "Belgium",
+    "away": "Iran",
+    "score": "0-0",
+    "result": "draw",
+    "matchday": 11,
+    "round": 2,
+    "group": "G",
+    "elo_gap": 95,
+    "venue": "neutral",
+    "prediction": {
+      "home_win": 0.3912,
+      "draw": 0.2877,
+      "away_win": 0.3212
+    },
+    "elo_pred": {
+      "h": 0.3884,
+      "d": 0.2839,
+      "a": 0.3278
+    },
+    "poisson_pred": {
+      "h": 0.3726,
+      "d": 0.3287,
+      "a": 0.2987
+    },
+    "top_scores": [
+      [
+        "1-0",
+        0.1387
+      ],
+      [
+        "1-1",
+        0.1344
+      ],
+      [
+        "0-0",
+        0.124
+      ],
+      [
+        "0-1",
+        0.1201
+      ],
+      [
+        "2-0",
+        0.0776
+      ]
+    ],
+    "predicted_direction": "home",
+    "direction_correct": false,
+    "draw_detected": true,
+    "brier": 0.7636,
+    "rps": 0.1281,
+    "score_hit": true,
+    "score_rank": 3,
+    "odds_probs": {
+      "home_win": 0.6815,
+      "draw": 0.2054,
+      "away_win": 0.1131
+    },
+    "odds_brier": 1.1085,
+    "odds_rps": 0.2386
+  },
+  {
+    "match_id": 39,
+    "home": "Uruguay",
+    "away": "Cape Verde",
+    "score": "2-2",
+    "result": "draw",
+    "matchday": 11,
+    "round": 2,
+    "group": "H",
+    "elo_gap": 390,
+    "venue": "neutral",
+    "prediction": {
+      "home_win": 0.487,
+      "draw": 0.2966,
+      "away_win": 0.2164
+    },
+    "elo_pred": {
+      "h": 0.5139,
+      "d": 0.2299,
+      "a": 0.2562
+    },
+    "poisson_pred": {
+      "h": 0.5015,
+      "d": 0.2985,
+      "a": 0.2
+    },
+    "top_scores": [
+      [
+        "1-0",
+        0.1565
+      ],
+      [
+        "1-1",
+        0.1229
+      ],
+      [
+        "2-0",
+        0.1111
+      ],
+      [
+        "0-0",
+        0.1102
+      ],
+      [
+        "2-1",
+        0.0873
+      ]
+    ],
+    "predicted_direction": "home",
+    "direction_correct": false,
+    "draw_detected": true,
+    "brier": 0.7788,
+    "rps": 0.142,
+    "score_hit": false,
+    "score_rank": null,
+    "odds_probs": {
+      "home_win": 0.697,
+      "draw": 0.2041,
+      "away_win": 0.099
+    },
+    "odds_brier": 1.1291,
+    "odds_rps": 0.2478
+  },
+  {
+    "match_id": 40,
+    "home": "New Zealand",
+    "away": "Egypt",
+    "score": "1-3",
+    "result": "away",
+    "matchday": 11,
+    "round": 2,
+    "group": "G",
+    "elo_gap": 159,
+    "venue": "neutral",
+    "prediction": {
+      "home_win": 0.2925,
+      "draw": 0.3006,
+      "away_win": 0.407
+    },
+    "elo_pred": {
+      "h": 0.3124,
+      "d": 0.2727,
+      "a": 0.4149
+    },
+    "poisson_pred": {
+      "h": 0.2759,
+      "d": 0.3239,
+      "a": 0.4001
+    },
+    "top_scores": [
+      [
+        "0-1",
+        0.143
+      ],
+      [
+        "1-1",
+        0.133
+      ],
+      [
+        "0-0",
+        0.1208
+      ],
+      [
+        "1-0",
+        0.1123
+      ],
+      [
+        "0-2",
+        0.0846
+      ]
+    ],
+    "predicted_direction": "away",
+    "direction_correct": true,
+    "draw_detected": false,
+    "brier": 0.5276,
+    "rps": 0.2187,
+    "score_hit": false,
+    "score_rank": null,
+    "odds_probs": {
+      "home_win": 0.1577,
+      "draw": 0.2483,
+      "away_win": 0.5939
+    },
+    "odds_brier": 0.2515,
+    "odds_rps": 0.0949
+  },
+  {
+    "match_id": 41,
+    "home": "France",
+    "away": "Iraq",
+    "score": "3-0",
+    "result": "home",
+    "matchday": 12,
+    "round": 2,
+    "group": "I",
+    "elo_gap": 462,
+    "venue": "neutral",
+    "prediction": {
+      "home_win": 0.5141,
+      "draw": 0.2892,
+      "away_win": 0.1967
+    },
+    "elo_pred": {
+      "h": 0.5451,
+      "d": 0.2159,
+      "a": 0.239
+    },
+    "poisson_pred": {
+      "h": 0.5327,
+      "d": 0.2883,
+      "a": 0.1789
+    },
+    "top_scores": [
+      [
+        "1-0",
+        0.16
+      ],
+      [
+        "2-0",
+        0.1194
+      ],
+      [
+        "1-1",
+        0.1185
+      ],
+      [
+        "0-0",
+        0.1072
+      ],
+      [
+        "2-1",
+        0.0884
+      ]
+    ],
+    "predicted_direction": "home",
+    "direction_correct": true,
+    "draw_detected": false,
+    "brier": 0.3584,
+    "rps": 0.1374,
+    "score_hit": false,
+    "score_rank": null,
+    "odds_probs": {
+      "home_win": 0.9052,
+      "draw": 0.0732,
+      "away_win": 0.0216
+    },
+    "odds_brier": 0.0148,
+    "odds_rps": 0.0047
+  },
+  {
+    "match_id": 42,
+    "home": "Norway",
+    "away": "Senegal",
+    "score": "3-2",
+    "result": "home",
+    "matchday": 12,
+    "round": 2,
+    "group": "I",
+    "elo_gap": 53,
+    "venue": "neutral",
+    "prediction": {
+      "home_win": 0.3741,
+      "draw": 0.2908,
+      "away_win": 0.3352
+    },
+    "elo_pred": {
+      "h": 0.3712,
+      "d": 0.2911,
+      "a": 0.3377
+    },
+    "poisson_pred": {
+      "h": 0.355,
+      "d": 0.3312,
+      "a": 0.3138
+    },
+    "top_scores": [
+      [
+        "1-0",
+        0.1358
+      ],
+      [
+        "1-1",
+        0.135
+      ],
+      [
+        "0-0",
+        0.1261
+      ],
+      [
+        "0-1",
+        0.1253
+      ],
+      [
+        "2-0",
+        0.0731
+      ]
+    ],
+    "predicted_direction": "home",
+    "direction_correct": true,
+    "draw_detected": false,
+    "brier": 0.5887,
+    "rps": 0.252,
+    "score_hit": false,
+    "score_rank": null,
+    "odds_probs": {
+      "home_win": 0.3975,
+      "draw": 0.2896,
+      "away_win": 0.3129
+    },
+    "odds_brier": 0.5447,
+    "odds_rps": 0.2304
+  },
+  {
+    "match_id": 43,
+    "home": "Argentina",
+    "away": "Austria",
+    "score": "2-0",
+    "result": "home",
+    "matchday": 12,
+    "round": 2,
+    "group": "J",
+    "elo_gap": 295,
+    "venue": "neutral",
+    "prediction": {
+      "home_win": 0.457,
+      "draw": 0.2956,
+      "away_win": 0.2474
+    },
+    "elo_pred": {
+      "h": 0.4728,
+      "d": 0.2479,
+      "a": 0.2793
+    },
+    "poisson_pred": {
+      "h": 0.4598,
+      "d": 0.3104,
+      "a": 0.2298
+    },
+    "top_scores": [
+      [
+        "1-0",
+        0.1513
+      ],
+      [
+        "1-1",
+        0.1279
+      ],
+      [
+        "0-0",
+        0.1144
+      ],
+      [
+        "2-0",
+        0.1001
+      ],
+      [
+        "0-1",
+        0.0967
+      ]
+    ],
+    "predicted_direction": "home",
+    "direction_correct": true,
+    "draw_detected": false,
+    "brier": 0.4434,
+    "rps": 0.178,
+    "score_hit": true,
+    "score_rank": 4,
+    "odds_probs": {
+      "home_win": 0.6679,
+      "draw": 0.2133,
+      "away_win": 0.1188
+    },
+    "odds_brier": 0.1699,
+    "odds_rps": 0.0622
+  },
+  {
+    "match_id": 44,
+    "home": "Jordan",
+    "away": "Algeria",
+    "score": "1-2",
+    "result": "away",
+    "matchday": 12,
+    "round": 2,
+    "group": "J",
+    "elo_gap": 39,
+    "venue": "neutral",
+    "prediction": {
+      "home_win": 0.3398,
+      "draw": 0.2917,
+      "away_win": 0.3684
+    },
+    "elo_pred": {
+      "h": 0.341,
+      "d": 0.2934,
+      "a": 0.3656
+    },
+    "poisson_pred": {
+      "h": 0.3189,
+      "d": 0.3319,
+      "a": 0.3491
+    },
+    "top_scores": [
+      [
+        "1-1",
+        0.1351
+      ],
+      [
+        "0-1",
+        0.1348
+      ],
+      [
+        "1-0",
+        0.1271
+      ],
+      [
+        "0-0",
+        0.1269
+      ],
+      [
+        "1-2",
+        0.0718
+      ]
+    ],
+    "predicted_direction": "away",
+    "direction_correct": true,
+    "draw_detected": false,
+    "brier": 0.5995,
+    "rps": 0.2571,
+    "score_hit": true,
+    "score_rank": 5,
+    "odds_probs": {
+      "home_win": 0.1244,
+      "draw": 0.2168,
+      "away_win": 0.6588
+    },
+    "odds_brier": 0.1789,
+    "odds_rps": 0.066
+  },
+  {
+    "match_id": 45,
+    "home": "Portugal",
+    "away": "Uzbekistan",
+    "score": "5-0",
+    "result": "home",
+    "matchday": 13,
+    "round": 2,
+    "group": "K",
+    "elo_gap": 248,
+    "venue": "neutral",
+    "prediction": {
+      "home_win": 0.4384,
+      "draw": 0.2999,
+      "away_win": 0.2617
+    },
+    "elo_pred": {
+      "h": 0.4526,
+      "d": 0.2566,
+      "a": 0.2907
+    },
+    "poisson_pred": {
+      "h": 0.439,
+      "d": 0.3156,
+      "a": 0.2453
+    },
+    "top_scores": [
+      [
+        "1-0",
+        0.1486
+      ],
+      [
+        "1-1",
+        0.13
+      ],
+      [
+        "0-0",
+        0.1166
+      ],
+      [
+        "0-1",
+        0.102
+      ],
+      [
+        "2-0",
+        0.0947
+      ]
+    ],
+    "predicted_direction": "home",
+    "direction_correct": true,
+    "draw_detected": false,
+    "brier": 0.4738,
+    "rps": 0.1919,
+    "score_hit": false,
+    "score_rank": null,
+    "odds_probs": {
+      "home_win": 0.8509,
+      "draw": 0.1034,
+      "away_win": 0.0456
+    },
+    "odds_brier": 0.035,
+    "odds_rps": 0.0121
+  },
+  {
+    "match_id": 46,
+    "home": "England",
+    "away": "Ghana",
+    "score": "0-0",
+    "result": "draw",
+    "matchday": 13,
+    "round": 2,
+    "group": "L",
+    "elo_gap": 422,
+    "venue": "neutral",
+    "prediction": {
+      "home_win": 0.4991,
+      "draw": 0.2934,
+      "away_win": 0.2075
+    },
+    "elo_pred": {
+      "h": 0.5278,
+      "d": 0.2237,
+      "a": 0.2485
+    },
+    "poisson_pred": {
+      "h": 0.5155,
+      "d": 0.2941,
+      "a": 0.1905
+    },
+    "top_scores": [
+      [
+        "1-0",
+        0.1581
+      ],
+      [
+        "1-1",
+        0.121
+      ],
+      [
+        "2-0",
+        0.1148
+      ],
+      [
+        "0-0",
+        0.1089
+      ],
+      [
+        "2-1",
+        0.0879
+      ]
+    ],
+    "predicted_direction": "home",
+    "direction_correct": false,
+    "draw_detected": true,
+    "brier": 0.7914,
+    "rps": 0.1461,
+    "score_hit": true,
+    "score_rank": 4,
+    "odds_probs": {
+      "home_win": 0.8195,
+      "draw": 0.1301,
+      "away_win": 0.0504
+    },
+    "odds_brier": 1.431,
+    "odds_rps": 0.3371
+  },
+  {
+    "match_id": 47,
+    "home": "Panama",
+    "away": "Croatia",
+    "score": "0-1",
+    "result": "away",
+    "matchday": 13,
+    "round": 2,
+    "group": "L",
+    "elo_gap": 199,
+    "venue": "neutral",
+    "prediction": {
+      "home_win": 0.2797,
+      "draw": 0.2972,
+      "away_win": 0.423
+    },
+    "elo_pred": {
+      "h": 0.3027,
+      "d": 0.2655,
+      "a": 0.4318
+    },
+    "poisson_pred": {
+      "h": 0.262,
+      "d": 0.3204,
+      "a": 0.4175
+    },
+    "top_scores": [
+      [
+        "0-1",
+        0.1455
+      ],
+      [
+        "1-1",
+        0.1318
+      ],
+      [
+        "0-0",
+        0.1189
+      ],
+      [
+        "1-0",
+        0.1076
+      ],
+      [
+        "0-2",
+        0.0891
+      ]
+    ],
+    "predicted_direction": "away",
+    "direction_correct": true,
+    "draw_detected": false,
+    "brier": 0.4995,
+    "rps": 0.2055,
+    "score_hit": true,
+    "score_rank": 1,
+    "odds_probs": {
+      "home_win": 0.1162,
+      "draw": 0.2089,
+      "away_win": 0.6749
+    },
+    "odds_brier": 0.1628,
+    "odds_rps": 0.0596
+  },
+  {
+    "match_id": 48,
+    "home": "Colombia",
+    "away": "DR Congo",
+    "score": "0-0",
+    "result": "draw",
+    "matchday": 13,
+    "round": 2,
+    "group": "K",
+    "elo_gap": 448,
+    "venue": "neutral",
+    "prediction": {
+      "home_win": 0.5089,
+      "draw": 0.2907,
+      "away_win": 0.2004
+    },
+    "elo_pred": {
+      "h": 0.5391,
+      "d": 0.2186,
+      "a": 0.2423
+    },
+    "poisson_pred": {
+      "h": 0.5267,
+      "d": 0.2904,
+      "a": 0.1829
+    },
+    "top_scores": [
+      [
+        "1-0",
+        0.1593
+      ],
+      [
+        "1-1",
+        0.1194
+      ],
+      [
+        "2-0",
+        0.1178
+      ],
+      [
+        "0-0",
+        0.1078
+      ],
+      [
+        "2-1",
+        0.0883
+      ]
+    ],
+    "predicted_direction": "home",
+    "direction_correct": false,
+    "draw_detected": true,
+    "brier": 0.8022,
+    "rps": 0.1496,
+    "score_hit": true,
+    "score_rank": 4,
+    "odds_probs": {
+      "home_win": 0.6225,
+      "draw": 0.2429,
+      "away_win": 0.1346
+    },
+    "odds_brier": 0.9788,
+    "odds_rps": 0.2028
+  }
+]

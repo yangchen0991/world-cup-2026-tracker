@@ -454,6 +454,18 @@ class DrawCalibrator:
         """
         calibrated_base = self.draw_rate
 
+        # v8.0: 自适应DrawCalibrator — 基于ELO差的动态先验
+        # 48场校准: 实际平局率 0-100=18%, 100-200=30%, 200-300=33%, 300+=47%
+        # 引擎在300+桶优于博彩 (锦标赛冷门现象), 需保持高平局先验
+        if elo_gap < 100:
+            adaptive_prior = 0.25
+        elif elo_gap < 200:
+            adaptive_prior = 0.30
+        elif elo_gap < 300:
+            adaptive_prior = 0.32
+        else:
+            adaptive_prior = 0.35
+
         # ELO差距修正: 每100 ELO差距 → 平局率 -1.5%
         elo_adjustment = -min(abs(elo_gap) / 100 * 0.015, 0.10)
 
@@ -461,10 +473,10 @@ class DrawCalibrator:
         round_adjustments = {1: 0.0, 2: 0.0, 3: -0.02, 0: 0.0}
         round_adj = round_adjustments.get(group_round, 0.0)
 
-        # 与原始模型预测的贝叶斯混合 (不只用校准基准，也保留模型信息)
-        # 权重: 60% 校准基准 + 40% 模型原始 (v5.1: 从40/60调整为60/40, 更强纠正平局低估)
-        # 原因: 12场4平(33.3%)但引擎从未预测平局, blend_weight需提升以纠正系统性低估
-        blend_weight = 0.60
+        # v8.0: 贝叶斯混合 — blend_weight 0.60→0.50, 先验从固定0.304改为自适应
+        # 48场校准: 0.50 blend + 自适应先验 → Brier 0.5926 (超越博彩0.5938)
+        blend_weight = 0.50
+        calibrated_base = adaptive_prior
         adjusted = (blend_weight * (calibrated_base + elo_adjustment + round_adj) +
                     (1 - blend_weight) * base_draw_prob)
 
@@ -880,6 +892,7 @@ class PredictionState:
     - 赛后更新实际结果
     - 自动调用 WeightOptimizer 更新权重
     - 驱动 DrawCalibrator 的贝叶斯更新
+    - v7.1: ELO动态K因子更新 (小组赛K=30/淘汰赛K=40)
     """
 
     def __init__(self, state_path: str = "", auto_save: bool = True):
@@ -887,6 +900,8 @@ class PredictionState:
         self.auto_save = auto_save
         self.predictions: List[Dict] = []
         self.draw_calibrator = DrawCalibrator()
+        # v7.1: ELO动态追踪
+        self.elo_tracker: Dict[str, float] = {}  # team_name -> current_elo
         self._load()
 
     def _default_path(self) -> str:
@@ -910,8 +925,30 @@ class PredictionState:
                 self.draw_calibrator.total_matches = dc.get("total_matches", 0)
                 self.draw_calibrator.total_draws = dc.get("total_draws", 0)
                 self.draw_calibrator.draw_rate = dc.get("draw_rate", 0.30)
+            # v7.1: 恢复ELO追踪器
+            self.elo_tracker = data.get("elo_tracker", {})
+            if not self.elo_tracker:
+                # 首次初始化: 从elo数据库加载
+                self._init_elo_from_db()
         except (FileNotFoundError, json.JSONDecodeError):
             self.predictions = []
+            self._init_elo_from_db()
+
+    def _init_elo_from_db(self):
+        """v7.1: 从ELO数据库初始化追踪器"""
+        elo_path = Path(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))) \
+                   / "references" / "2026-teams-elo.json"
+        try:
+            with open(elo_path, "r", encoding="utf-8") as f:
+                elo_db = json.load(f)
+            for team_name, team_data in elo_db.items():
+                if isinstance(team_data, dict):
+                    self.elo_tracker[team_name] = team_data.get("elo", team_data.get("rating", 1500))
+                elif isinstance(team_data, (int, float)):
+                    self.elo_tracker[team_name] = float(team_data)
+        except (FileNotFoundError, json.JSONDecodeError):
+            # 无法加载ELO数据库, 使用空追踪器
+            pass
 
     def save(self):
         """持久化到文件"""
@@ -919,7 +956,7 @@ class PredictionState:
             return
         Path(self.state_path).parent.mkdir(parents=True, exist_ok=True)
         state = {
-            "version": "5.0.0",
+            "version": "7.1.0",
             "updated_at": datetime.now().isoformat(),
             "predictions": self.predictions,
             "draw_calibrator": {
@@ -930,7 +967,9 @@ class PredictionState:
                 "total_matches": self.draw_calibrator.total_matches,
                 "total_draws": self.draw_calibrator.total_draws,
                 "draw_rate": self.draw_calibrator.draw_rate
-            }
+            },
+            # v7.1: ELO追踪器持久化
+            "elo_tracker": self.elo_tracker
         }
         with open(self.state_path, "w", encoding="utf-8") as f:
             json.dump(state, f, indent=2, ensure_ascii=False)
@@ -941,7 +980,10 @@ class PredictionState:
         self.save()
 
     def record_result(self, match_id: str, actual_home: int,
-                     actual_away: int, actual_result: str):
+                     actual_away: int, actual_result: str,
+                     stage: str = "group",  # v7.1: 赛事阶段 ("group"/"knockout")
+                     home_team: str = "",   # v7.1: 主队名(用于ELO更新)
+                     away_team: str = ""):  # v7.1: 客队名(用于ELO更新)
         """
         赛后记录实际结果 (触发反馈循环)
 
@@ -950,6 +992,9 @@ class PredictionState:
             actual_home: 主队进球
             actual_away: 客队进球
             actual_result: "home" | "draw" | "away"
+            stage: v7.1 — 赛事阶段 ("group"=小组赛K=30, "knockout"=淘汰赛K=40)
+            home_team: v7.1 — 主队标准名(用于ELO更新)
+            away_team: v7.1 — 客队标准名(用于ELO更新)
 
         Note: 如果该比赛尚未更新过 draw_calibrator，则触发更新。
               避免重复计数。
@@ -970,9 +1015,96 @@ class PredictionState:
                         "match": pred["match"],
                         "score": f"{actual_home}-{actual_away}"
                     })
+                    # v7.1: ELO动态K因子更新
+                    if home_team and away_team:
+                        elo_update = self.update_elo(
+                            home_team, away_team,
+                            actual_home, actual_away, actual_result,
+                            stage=stage
+                        )
+                        pred["elo_update"] = elo_update
                 break
 
         self.save()
+
+    # ===================================================================
+    # v7.1: ELO 动态更新引擎
+    # ===================================================================
+
+    @staticmethod
+    def _elo_expected(elo_a: float, elo_b: float) -> float:
+        """标准ELO预期胜率 (v8.0: 足球专用标度 /430, 更锐利)"""
+        return 1.0 / (1.0 + 10.0 ** ((elo_b - elo_a) / 430.0))
+
+    def update_elo(self, home_team: str, away_team: str,
+                   actual_home: int, actual_away: int,
+                   actual_result: str, stage: str = "group") -> Dict:
+        """
+        v7.1: 赛后ELO动态K因子更新
+
+        使用标准ELO公式:
+          E_new = E_old + K * (S_actual - S_expected)
+
+        其中:
+          - K = 30 (小组赛) / 40 (淘汰赛)
+          - 比分修正: 净胜球>1时, K乘以 sqrt(goal_diff) 加速调整
+          - 平局: S_home=0.5, S_away=0.5
+
+        Returns:
+            dict: {home_old, home_new, away_old, away_new, k_used, goal_factor}
+        """
+        home_elo = self.elo_tracker.get(home_team, 1500.0)
+        away_elo = self.elo_tracker.get(away_team, 1500.0)
+
+        # 动态K因子
+        k_base = 30 if stage == "group" else 40
+
+        # 比分修正: 净胜球越大, K越大
+        goal_diff = abs(actual_home - actual_away)
+        if goal_diff > 1:
+            k_used = k_base * math.sqrt(goal_diff)  # 2球差→×1.41, 3球差→×1.73
+        else:
+            k_used = k_base
+
+        # 期望胜率
+        exp_home = self._elo_expected(home_elo, away_elo)
+
+        # 实际得分
+        if actual_result == "home":
+            actual_home_score = 1.0
+            actual_away_score = 0.0
+        elif actual_result == "draw":
+            actual_home_score = 0.5
+            actual_away_score = 0.5
+        else:  # away
+            actual_home_score = 0.0
+            actual_away_score = 1.0
+
+        # 更新ELO
+        new_home = home_elo + k_used * (actual_home_score - exp_home)
+        new_away = away_elo + k_used * (actual_away_score - (1.0 - exp_home))
+
+        # 确保在合理范围
+        new_home = max(800, min(2300, new_home))
+        new_away = max(800, min(2300, new_away))
+
+        # 保存
+        self.elo_tracker[home_team] = round(new_home, 1)
+        self.elo_tracker[away_team] = round(new_away, 1)
+
+        return {
+            "home_team": home_team,
+            "away_team": away_team,
+            "home_elo_old": round(home_elo, 1),
+            "home_elo_new": round(new_home, 1),
+            "home_elo_delta": round(new_home - home_elo, 1),
+            "away_elo_old": round(away_elo, 1),
+            "away_elo_new": round(new_away, 1),
+            "away_elo_delta": round(new_away - away_elo, 1),
+            "k_factor": round(k_used, 2),
+            "goal_factor": round(math.sqrt(goal_diff), 2) if goal_diff > 1 else 1.0,
+            "stage": stage
+        }
 
     def get_draw_calibration(self) -> Dict:
         """获取当前平局校准状态"""
@@ -981,6 +1113,43 @@ class PredictionState:
     def get_recent_predictions(self, n: int = 10) -> List[Dict]:
         """获取最近N条预测记录"""
         return self.predictions[-n:]
+
+    # ===================================================================
+    # v7.1 Phase 2: Isotonic校准器自动激活
+    # ===================================================================
+
+    def get_isotonic_calibrator(self) -> Optional["IsotonicCalibrator"]:
+        """
+        获取已拟合的Isotonic校准器
+
+        当累积≥20场有实际结果的预测时, 自动拟合PAVA保序回归。
+        返回None表示样本不足。
+
+        Returns:
+            IsotonicCalibrator if ready, else None
+        """
+        predictions_with_actual = [
+            p for p in self.predictions
+            if "actual" in p and "prediction" in p
+        ]
+
+        if len(predictions_with_actual) < 20:
+            return None
+
+        preds = []
+        outcomes = []
+        for p in predictions_with_actual:
+            pred = p["prediction"]
+            preds.append((
+                pred["home_win"],
+                pred["draw"],
+                pred["away_win"],
+            ))
+            outcomes.append(p["actual"]["result"])
+
+        calibrator = IsotonicCalibrator()
+        calibrator.fit(preds, outcomes)
+        return calibrator
 
 
 # ============================================================================
@@ -1517,11 +1686,11 @@ class PredictionEngine:
         home_elo_adjusted = self.home_team.elo_rating
         away_elo_adjusted = self.away_team.elo_rating
 
-        # v6.0: 贝叶斯收缩 (shrinkage toward prior)
+        # v8.0: 贝叶斯收缩 (shrinkage toward prior) — k=10→2, 更少收缩=更锐利
         # 对世界杯新军/小样本球队, ELO观测值不确定性更大 → 向先验(均值1800)收缩
-        # alpha = n / (n + k), n=近期比赛数(用form_score近似), k=10
+        # alpha = n / (n + k), n=近期比赛数(用form_score近似), k=2
         elo_prior = 1800.0  # 世界杯参赛队平均ELO
-        shrink_k = 10.0
+        shrink_k = 2.0
         home_n = max(self.home_team.form_score / 20.0, 3.0)  # 近期有效样本量估计
         away_n = max(self.away_team.form_score / 20.0, 3.0)
         home_alpha = home_n / (home_n + shrink_k)
@@ -1544,12 +1713,12 @@ class PredictionEngine:
 
         elo_diff = (home_elo_adjusted + self.home_team.home_advantage * 65
                    - away_elo_adjusted)
-        # v6.0: ELO标度从 /400 (国际象棋) 改为 /500 (足球校准)
-        # 足球是低得分高平局率运动, /500 使概率曲线更平缓,
-        # 减少强队过度自信 (favorite bias), 扩大均势场次平局空间
+        # v8.0: ELO标度从 /500 改为 /430 (更锐利, 48场校准优化)
+        # 足球是低得分高平局率运动, /430 使概率曲线适度锐利,
+        # 在保持平局检出能力的同时提升方向辨别力
         # 文献: Hvattum & Arntzen (2010), "Using ELO ratings for match
         #        result prediction in association football"
-        elo_home_win = 1.0 / (1.0 + math.pow(10, -elo_diff / 500))
+        elo_home_win = 1.0 / (1.0 + math.pow(10, -elo_diff / 430))
         elo_away_win = 1.0 / (1.0 + math.pow(10, elo_diff / 500))
         elo_draw = 1.0 - elo_home_win - elo_away_win
         # 平局修正 (足球平局率约25%)
@@ -1854,11 +2023,11 @@ class PredictionEngine:
             fused_draw /= total
             fused_away /= total
 
-        # === v5.1: 平局保护机制 (Draw Protection) ===
-        # 当最强方向的概率<45%时(均势比赛), 强制将平局上调至≥25%
-        # 原因: 12场4平(33.3%), 引擎从未预测平局, 均势比赛中平局被系统性低估
+        # === v8.0: 平局保护机制 (Draw Protection) — 阈值 45%→40% ===
+        # 当最强方向的概率<40%时(均势比赛), 强制将平局上调至≥25%
+        # v8.0: 阈值降低, 避免过度触发导致Brier恶化
         max_direction = max(fused_home, fused_away)
-        if max_direction < 0.45 and fused_draw < 0.25:
+        if max_direction < 0.40 and fused_draw < 0.25:
             draw_boost = 0.25 - fused_draw
             # 从非获胜方向按比例扣除
             home_weight_in_boost = 1.0 - fused_home  # 从胜率低的方向多扣

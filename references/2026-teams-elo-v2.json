@@ -1,0 +1,260 @@
+{
+  "version": "8.0.0",
+  "source": "Full recalibration from 48 matches (2026-06-24)",
+  "base_source": "trueline.online/elo + eloratings.net (initial)",
+  "fetched_at": "2026-06-24T20:51:50.567573",
+  "method": "ELO dynamic K-factor: K=30*sqrt(goal_diff), /430 scale, home+100/co_host+40",
+  "matches_processed": 48,
+  "teams": {
+    "Spain": {
+      "elo": 2161.4,
+      "initial_elo": 2172.0,
+      "delta": -10.6
+    },
+    "Argentina": {
+      "elo": 2125.8,
+      "initial_elo": 2113.0,
+      "delta": 12.8
+    },
+    "France": {
+      "elo": 2076.8,
+      "initial_elo": 2062.0,
+      "delta": 14.8
+    },
+    "England": {
+      "elo": 2045.0,
+      "initial_elo": 2042.0,
+      "delta": 3.0
+    },
+    "Colombia": {
+      "elo": 1993.6,
+      "initial_elo": 1998.0,
+      "delta": -4.4
+    },
+    "Portugal": {
+      "elo": 1978.1,
+      "initial_elo": 1976.0,
+      "delta": 2.1
+    },
+    "Brazil": {
+      "elo": 1976.2,
+      "initial_elo": 1978.0,
+      "delta": -1.8
+    },
+    "Netherlands": {
+      "elo": 1967.3,
+      "initial_elo": 1959.0,
+      "delta": 8.3
+    },
+    "Norway": {
+      "elo": 1942.0,
+      "initial_elo": 1922.0,
+      "delta": 20.0
+    },
+    "Croatia": {
+      "elo": 1924.4,
+      "initial_elo": 1932.0,
+      "delta": -7.6
+    },
+    "Germany": {
+      "elo": 1923.8,
+      "initial_elo": 1910.0,
+      "delta": 13.8
+    },
+    "Ecuador": {
+      "elo": 1896.3,
+      "initial_elo": 1933.0,
+      "delta": -36.7
+    },
+    "Switzerland": {
+      "elo": 1894.9,
+      "initial_elo": 1897.0,
+      "delta": -2.1
+    },
+    "Japan": {
+      "elo": 1892.2,
+      "initial_elo": 1878.0,
+      "delta": 14.2
+    },
+    "Mexico": {
+      "elo": 1871.3,
+      "initial_elo": 1857.0,
+      "delta": 14.3
+    },
+    "Uruguay": {
+      "elo": 1869.8,
+      "initial_elo": 1890.0,
+      "delta": -20.2
+    },
+    "Senegal": {
+      "elo": 1845.7,
+      "initial_elo": 1869.0,
+      "delta": -23.3
+    },
+    "Belgium": {
+      "elo": 1839.1,
+      "initial_elo": 1850.0,
+      "delta": -10.9
+    },
+    "Turkey": {
+      "elo": 1836.1,
+      "initial_elo": 1880.0,
+      "delta": -43.9
+    },
+    "Paraguay": {
+      "elo": 1824.8,
+      "initial_elo": 1833.0,
+      "delta": -8.2
+    },
+    "Morocco": {
+      "elo": 1821.5,
+      "initial_elo": 1806.0,
+      "delta": 15.5
+    },
+    "Austria": {
+      "elo": 1806.1,
+      "initial_elo": 1818.0,
+      "delta": -11.9
+    },
+    "Canada": {
+      "elo": 1805.0,
+      "initial_elo": 1805.0,
+      "delta": 0.0
+    },
+    "United States": {
+      "elo": 1789.2,
+      "initial_elo": 1747.0,
+      "delta": 42.2
+    },
+    "South Korea": {
+      "elo": 1785.9,
+      "initial_elo": 1784.0,
+      "delta": 1.9
+    },
+    "Australia": {
+      "elo": 1783.8,
+      "initial_elo": 1774.0,
+      "delta": 9.8
+    },
+    "Iran": {
+      "elo": 1749.9,
+      "initial_elo": 1755.0,
+      "delta": -5.1
+    },
+    "Algeria": {
+      "elo": 1736.0,
+      "initial_elo": 1728.0,
+      "delta": 8.0
+    },
+    "Czechia": {
+      "elo": 1710.1,
+      "initial_elo": 1731.0,
+      "delta": -20.9
+    },
+    "Panama": {
+      "elo": 1706.0,
+      "initial_elo": 1733.0,
+      "delta": -27.0
+    },
+    "Uzbekistan": {
+      "elo": 1705.6,
+      "initial_elo": 1728.0,
+      "delta": -22.4
+    },
+    "Jordan": {
+      "elo": 1680.1,
+      "initial_elo": 1689.0,
+      "delta": -8.9
+    },
+    "Egypt": {
+      "elo": 1678.8,
+      "initial_elo": 1659.0,
+      "delta": 19.8
+    },
+    "Sweden": {
+      "elo": 1676.1,
+      "initial_elo": 1660.0,
+      "delta": 16.1
+    },
+    "Ivory Coast": {
+      "elo": 1668.2,
+      "initial_elo": 1650.0,
+      "delta": 18.2
+    },
+    "Ghana": {
+      "elo": 1651.5,
+      "initial_elo": 1620.0,
+      "delta": 31.5
+    },
+    "Côte d'Ivoire": {
+      "elo": 1650.0,
+      "initial_elo": 1650.0,
+      "delta": 0.0
+    },
+    "Scotland": {
+      "elo": 1647.2,
+      "initial_elo": 1645.0,
+      "delta": 2.2
+    },
+    "Saudi Arabia": {
+      "elo": 1640.3,
+      "initial_elo": 1635.0,
+      "delta": 5.3
+    },
+    "Tunisia": {
+      "elo": 1591.4,
+      "initial_elo": 1630.0,
+      "delta": -38.6
+    },
+    "Iraq": {
+      "elo": 1588.5,
+      "initial_elo": 1600.0,
+      "delta": -11.5
+    },
+    "Bosnia & Herzegovina": {
+      "elo": 1581.7,
+      "initial_elo": 1580.0,
+      "delta": 1.7
+    },
+    "DR Congo": {
+      "elo": 1574.7,
+      "initial_elo": 1550.0,
+      "delta": 24.7
+    },
+    "Qatar": {
+      "elo": 1550.4,
+      "initial_elo": 1550.0,
+      "delta": 0.4
+    },
+    "Haiti": {
+      "elo": 1534.1,
+      "initial_elo": 1550.0,
+      "delta": -15.9
+    },
+    "Cape Verde": {
+      "elo": 1525.5,
+      "initial_elo": 1500.0,
+      "delta": 25.5
+    },
+    "Curacao": {
+      "elo": 1504.7,
+      "initial_elo": 1500.0,
+      "delta": 4.7
+    },
+    "South Africa": {
+      "elo": 1504.6,
+      "initial_elo": 1500.0,
+      "delta": 4.6
+    },
+    "Curaçao": {
+      "elo": 1500.0,
+      "initial_elo": 1500.0,
+      "delta": 0.0
+    },
+    "New Zealand": {
+      "elo": 1496.1,
+      "initial_elo": 1500.0,
+      "delta": -3.9
+    }
+  }
+}

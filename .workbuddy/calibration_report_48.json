@@ -1,0 +1,1015 @@
+{
+  "generated_at": "2026-06-24T18:28:39.738940",
+  "sample_size": 48,
+  "results_distribution": {
+    "home": 24,
+    "draw": 16,
+    "away": 8,
+    "home_rate": 0.5,
+    "draw_rate": 0.3333,
+    "away_rate": 0.1667
+  },
+  "overall_metrics": {
+    "direction_accuracy": 0.5833,
+    "direction_correct": 28,
+    "avg_brier": 0.5926,
+    "avg_rps": 0.1843,
+    "ece": 0.0817,
+    "draw_detection_rate": 1.0,
+    "draws_detected": 16,
+    "total_draws": 16
+  },
+  "dimension_1_direction_trend": {
+    "by_round": {
+      "R1": {
+        "n": 24,
+        "correct": 11,
+        "accuracy": 0.4583
+      },
+      "R2": {
+        "n": 24,
+        "correct": 17,
+        "accuracy": 0.7083
+      }
+    },
+    "by_matchday": {
+      "MD1": {
+        "n": 2,
+        "correct": 2,
+        "accuracy": 1.0
+      },
+      "MD2": {
+        "n": 2,
+        "correct": 1,
+        "accuracy": 0.5
+      },
+      "MD3": {
+        "n": 4,
+        "correct": 1,
+        "accuracy": 0.25
+      },
+      "MD4": {
+        "n": 4,
+        "correct": 2,
+        "accuracy": 0.5
+      },
+      "MD5": {
+        "n": 4,
+        "correct": 0,
+        "accuracy": 0.0
+      },
+      "MD6": {
+        "n": 4,
+        "correct": 3,
+        "accuracy": 0.75
+      },
+      "MD7": {
+        "n": 4,
+        "correct": 2,
+        "accuracy": 0.5
+      },
+      "MD8": {
+        "n": 4,
+        "correct": 3,
+        "accuracy": 0.75
+      },
+      "MD9": {
+        "n": 4,
+        "correct": 3,
+        "accuracy": 0.75
+      },
+      "MD10": {
+        "n": 4,
+        "correct": 3,
+        "accuracy": 0.75
+      },
+      "MD11": {
+        "n": 4,
+        "correct": 2,
+        "accuracy": 0.5
+      },
+      "MD12": {
+        "n": 4,
+        "correct": 4,
+        "accuracy": 1.0
+      },
+      "MD13": {
+        "n": 4,
+        "correct": 2,
+        "accuracy": 0.5
+      }
+    }
+  },
+  "dimension_2_draw_detection": {
+    "total_draws": 16,
+    "draws_detected": 16,
+    "draws_missed": 0,
+    "detection_rate": 1.0,
+    "detected_detail": [
+      {
+        "match_id": 3,
+        "home": "Canada",
+        "away": "Bosnia & Herzegovina",
+        "draw_prob": 0.2722,
+        "elo_gap": 225
+      },
+      {
+        "match_id": 7,
+        "home": "Brazil",
+        "away": "Morocco",
+        "draw_prob": 0.2995,
+        "elo_gap": 172
+      },
+      {
+        "match_id": 8,
+        "home": "Qatar",
+        "away": "Switzerland",
+        "draw_prob": 0.3009,
+        "elo_gap": 347
+      },
+      {
+        "match_id": 10,
+        "home": "Netherlands",
+        "away": "Japan",
+        "draw_prob": 0.2887,
+        "elo_gap": 81
+      },
+      {
+        "match_id": 13,
+        "home": "Spain",
+        "away": "Cape Verde",
+        "draw_prob": 0.2664,
+        "elo_gap": 672
+      },
+      {
+        "match_id": 14,
+        "home": "Belgium",
+        "away": "Egypt",
+        "draw_prob": 0.2979,
+        "elo_gap": 191
+      },
+      {
+        "match_id": 15,
+        "home": "Saudi Arabia",
+        "away": "Uruguay",
+        "draw_prob": 0.2993,
+        "elo_gap": 255
+      },
+      {
+        "match_id": 16,
+        "home": "Iran",
+        "away": "New Zealand",
+        "draw_prob": 0.2993,
+        "elo_gap": 255
+      },
+      {
+        "match_id": 20,
+        "home": "Austria",
+        "away": "Jordan",
+        "draw_prob": 0.303,
+        "elo_gap": 129
+      },
+      {
+        "match_id": 21,
+        "home": "Portugal",
+        "away": "DR Congo",
+        "draw_prob": 0.293,
+        "elo_gap": 426
+      },
+      {
+        "match_id": 25,
+        "home": "Czechia",
+        "away": "South Africa",
+        "draw_prob": 0.3014,
+        "elo_gap": 231
+      },
+      {
+        "match_id": 35,
+        "home": "Ecuador",
+        "away": "Curacao",
+        "draw_prob": 0.2922,
+        "elo_gap": 433
+      },
+      {
+        "match_id": 38,
+        "home": "Belgium",
+        "away": "Iran",
+        "draw_prob": 0.2877,
+        "elo_gap": 95
+      },
+      {
+        "match_id": 39,
+        "home": "Uruguay",
+        "away": "Cape Verde",
+        "draw_prob": 0.2966,
+        "elo_gap": 390
+      },
+      {
+        "match_id": 46,
+        "home": "England",
+        "away": "Ghana",
+        "draw_prob": 0.2934,
+        "elo_gap": 422
+      },
+      {
+        "match_id": 48,
+        "home": "Colombia",
+        "away": "DR Congo",
+        "draw_prob": 0.2907,
+        "elo_gap": 448
+      }
+    ],
+    "missed_detail": []
+  },
+  "dimension_3_elo_buckets": {
+    "0-100": {
+      "n": 11,
+      "direction_correct": 8,
+      "direction_accuracy": 0.7273,
+      "draws": 2,
+      "draws_detected": 2,
+      "draw_detection_rate": 1.0,
+      "avg_brier": 0.592
+    },
+    "100-200": {
+      "n": 10,
+      "direction_correct": 5,
+      "direction_accuracy": 0.5,
+      "draws": 3,
+      "draws_detected": 3,
+      "draw_detection_rate": 1.0,
+      "avg_brier": 0.6287
+    },
+    "200-300": {
+      "n": 12,
+      "direction_correct": 7,
+      "direction_accuracy": 0.5833,
+      "draws": 4,
+      "draws_detected": 4,
+      "draw_detection_rate": 1.0,
+      "avg_brier": 0.5853
+    },
+    "300+": {
+      "n": 15,
+      "direction_correct": 8,
+      "direction_accuracy": 0.5333,
+      "draws": 7,
+      "draws_detected": 7,
+      "draw_detection_rate": 1.0,
+      "avg_brier": 0.5747
+    }
+  },
+  "dimension_4_score_accuracy": {
+    "top1_hit_rate": 0.0833,
+    "top3_hit_rate": 0.2917,
+    "top5_hit_rate": 0.5,
+    "top1_hits": 4,
+    "top3_hits": 14,
+    "top5_hits": 24,
+    "missed_detail": [
+      {
+        "match_id": 2,
+        "home": "South Korea",
+        "away": "Czechia",
+        "actual": "2-1",
+        "top5": [
+          [
+            "1-0",
+            0.1358
+          ],
+          [
+            "1-1",
+            0.135
+          ],
+          [
+            "0-0",
+            0.1261
+          ],
+          [
+            "0-1",
+            0.1253
+          ],
+          [
+            "2-0",
+            0.0731
+          ]
+        ]
+      },
+      {
+        "match_id": 4,
+        "home": "United States",
+        "away": "Paraguay",
+        "actual": "4-1",
+        "top5": [
+          [
+            "1-0",
+            0.1465
+          ],
+          [
+            "1-1",
+            0.1313
+          ],
+          [
+            "0-0",
+            0.1182
+          ],
+          [
+            "0-1",
+            0.1059
+          ],
+          [
+            "2-0",
+            0.0908
+          ]
+        ]
+      },
+      {
+        "match_id": 6,
+        "home": "Australia",
+        "away": "Turkey",
+        "actual": "2-0",
+        "top5": [
+          [
+            "0-1",
+            0.1395
+          ],
+          [
+            "1-1",
+            0.1342
+          ],
+          [
+            "0-0",
+            0.1234
+          ],
+          [
+            "1-0",
+            0.1188
+          ],
+          [
+            "0-2",
+            0.0788
+          ]
+        ]
+      },
+      {
+        "match_id": 9,
+        "home": "Germany",
+        "away": "Curacao",
+        "actual": "7-1",
+        "top5": [
+          [
+            "1-0",
+            0.1575
+          ],
+          [
+            "1-1",
+            0.1217
+          ],
+          [
+            "2-0",
+            0.1134
+          ],
+          [
+            "0-0",
+            0.1094
+          ],
+          [
+            "2-1",
+            0.0877
+          ]
+        ]
+      },
+      {
+        "match_id": 10,
+        "home": "Netherlands",
+        "away": "Japan",
+        "actual": "2-2",
+        "top5": [
+          [
+            "1-0",
+            0.1378
+          ],
+          [
+            "1-1",
+            0.1346
+          ],
+          [
+            "0-0",
+            0.1247
+          ],
+          [
+            "0-1",
+            0.1218
+          ],
+          [
+            "2-0",
+            0.0761
+          ]
+        ]
+      },
+      {
+        "match_id": 12,
+        "home": "Sweden",
+        "away": "Tunisia",
+        "actual": "5-1",
+        "top5": [
+          [
+            "1-1",
+            0.1351
+          ],
+          [
+            "1-0",
+            0.1342
+          ],
+          [
+            "0-1",
+            0.1282
+          ],
+          [
+            "0-0",
+            0.1273
+          ],
+          [
+            "2-1",
+            0.0712
+          ]
+        ]
+      },
+      {
+        "match_id": 16,
+        "home": "Iran",
+        "away": "New Zealand",
+        "actual": "2-2",
+        "top5": [
+          [
+            "1-0",
+            0.149
+          ],
+          [
+            "1-1",
+            0.1297
+          ],
+          [
+            "0-0",
+            0.1162
+          ],
+          [
+            "0-1",
+            0.1012
+          ],
+          [
+            "2-0",
+            0.0955
+          ]
+        ]
+      },
+      {
+        "match_id": 17,
+        "home": "France",
+        "away": "Senegal",
+        "actual": "3-1",
+        "top5": [
+          [
+            "1-0",
+            0.1452
+          ],
+          [
+            "1-1",
+            0.132
+          ],
+          [
+            "0-0",
+            0.1192
+          ],
+          [
+            "0-1",
+            0.1083
+          ],
+          [
+            "2-0",
+            0.0884
+          ]
+        ]
+      },
+      {
+        "match_id": 18,
+        "home": "Iraq",
+        "away": "Norway",
+        "actual": "1-4",
+        "top5": [
+          [
+            "0-1",
+            0.1528
+          ],
+          [
+            "1-1",
+            0.1266
+          ],
+          [
+            "0-0",
+            0.1132
+          ],
+          [
+            "0-2",
+            0.1032
+          ],
+          [
+            "1-0",
+            0.0938
+          ]
+        ]
+      },
+      {
+        "match_id": 19,
+        "home": "Argentina",
+        "away": "Algeria",
+        "actual": "3-0",
+        "top5": [
+          [
+            "1-0",
+            0.1562
+          ],
+          [
+            "1-1",
+            0.1232
+          ],
+          [
+            "2-0",
+            0.1105
+          ],
+          [
+            "0-0",
+            0.1104
+          ],
+          [
+            "2-1",
+            0.0871
+          ]
+        ]
+      }
+    ]
+  },
+  "dimension_5_engine_vs_odds": {
+    "engine_better": 19,
+    "odds_better": 28,
+    "tie": 0,
+    "detail": [
+      {
+        "match_id": 1,
+        "home": "Mexico",
+        "away": "South Africa",
+        "engine_brier": 0.2683,
+        "odds_brier": 0.982,
+        "engine_rps": 0.0982,
+        "odds_rps": 0.4834
+      },
+      {
+        "match_id": 3,
+        "home": "Canada",
+        "away": "Bosnia & Herzegovina",
+        "engine_brier": 0.86,
+        "odds_brier": 0.7929,
+        "engine_rps": 0.1651,
+        "odds_rps": 0.1344
+      },
+      {
+        "match_id": 4,
+        "home": "United States",
+        "away": "Paraguay",
+        "engine_brier": 0.4704,
+        "odds_brier": 0.4467,
+        "engine_rps": 0.1966,
+        "odds_rps": 0.184
+      },
+      {
+        "match_id": 5,
+        "home": "Haiti",
+        "away": "Scotland",
+        "engine_brier": 0.5566,
+        "odds_brier": 0.2902,
+        "engine_rps": 0.237,
+        "odds_rps": 0.1094
+      },
+      {
+        "match_id": 6,
+        "home": "Australia",
+        "away": "Turkey",
+        "engine_brier": 0.7184,
+        "odds_brier": 1.0579,
+        "engine_rps": 0.3128,
+        "odds_rps": 0.494
+      },
+      {
+        "match_id": 7,
+        "home": "Brazil",
+        "away": "Morocco",
+        "engine_brier": 0.7437,
+        "odds_brier": 1.0716,
+        "engine_rps": 0.1265,
+        "odds_rps": 0.2258
+      },
+      {
+        "match_id": 8,
+        "home": "Qatar",
+        "away": "Switzerland",
+        "engine_brier": 0.7625,
+        "odds_brier": 1.2389,
+        "engine_rps": 0.1368,
+        "odds_rps": 0.2798
+      },
+      {
+        "match_id": 9,
+        "home": "Germany",
+        "away": "Curacao",
+        "engine_brier": 0.3867,
+        "odds_brier": 0.0143,
+        "engine_rps": 0.1499,
+        "odds_rps": 0.0051
+      },
+      {
+        "match_id": 10,
+        "home": "Netherlands",
+        "away": "Japan",
+        "engine_brier": 0.7607,
+        "odds_brier": 0.9363,
+        "engine_rps": 0.1274,
+        "odds_rps": 0.1836
+      },
+      {
+        "match_id": 11,
+        "home": "Ivory Coast",
+        "away": "Ecuador",
+        "engine_brier": 0.8536,
+        "odds_brier": 0.8087,
+        "engine_rps": 0.3828,
+        "odds_rps": 0.363
+      },
+      {
+        "match_id": 12,
+        "home": "Sweden",
+        "away": "Tunisia",
+        "engine_brier": 0.6065,
+        "odds_brier": 0.3742,
+        "engine_rps": 0.2605,
+        "odds_rps": 0.1501
+      },
+      {
+        "match_id": 13,
+        "home": "Spain",
+        "away": "Cape Verde",
+        "engine_brier": 0.9047,
+        "odds_brier": 1.651,
+        "engine_rps": 0.1833,
+        "odds_rps": 0.4007
+      },
+      {
+        "match_id": 14,
+        "home": "Belgium",
+        "away": "Egypt",
+        "engine_brier": 0.7489,
+        "odds_brier": 1.0714,
+        "engine_rps": 0.128,
+        "odds_rps": 0.2255
+      },
+      {
+        "match_id": 15,
+        "home": "Saudi Arabia",
+        "away": "Uruguay",
+        "engine_brier": 0.753,
+        "odds_brier": 1.0595,
+        "engine_rps": 0.131,
+        "odds_rps": 0.2262
+      },
+      {
+        "match_id": 16,
+        "home": "Iran",
+        "away": "New Zealand",
+        "engine_brier": 0.753,
+        "odds_brier": 0.84,
+        "engine_rps": 0.131,
+        "odds_rps": 0.1554
+      },
+      {
+        "match_id": 17,
+        "home": "France",
+        "away": "Senegal",
+        "engine_brier": 0.5036,
+        "odds_brier": 0.1827,
+        "engine_rps": 0.2075,
+        "odds_rps": 0.0684
+      },
+      {
+        "match_id": 18,
+        "home": "Iraq",
+        "away": "Norway",
+        "engine_brier": 0.4383,
+        "odds_brier": 0.0639,
+        "engine_rps": 0.1732,
+        "odds_rps": 0.0228
+      },
+      {
+        "match_id": 19,
+        "home": "Argentina",
+        "away": "Algeria",
+        "engine_brier": 0.4008,
+        "odds_brier": 0.2115,
+        "engine_rps": 0.1563,
+        "odds_rps": 0.0779
+      },
+      {
+        "match_id": 20,
+        "home": "Austria",
+        "away": "Jordan",
+        "engine_brier": 0.733,
+        "odds_brier": 1.1313,
+        "engine_rps": 0.1236,
+        "odds_rps": 0.2497
+      },
+      {
+        "match_id": 21,
+        "home": "Portugal",
+        "away": "DR Congo",
+        "engine_brier": 0.7931,
+        "odds_brier": 1.2624,
+        "engine_rps": 0.1466,
+        "odds_rps": 0.287
+      },
+      {
+        "match_id": 22,
+        "home": "England",
+        "away": "Croatia",
+        "engine_brier": 0.563,
+        "odds_brier": 0.2706,
+        "engine_rps": 0.2352,
+        "odds_rps": 0.1034
+      },
+      {
+        "match_id": 23,
+        "home": "Ghana",
+        "away": "Panama",
+        "engine_brier": 0.7233,
+        "odds_brier": 0.5278,
+        "engine_rps": 0.3154,
+        "odds_rps": 0.2172
+      },
+      {
+        "match_id": 24,
+        "home": "Uzbekistan",
+        "away": "Colombia",
+        "engine_brier": 0.4595,
+        "odds_brier": 0.1076,
+        "engine_rps": 0.1854,
+        "odds_rps": 0.0375
+      },
+      {
+        "match_id": 25,
+        "home": "Czechia",
+        "away": "South Africa",
+        "engine_brier": 0.7456,
+        "odds_brier": 0.83,
+        "engine_rps": 0.1288,
+        "odds_rps": 0.1535
+      },
+      {
+        "match_id": 26,
+        "home": "Switzerland",
+        "away": "Bosnia & Herzegovina",
+        "engine_brier": 0.4413,
+        "odds_brier": 0.2248,
+        "engine_rps": 0.1746,
+        "odds_rps": 0.0852
+      },
+      {
+        "match_id": 27,
+        "home": "Canada",
+        "away": "Qatar",
+        "engine_brier": 0.3006,
+        "odds_brier": 0.0834,
+        "engine_rps": 0.1141,
+        "odds_rps": 0.0291
+      },
+      {
+        "match_id": 28,
+        "home": "Mexico",
+        "away": "South Korea",
+        "engine_brier": 0.485,
+        "odds_brier": 0.7677,
+        "engine_rps": 0.2034,
+        "odds_rps": 0.3453
+      },
+      {
+        "match_id": 29,
+        "home": "United States",
+        "away": "Australia",
+        "engine_brier": 0.4305,
+        "odds_brier": 0.2311,
+        "engine_rps": 0.1781,
+        "odds_rps": 0.0889
+      },
+      {
+        "match_id": 30,
+        "home": "Scotland",
+        "away": "Morocco",
+        "engine_brier": 0.5261,
+        "odds_brier": 0.2786,
+        "engine_rps": 0.2179,
+        "odds_rps": 0.1053
+      },
+      {
+        "match_id": 31,
+        "home": "Brazil",
+        "away": "Haiti",
+        "engine_brier": 0.3767,
+        "odds_brier": 0.0241,
+        "engine_rps": 0.1455,
+        "odds_rps": 0.0084
+      },
+      {
+        "match_id": 32,
+        "home": "Turkey",
+        "away": "Paraguay",
+        "engine_brier": 0.6623,
+        "odds_brier": 0.8914,
+        "engine_rps": 0.2888,
+        "odds_rps": 0.4022
+      },
+      {
+        "match_id": 33,
+        "home": "Netherlands",
+        "away": "Sweden",
+        "engine_brier": 0.4409,
+        "odds_brier": 0.2838,
+        "engine_rps": 0.1769,
+        "odds_rps": 0.1127
+      },
+      {
+        "match_id": 34,
+        "home": "Germany",
+        "away": "Ivory Coast",
+        "engine_brier": 0.4659,
+        "odds_brier": 0.1731,
+        "engine_rps": 0.1883,
+        "odds_rps": 0.0661
+      },
+      {
+        "match_id": 35,
+        "home": "Ecuador",
+        "away": "Curacao",
+        "engine_brier": 0.7961,
+        "odds_brier": 1.5376,
+        "engine_rps": 0.1476,
+        "odds_rps": 0.3679
+      },
+      {
+        "match_id": 36,
+        "home": "Japan",
+        "away": "Tunisia",
+        "engine_brier": 0.4738,
+        "odds_brier": 0.164,
+        "engine_rps": 0.1919,
+        "odds_rps": 0.0588
+      },
+      {
+        "match_id": 37,
+        "home": "Spain",
+        "away": "Saudi Arabia",
+        "engine_brier": 0.3209,
+        "odds_brier": 0.0221,
+        "engine_rps": 0.1209,
+        "odds_rps": 0.0074
+      },
+      {
+        "match_id": 38,
+        "home": "Belgium",
+        "away": "Iran",
+        "engine_brier": 0.7636,
+        "odds_brier": 1.1085,
+        "engine_rps": 0.1281,
+        "odds_rps": 0.2386
+      },
+      {
+        "match_id": 39,
+        "home": "Uruguay",
+        "away": "Cape Verde",
+        "engine_brier": 0.7788,
+        "odds_brier": 1.1291,
+        "engine_rps": 0.142,
+        "odds_rps": 0.2478
+      },
+      {
+        "match_id": 40,
+        "home": "New Zealand",
+        "away": "Egypt",
+        "engine_brier": 0.5276,
+        "odds_brier": 0.2515,
+        "engine_rps": 0.2187,
+        "odds_rps": 0.0949
+      },
+      {
+        "match_id": 41,
+        "home": "France",
+        "away": "Iraq",
+        "engine_brier": 0.3584,
+        "odds_brier": 0.0148,
+        "engine_rps": 0.1374,
+        "odds_rps": 0.0047
+      },
+      {
+        "match_id": 42,
+        "home": "Norway",
+        "away": "Senegal",
+        "engine_brier": 0.5887,
+        "odds_brier": 0.5447,
+        "engine_rps": 0.252,
+        "odds_rps": 0.2304
+      },
+      {
+        "match_id": 43,
+        "home": "Argentina",
+        "away": "Austria",
+        "engine_brier": 0.4434,
+        "odds_brier": 0.1699,
+        "engine_rps": 0.178,
+        "odds_rps": 0.0622
+      },
+      {
+        "match_id": 44,
+        "home": "Jordan",
+        "away": "Algeria",
+        "engine_brier": 0.5995,
+        "odds_brier": 0.1789,
+        "engine_rps": 0.2571,
+        "odds_rps": 0.066
+      },
+      {
+        "match_id": 45,
+        "home": "Portugal",
+        "away": "Uzbekistan",
+        "engine_brier": 0.4738,
+        "odds_brier": 0.035,
+        "engine_rps": 0.1919,
+        "odds_rps": 0.0121
+      },
+      {
+        "match_id": 46,
+        "home": "England",
+        "away": "Ghana",
+        "engine_brier": 0.7914,
+        "odds_brier": 1.431,
+        "engine_rps": 0.1461,
+        "odds_rps": 0.3371
+      },
+      {
+        "match_id": 47,
+        "home": "Panama",
+        "away": "Croatia",
+        "engine_brier": 0.4995,
+        "odds_brier": 0.1628,
+        "engine_rps": 0.2055,
+        "odds_rps": 0.0596
+      },
+      {
+        "match_id": 48,
+        "home": "Colombia",
+        "away": "DR Congo",
+        "engine_brier": 0.8022,
+        "odds_brier": 0.9788,
+        "engine_rps": 0.1496,
+        "odds_rps": 0.2028
+      }
+    ],
+    "avg_engine_brier": 0.5926,
+    "avg_odds_brier": 0.5938,
+    "avg_engine_rps": 0.1828,
+    "avg_odds_rps": 0.1717,
+    "matches_with_odds": 47,
+    "engine_ece_subset": 0.0858,
+    "odds_ece": 0.0898,
+    "by_elo_bucket": {
+      "0-100": {
+        "n": 10,
+        "engine_brier": 0.5924,
+        "odds_brier": 0.577,
+        "winner": "odds"
+      },
+      "100-200": {
+        "n": 10,
+        "engine_brier": 0.6287,
+        "odds_brier": 0.6006,
+        "winner": "odds"
+      },
+      "200-300": {
+        "n": 12,
+        "engine_brier": 0.5853,
+        "odds_brier": 0.4457,
+        "winner": "odds"
+      },
+      "300+": {
+        "n": 15,
+        "engine_brier": 0.5747,
+        "odds_brier": 0.7191,
+        "winner": "engine"
+      }
+    }
+  }
+}

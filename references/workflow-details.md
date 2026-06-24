@@ -1,6 +1,38 @@
-# 分析模式执行步骤详表（v6.0）
+# 分析模式执行步骤详表（v7.1 强制执行版）
 
-> 本文档包含世界之杯追踪器全部8种分析模式的详细执行步骤。由 `SKILL.md` 工作流路由至对应章节后加载使用。
+> 本文档包含世界杯追踪器全部8种分析模式的详细执行步骤。由 `SKILL.md` 工作流路由至对应章节后加载使用。
+>
+> **🛑 v7.1 强制执行规则：所有模式在执行前必须先通过"预检清单"。任何🛑闸门未通过 = 分析立即中止。**
+
+---
+
+## 🔴 预检清单 (PRE-FLIGHT CHECKLIST) — 所有模式强制执行
+
+> ⚠️ 在执行任何模式的具体步骤之前，必须先完成以下检查。
+> 如果任何 🛑 项未通过，立即中止分析并回复用户具体原因。
+
+```
+[ ] GATE-0: references/ 目录可访问?       🛑 否→中止 "本地数据不可用"
+[ ] GATE-1: 数据新鲜度 < 24h?              ⚠️ 超时→强制先WebSearch
+[ ] 读取 references/2026-injuries.md       🛑 涉及球员分析且未读→中止 "未完成伤病检查"
+[ ] 读取 references/2026-tournament-live.md ℹ️ 获取最新赛果基线
+[ ] 读取 references/2026-teams-elo.json    🛑 预测模式且未读→中止 "缺少ELO数据"
+```
+
+**赛前分析/预测模式额外检查：**
+```
+[ ] GATE-2: WebSearch 获取赔率(≥2源)?     🛑 未做→降级标注 "仅ELO+Poisson"
+[ ] GATE-3: 伤病名单已标注于输出中?         🛑 未标注→中止
+[ ] GATE-5: MatchContext已组装?             ⚠️ 未组装→降级标注
+[ ] GATE-6: ≥3个独立数据源参与融合?         🛑 少于3→中止 "数据源不足"
+[ ] GATE-7: 输出含免责声明?                 ⚠️ 缺失→补全后输出
+```
+
+**可视化模式额外检查：**
+```
+[ ] GATE-9: SCULPT三步确认制?              🛑 跳过→中止
+[ ] GATE-0: 图表数据来自references?         🛑 编造→中止
+```
 
 ---
 
@@ -8,9 +40,10 @@
 
 **当工作流路由到赛前分析时，按以下顺序执行：**
 
-### Step 1：数据新鲜度检查
+### Step 1：数据新鲜度检查 🛑 GATE-1
 
 执行数据新鲜度检查流程，在输出中标注数据时效性。
+**如果 data_cutoff 超过 24 小时 → 强制先执行 WebSearch 获取最新赛果/赔率。不可跳过。**
 
 ### Step 2：确定比赛信息
 
@@ -18,7 +51,9 @@
 - 日期、组别、场馆、城市
 - 确认比赛尚未开始
 
-### Step 3：加载基础数据 + 伤病检查
+### Step 3：加载基础数据 + 伤病检查 🛑 GATE-3
+
+> ⚠️ 此步骤为强制执行。跳过 = 分析中止。
 
 同时读取以下文件获取基线数据：
 
@@ -335,7 +370,47 @@ WebSearch(query="2026世界杯 X组 积分榜 实时",
 (4) references/2026-live-odds.json — 实时赔率数据库
 ```
 
-### Step 2：联网获取实时市场数据
+### 🔴 Step 1.5：组装 MatchContext (v7.1 新增 — 必须执行)
+
+> ⚠️ **v7.1 强制要求**: MatchContext 组装必须在 Step 2 之前完成。环境/赛程/体能/动机四维数据注入是预测的基线要求, 不是可选步骤。
+
+```
+MatchContext 组装清单 (按优先级):
+
+1. 场馆环境基线 (必填):
+   - 读取 references/venue-environment.csv
+   - 匹配 venue 列 → 提取 altitude/temperature/humidity/wind/turf/indoor
+   - 赋值: MatchContext(altitude=..., temperature=..., humidity=..., wind_speed=..., turf_type=..., is_indoor=...)
+
+2. 休息天数 (必填):
+   - 从 references/2026-schedule.md 计算两队上一次比赛的间隔天数
+   - 赋值: MatchContext(rest_days_home=..., rest_days_away=...)
+   - 警告阈值: rest_days < 3 → 疲劳惩罚触发
+
+3. 旅行距离 (推荐):
+   - 查表 references/travel-distance-matrix.csv
+   - 获取两队从上一场场馆到本场场馆的旅行距离
+   - 赋值: MatchContext(travel_distance_home=..., travel_distance_away=...)
+
+4. 实时天气 (强烈推荐, 仅极端条件触发覆写):
+   WebSearch(query="{场馆城市} {日期} weather forecast temperature humidity",
+             topic="news")
+   → 提取温度/降水/风速 → 覆写 ctx.temperature / ctx.precipitation_mmh
+   → 仅在 temperature>35°C / precipitation>5mm/h / wind>25km/h 时触发
+
+5. 小组出线形势 (小组赛第2轮起):
+   - 读取 references/2026-tournament-live.md 获取当前小组积分
+   - 判断两队出线动机: "已确定晋级" / "赢球确保晋级" / "必须赢球" / "已淘汰"
+   - 赋值: MatchContext(home_points=..., away_points=..., group_round=...)
+```
+
+### Step 2：联网获取实时市场数据 (v7.1 增强 — 博彩优先级)
+
+> 🔴 **v7.1 强制**: 赔率数据是预测精度的最大单一因子。WebSearch 获取赔率后必须:
+> 1. 交叉验证至少2个来源
+> 2. 记录赔率时间 (开盘/临场)
+> 3. 若WebSearch失败: **标注博彩数据缺失**, 降级至"仅ELO+Poisson模式", 并明确告知用户预测精度受限
+> 4. v7.1 Phase 2: 可使用 `scripts/odds_fetcher.py query --home "{主队}" --away "{客队}"` 生成标准化搜索查询
 
 ```
 WebSearch(query="TeamA TeamB odds betting World Cup 2026",
@@ -358,19 +433,22 @@ WebSearch(query="{城市名} {日期} weather forecast temperature humidity rain
 → 从搜索结果提取实时温度/降水概率 → 覆写 ctx.temperature / ctx.precipitation_mmh
 ```
 
-### Step 4：执行本地预测计算
+### Step 4：执行本地预测计算 (v7.1 — 注入 MatchContext)
 
 ```bash
-python scripts/prediction_engine.py "法国" "挪威" --odds 1.45,4.50,7.00
+python scripts/prediction_engine.py "法国" "挪威" --odds 1.45,4.50,7.00 \
+       --venue "Stade de France" --rest-days-home 4 --rest-days-away 3 \
+       --temp 22 --altitude 35
 ```
 
-引擎自动执行：
+引擎自动执行:
 1. ELO-xG 融合预测 — 58% ELO基准(/500标度+贝叶斯收缩) + 42% xG调整
 2. Dixon-Coles 泊松模型 — tau修正(ρ=-0.13) 解决低比分平局低估
 3. 精确Shin去水 — 二分法求解, 1e-10精度, 还原非对称抽水
 4. 蒙特卡洛模拟 — 10,000次, 幂律lambda映射(2.5×p^0.85), 生成 Top 5 比分概率
-5. Isotonic校准 — PAVA拟合, 预测概率 vs 实际频率对齐
+5. Isotonic校准 — PAVA拟合, 预测概率 vs 实际频率对齐 (样本≥20场时激活)
 6. 多源加权融合 — 动态权重 × 各源预测 → 归一化输出
+7. **v7.1: MatchContext多维注入** — 环境(海拔/温度/风速) × 赛程(休息天数/旅行距离) × 体能(疲劳修正) × 动机(出线形势)
 
 ### Step 5：加载并应用动态权重
 

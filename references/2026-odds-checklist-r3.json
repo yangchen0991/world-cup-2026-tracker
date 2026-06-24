@@ -1,0 +1,1049 @@
+{
+  "version": "8.0.0",
+  "generated_at": "2026-06-24T20:58:44.524327",
+  "description": "R3 24场比赛8源赔率采集清单 — 供WebSearch批量采集使用",
+  "bookmakers": [
+    "pinnacle",
+    "bet365",
+    "william_hill",
+    "ladbrokes",
+    "unibet",
+    "sky_bet",
+    "betway",
+    "boylesports"
+  ],
+  "matches": [
+    {
+      "group": "A",
+      "home": "Mexico",
+      "away": "Czechia",
+      "venue": "co_host",
+      "elo_gap": 161.2,
+      "elo_bucket": "100-200",
+      "optimal_w_odds": 0.5,
+      "search_queries": [
+        {
+          "source": "pinnacle",
+          "query": "Pinnacle Mexico vs Czechia odds World Cup 2026"
+        },
+        {
+          "source": "bet365",
+          "query": "Bet365 Mexico vs Czechia odds World Cup 2026"
+        },
+        {
+          "source": "william_hill",
+          "query": "William Hill Mexico vs Czechia World Cup 2026 odds"
+        },
+        {
+          "source": "ladbrokes",
+          "query": "Ladbrokes Mexico Czechia World Cup 2026 betting"
+        },
+        {
+          "source": "unibet",
+          "query": "Unibet Mexico vs Czechia World Cup 2026"
+        },
+        {
+          "source": "sky_bet",
+          "query": "Sky Bet Mexico Czechia World Cup odds"
+        },
+        {
+          "source": "betway",
+          "query": "Betway Mexico vs Czechia World Cup 2026"
+        },
+        {
+          "source": "boylesports",
+          "query": "BoyleSports Mexico Czechia World Cup"
+        }
+      ]
+    },
+    {
+      "group": "A",
+      "home": "South Korea",
+      "away": "South Africa",
+      "venue": "neutral",
+      "elo_gap": 281.3,
+      "elo_bucket": "200-300",
+      "optimal_w_odds": 0.5,
+      "search_queries": [
+        {
+          "source": "pinnacle",
+          "query": "Pinnacle South Korea vs South Africa odds World Cup 2026"
+        },
+        {
+          "source": "bet365",
+          "query": "Bet365 South Korea vs South Africa odds World Cup 2026"
+        },
+        {
+          "source": "william_hill",
+          "query": "William Hill South Korea vs South Africa World Cup 2026 odds"
+        },
+        {
+          "source": "ladbrokes",
+          "query": "Ladbrokes South Korea South Africa World Cup 2026 betting"
+        },
+        {
+          "source": "unibet",
+          "query": "Unibet South Korea vs South Africa World Cup 2026"
+        },
+        {
+          "source": "sky_bet",
+          "query": "Sky Bet South Korea South Africa World Cup odds"
+        },
+        {
+          "source": "betway",
+          "query": "Betway South Korea vs South Africa World Cup 2026"
+        },
+        {
+          "source": "boylesports",
+          "query": "BoyleSports South Korea South Africa World Cup"
+        }
+      ]
+    },
+    {
+      "group": "B",
+      "home": "Canada",
+      "away": "Switzerland",
+      "venue": "home",
+      "elo_gap": 89.9,
+      "elo_bucket": "0-100",
+      "optimal_w_odds": 0.0,
+      "search_queries": [
+        {
+          "source": "pinnacle",
+          "query": "Pinnacle Canada vs Switzerland odds World Cup 2026"
+        },
+        {
+          "source": "bet365",
+          "query": "Bet365 Canada vs Switzerland odds World Cup 2026"
+        },
+        {
+          "source": "william_hill",
+          "query": "William Hill Canada vs Switzerland World Cup 2026 odds"
+        },
+        {
+          "source": "ladbrokes",
+          "query": "Ladbrokes Canada Switzerland World Cup 2026 betting"
+        },
+        {
+          "source": "unibet",
+          "query": "Unibet Canada vs Switzerland World Cup 2026"
+        },
+        {
+          "source": "sky_bet",
+          "query": "Sky Bet Canada Switzerland World Cup odds"
+        },
+        {
+          "source": "betway",
+          "query": "Betway Canada vs Switzerland World Cup 2026"
+        },
+        {
+          "source": "boylesports",
+          "query": "BoyleSports Canada Switzerland World Cup"
+        }
+      ]
+    },
+    {
+      "group": "B",
+      "home": "Bosnia & Herzegovina",
+      "away": "Qatar",
+      "venue": "neutral",
+      "elo_gap": 31.3,
+      "elo_bucket": "0-100",
+      "optimal_w_odds": 0.0,
+      "search_queries": [
+        {
+          "source": "pinnacle",
+          "query": "Pinnacle Bosnia & Herzegovina vs Qatar odds World Cup 2026"
+        },
+        {
+          "source": "bet365",
+          "query": "Bet365 Bosnia & Herzegovina vs Qatar odds World Cup 2026"
+        },
+        {
+          "source": "william_hill",
+          "query": "William Hill Bosnia & Herzegovina vs Qatar World Cup 2026 odds"
+        },
+        {
+          "source": "ladbrokes",
+          "query": "Ladbrokes Bosnia & Herzegovina Qatar World Cup 2026 betting"
+        },
+        {
+          "source": "unibet",
+          "query": "Unibet Bosnia & Herzegovina vs Qatar World Cup 2026"
+        },
+        {
+          "source": "sky_bet",
+          "query": "Sky Bet Bosnia & Herzegovina Qatar World Cup odds"
+        },
+        {
+          "source": "betway",
+          "query": "Betway Bosnia & Herzegovina vs Qatar World Cup 2026"
+        },
+        {
+          "source": "boylesports",
+          "query": "BoyleSports Bosnia & Herzegovina Qatar World Cup"
+        }
+      ]
+    },
+    {
+      "group": "C",
+      "home": "Scotland",
+      "away": "Brazil",
+      "venue": "neutral",
+      "elo_gap": 329.0,
+      "elo_bucket": "300+",
+      "optimal_w_odds": 0.15,
+      "search_queries": [
+        {
+          "source": "pinnacle",
+          "query": "Pinnacle Scotland vs Brazil odds World Cup 2026"
+        },
+        {
+          "source": "bet365",
+          "query": "Bet365 Scotland vs Brazil odds World Cup 2026"
+        },
+        {
+          "source": "william_hill",
+          "query": "William Hill Scotland vs Brazil World Cup 2026 odds"
+        },
+        {
+          "source": "ladbrokes",
+          "query": "Ladbrokes Scotland Brazil World Cup 2026 betting"
+        },
+        {
+          "source": "unibet",
+          "query": "Unibet Scotland vs Brazil World Cup 2026"
+        },
+        {
+          "source": "sky_bet",
+          "query": "Sky Bet Scotland Brazil World Cup odds"
+        },
+        {
+          "source": "betway",
+          "query": "Betway Scotland vs Brazil World Cup 2026"
+        },
+        {
+          "source": "boylesports",
+          "query": "BoyleSports Scotland Brazil World Cup"
+        }
+      ]
+    },
+    {
+      "group": "C",
+      "home": "Morocco",
+      "away": "Haiti",
+      "venue": "neutral",
+      "elo_gap": 287.4,
+      "elo_bucket": "200-300",
+      "optimal_w_odds": 0.5,
+      "search_queries": [
+        {
+          "source": "pinnacle",
+          "query": "Pinnacle Morocco vs Haiti odds World Cup 2026"
+        },
+        {
+          "source": "bet365",
+          "query": "Bet365 Morocco vs Haiti odds World Cup 2026"
+        },
+        {
+          "source": "william_hill",
+          "query": "William Hill Morocco vs Haiti World Cup 2026 odds"
+        },
+        {
+          "source": "ladbrokes",
+          "query": "Ladbrokes Morocco Haiti World Cup 2026 betting"
+        },
+        {
+          "source": "unibet",
+          "query": "Unibet Morocco vs Haiti World Cup 2026"
+        },
+        {
+          "source": "sky_bet",
+          "query": "Sky Bet Morocco Haiti World Cup odds"
+        },
+        {
+          "source": "betway",
+          "query": "Betway Morocco vs Haiti World Cup 2026"
+        },
+        {
+          "source": "boylesports",
+          "query": "BoyleSports Morocco Haiti World Cup"
+        }
+      ]
+    },
+    {
+      "group": "D",
+      "home": "Turkey",
+      "away": "United States",
+      "venue": "neutral",
+      "elo_gap": 46.9,
+      "elo_bucket": "0-100",
+      "optimal_w_odds": 0.0,
+      "search_queries": [
+        {
+          "source": "pinnacle",
+          "query": "Pinnacle Turkey vs United States odds World Cup 2026"
+        },
+        {
+          "source": "bet365",
+          "query": "Bet365 Turkey vs United States odds World Cup 2026"
+        },
+        {
+          "source": "william_hill",
+          "query": "William Hill Turkey vs United States World Cup 2026 odds"
+        },
+        {
+          "source": "ladbrokes",
+          "query": "Ladbrokes Turkey United States World Cup 2026 betting"
+        },
+        {
+          "source": "unibet",
+          "query": "Unibet Turkey vs United States World Cup 2026"
+        },
+        {
+          "source": "sky_bet",
+          "query": "Sky Bet Turkey United States World Cup odds"
+        },
+        {
+          "source": "betway",
+          "query": "Betway Turkey vs United States World Cup 2026"
+        },
+        {
+          "source": "boylesports",
+          "query": "BoyleSports Turkey United States World Cup"
+        }
+      ]
+    },
+    {
+      "group": "D",
+      "home": "Australia",
+      "away": "Paraguay",
+      "venue": "neutral",
+      "elo_gap": 41.0,
+      "elo_bucket": "0-100",
+      "optimal_w_odds": 0.0,
+      "search_queries": [
+        {
+          "source": "pinnacle",
+          "query": "Pinnacle Australia vs Paraguay odds World Cup 2026"
+        },
+        {
+          "source": "bet365",
+          "query": "Bet365 Australia vs Paraguay odds World Cup 2026"
+        },
+        {
+          "source": "william_hill",
+          "query": "William Hill Australia vs Paraguay World Cup 2026 odds"
+        },
+        {
+          "source": "ladbrokes",
+          "query": "Ladbrokes Australia Paraguay World Cup 2026 betting"
+        },
+        {
+          "source": "unibet",
+          "query": "Unibet Australia vs Paraguay World Cup 2026"
+        },
+        {
+          "source": "sky_bet",
+          "query": "Sky Bet Australia Paraguay World Cup odds"
+        },
+        {
+          "source": "betway",
+          "query": "Betway Australia vs Paraguay World Cup 2026"
+        },
+        {
+          "source": "boylesports",
+          "query": "BoyleSports Australia Paraguay World Cup"
+        }
+      ]
+    },
+    {
+      "group": "E",
+      "home": "Curacao",
+      "away": "Ivory Coast",
+      "venue": "neutral",
+      "elo_gap": 163.5,
+      "elo_bucket": "100-200",
+      "optimal_w_odds": 0.5,
+      "search_queries": [
+        {
+          "source": "pinnacle",
+          "query": "Pinnacle Curacao vs Ivory Coast odds World Cup 2026"
+        },
+        {
+          "source": "bet365",
+          "query": "Bet365 Curacao vs Ivory Coast odds World Cup 2026"
+        },
+        {
+          "source": "william_hill",
+          "query": "William Hill Curacao vs Ivory Coast World Cup 2026 odds"
+        },
+        {
+          "source": "ladbrokes",
+          "query": "Ladbrokes Curacao Ivory Coast World Cup 2026 betting"
+        },
+        {
+          "source": "unibet",
+          "query": "Unibet Curacao vs Ivory Coast World Cup 2026"
+        },
+        {
+          "source": "sky_bet",
+          "query": "Sky Bet Curacao Ivory Coast World Cup odds"
+        },
+        {
+          "source": "betway",
+          "query": "Betway Curacao vs Ivory Coast World Cup 2026"
+        },
+        {
+          "source": "boylesports",
+          "query": "BoyleSports Curacao Ivory Coast World Cup"
+        }
+      ]
+    },
+    {
+      "group": "E",
+      "home": "Ecuador",
+      "away": "Germany",
+      "venue": "neutral",
+      "elo_gap": 27.5,
+      "elo_bucket": "0-100",
+      "optimal_w_odds": 0.0,
+      "search_queries": [
+        {
+          "source": "pinnacle",
+          "query": "Pinnacle Ecuador vs Germany odds World Cup 2026"
+        },
+        {
+          "source": "bet365",
+          "query": "Bet365 Ecuador vs Germany odds World Cup 2026"
+        },
+        {
+          "source": "william_hill",
+          "query": "William Hill Ecuador vs Germany World Cup 2026 odds"
+        },
+        {
+          "source": "ladbrokes",
+          "query": "Ladbrokes Ecuador Germany World Cup 2026 betting"
+        },
+        {
+          "source": "unibet",
+          "query": "Unibet Ecuador vs Germany World Cup 2026"
+        },
+        {
+          "source": "sky_bet",
+          "query": "Sky Bet Ecuador Germany World Cup odds"
+        },
+        {
+          "source": "betway",
+          "query": "Betway Ecuador vs Germany World Cup 2026"
+        },
+        {
+          "source": "boylesports",
+          "query": "BoyleSports Ecuador Germany World Cup"
+        }
+      ]
+    },
+    {
+      "group": "F",
+      "home": "Japan",
+      "away": "Sweden",
+      "venue": "neutral",
+      "elo_gap": 216.1,
+      "elo_bucket": "200-300",
+      "optimal_w_odds": 0.5,
+      "search_queries": [
+        {
+          "source": "pinnacle",
+          "query": "Pinnacle Japan vs Sweden odds World Cup 2026"
+        },
+        {
+          "source": "bet365",
+          "query": "Bet365 Japan vs Sweden odds World Cup 2026"
+        },
+        {
+          "source": "william_hill",
+          "query": "William Hill Japan vs Sweden World Cup 2026 odds"
+        },
+        {
+          "source": "ladbrokes",
+          "query": "Ladbrokes Japan Sweden World Cup 2026 betting"
+        },
+        {
+          "source": "unibet",
+          "query": "Unibet Japan vs Sweden World Cup 2026"
+        },
+        {
+          "source": "sky_bet",
+          "query": "Sky Bet Japan Sweden World Cup odds"
+        },
+        {
+          "source": "betway",
+          "query": "Betway Japan vs Sweden World Cup 2026"
+        },
+        {
+          "source": "boylesports",
+          "query": "BoyleSports Japan Sweden World Cup"
+        }
+      ]
+    },
+    {
+      "group": "F",
+      "home": "Netherlands",
+      "away": "Tunisia",
+      "venue": "neutral",
+      "elo_gap": 375.9,
+      "elo_bucket": "300+",
+      "optimal_w_odds": 0.15,
+      "search_queries": [
+        {
+          "source": "pinnacle",
+          "query": "Pinnacle Netherlands vs Tunisia odds World Cup 2026"
+        },
+        {
+          "source": "bet365",
+          "query": "Bet365 Netherlands vs Tunisia odds World Cup 2026"
+        },
+        {
+          "source": "william_hill",
+          "query": "William Hill Netherlands vs Tunisia World Cup 2026 odds"
+        },
+        {
+          "source": "ladbrokes",
+          "query": "Ladbrokes Netherlands Tunisia World Cup 2026 betting"
+        },
+        {
+          "source": "unibet",
+          "query": "Unibet Netherlands vs Tunisia World Cup 2026"
+        },
+        {
+          "source": "sky_bet",
+          "query": "Sky Bet Netherlands Tunisia World Cup odds"
+        },
+        {
+          "source": "betway",
+          "query": "Betway Netherlands vs Tunisia World Cup 2026"
+        },
+        {
+          "source": "boylesports",
+          "query": "BoyleSports Netherlands Tunisia World Cup"
+        }
+      ]
+    },
+    {
+      "group": "G",
+      "home": "New Zealand",
+      "away": "Egypt",
+      "venue": "neutral",
+      "elo_gap": 182.7,
+      "elo_bucket": "100-200",
+      "optimal_w_odds": 0.5,
+      "search_queries": [
+        {
+          "source": "pinnacle",
+          "query": "Pinnacle New Zealand vs Egypt odds World Cup 2026"
+        },
+        {
+          "source": "bet365",
+          "query": "Bet365 New Zealand vs Egypt odds World Cup 2026"
+        },
+        {
+          "source": "william_hill",
+          "query": "William Hill New Zealand vs Egypt World Cup 2026 odds"
+        },
+        {
+          "source": "ladbrokes",
+          "query": "Ladbrokes New Zealand Egypt World Cup 2026 betting"
+        },
+        {
+          "source": "unibet",
+          "query": "Unibet New Zealand vs Egypt World Cup 2026"
+        },
+        {
+          "source": "sky_bet",
+          "query": "Sky Bet New Zealand Egypt World Cup odds"
+        },
+        {
+          "source": "betway",
+          "query": "Betway New Zealand vs Egypt World Cup 2026"
+        },
+        {
+          "source": "boylesports",
+          "query": "BoyleSports New Zealand Egypt World Cup"
+        }
+      ]
+    },
+    {
+      "group": "G",
+      "home": "Belgium",
+      "away": "Iran",
+      "venue": "neutral",
+      "elo_gap": 89.2,
+      "elo_bucket": "0-100",
+      "optimal_w_odds": 0.0,
+      "search_queries": [
+        {
+          "source": "pinnacle",
+          "query": "Pinnacle Belgium vs Iran odds World Cup 2026"
+        },
+        {
+          "source": "bet365",
+          "query": "Bet365 Belgium vs Iran odds World Cup 2026"
+        },
+        {
+          "source": "william_hill",
+          "query": "William Hill Belgium vs Iran World Cup 2026 odds"
+        },
+        {
+          "source": "ladbrokes",
+          "query": "Ladbrokes Belgium Iran World Cup 2026 betting"
+        },
+        {
+          "source": "unibet",
+          "query": "Unibet Belgium vs Iran World Cup 2026"
+        },
+        {
+          "source": "sky_bet",
+          "query": "Sky Bet Belgium Iran World Cup odds"
+        },
+        {
+          "source": "betway",
+          "query": "Betway Belgium vs Iran World Cup 2026"
+        },
+        {
+          "source": "boylesports",
+          "query": "BoyleSports Belgium Iran World Cup"
+        }
+      ]
+    },
+    {
+      "group": "H",
+      "home": "Cape Verde",
+      "away": "Saudi Arabia",
+      "venue": "neutral",
+      "elo_gap": 114.8,
+      "elo_bucket": "100-200",
+      "optimal_w_odds": 0.5,
+      "search_queries": [
+        {
+          "source": "pinnacle",
+          "query": "Pinnacle Cape Verde vs Saudi Arabia odds World Cup 2026"
+        },
+        {
+          "source": "bet365",
+          "query": "Bet365 Cape Verde vs Saudi Arabia odds World Cup 2026"
+        },
+        {
+          "source": "william_hill",
+          "query": "William Hill Cape Verde vs Saudi Arabia World Cup 2026 odds"
+        },
+        {
+          "source": "ladbrokes",
+          "query": "Ladbrokes Cape Verde Saudi Arabia World Cup 2026 betting"
+        },
+        {
+          "source": "unibet",
+          "query": "Unibet Cape Verde vs Saudi Arabia World Cup 2026"
+        },
+        {
+          "source": "sky_bet",
+          "query": "Sky Bet Cape Verde Saudi Arabia World Cup odds"
+        },
+        {
+          "source": "betway",
+          "query": "Betway Cape Verde vs Saudi Arabia World Cup 2026"
+        },
+        {
+          "source": "boylesports",
+          "query": "BoyleSports Cape Verde Saudi Arabia World Cup"
+        }
+      ]
+    },
+    {
+      "group": "H",
+      "home": "Uruguay",
+      "away": "Spain",
+      "venue": "neutral",
+      "elo_gap": 291.6,
+      "elo_bucket": "200-300",
+      "optimal_w_odds": 0.5,
+      "search_queries": [
+        {
+          "source": "pinnacle",
+          "query": "Pinnacle Uruguay vs Spain odds World Cup 2026"
+        },
+        {
+          "source": "bet365",
+          "query": "Bet365 Uruguay vs Spain odds World Cup 2026"
+        },
+        {
+          "source": "william_hill",
+          "query": "William Hill Uruguay vs Spain World Cup 2026 odds"
+        },
+        {
+          "source": "ladbrokes",
+          "query": "Ladbrokes Uruguay Spain World Cup 2026 betting"
+        },
+        {
+          "source": "unibet",
+          "query": "Unibet Uruguay vs Spain World Cup 2026"
+        },
+        {
+          "source": "sky_bet",
+          "query": "Sky Bet Uruguay Spain World Cup odds"
+        },
+        {
+          "source": "betway",
+          "query": "Betway Uruguay vs Spain World Cup 2026"
+        },
+        {
+          "source": "boylesports",
+          "query": "BoyleSports Uruguay Spain World Cup"
+        }
+      ]
+    },
+    {
+      "group": "I",
+      "home": "France",
+      "away": "Norway",
+      "venue": "neutral",
+      "elo_gap": 134.8,
+      "elo_bucket": "100-200",
+      "optimal_w_odds": 0.5,
+      "search_queries": [
+        {
+          "source": "pinnacle",
+          "query": "Pinnacle France vs Norway odds World Cup 2026"
+        },
+        {
+          "source": "bet365",
+          "query": "Bet365 France vs Norway odds World Cup 2026"
+        },
+        {
+          "source": "william_hill",
+          "query": "William Hill France vs Norway World Cup 2026 odds"
+        },
+        {
+          "source": "ladbrokes",
+          "query": "Ladbrokes France Norway World Cup 2026 betting"
+        },
+        {
+          "source": "unibet",
+          "query": "Unibet France vs Norway World Cup 2026"
+        },
+        {
+          "source": "sky_bet",
+          "query": "Sky Bet France Norway World Cup odds"
+        },
+        {
+          "source": "betway",
+          "query": "Betway France vs Norway World Cup 2026"
+        },
+        {
+          "source": "boylesports",
+          "query": "BoyleSports France Norway World Cup"
+        }
+      ]
+    },
+    {
+      "group": "I",
+      "home": "Senegal",
+      "away": "Iraq",
+      "venue": "neutral",
+      "elo_gap": 257.2,
+      "elo_bucket": "200-300",
+      "optimal_w_odds": 0.5,
+      "search_queries": [
+        {
+          "source": "pinnacle",
+          "query": "Pinnacle Senegal vs Iraq odds World Cup 2026"
+        },
+        {
+          "source": "bet365",
+          "query": "Bet365 Senegal vs Iraq odds World Cup 2026"
+        },
+        {
+          "source": "william_hill",
+          "query": "William Hill Senegal vs Iraq World Cup 2026 odds"
+        },
+        {
+          "source": "ladbrokes",
+          "query": "Ladbrokes Senegal Iraq World Cup 2026 betting"
+        },
+        {
+          "source": "unibet",
+          "query": "Unibet Senegal vs Iraq World Cup 2026"
+        },
+        {
+          "source": "sky_bet",
+          "query": "Sky Bet Senegal Iraq World Cup odds"
+        },
+        {
+          "source": "betway",
+          "query": "Betway Senegal vs Iraq World Cup 2026"
+        },
+        {
+          "source": "boylesports",
+          "query": "BoyleSports Senegal Iraq World Cup"
+        }
+      ]
+    },
+    {
+      "group": "J",
+      "home": "Argentina",
+      "away": "Jordan",
+      "venue": "neutral",
+      "elo_gap": 445.7,
+      "elo_bucket": "300+",
+      "optimal_w_odds": 0.15,
+      "search_queries": [
+        {
+          "source": "pinnacle",
+          "query": "Pinnacle Argentina vs Jordan odds World Cup 2026"
+        },
+        {
+          "source": "bet365",
+          "query": "Bet365 Argentina vs Jordan odds World Cup 2026"
+        },
+        {
+          "source": "william_hill",
+          "query": "William Hill Argentina vs Jordan World Cup 2026 odds"
+        },
+        {
+          "source": "ladbrokes",
+          "query": "Ladbrokes Argentina Jordan World Cup 2026 betting"
+        },
+        {
+          "source": "unibet",
+          "query": "Unibet Argentina vs Jordan World Cup 2026"
+        },
+        {
+          "source": "sky_bet",
+          "query": "Sky Bet Argentina Jordan World Cup odds"
+        },
+        {
+          "source": "betway",
+          "query": "Betway Argentina vs Jordan World Cup 2026"
+        },
+        {
+          "source": "boylesports",
+          "query": "BoyleSports Argentina Jordan World Cup"
+        }
+      ]
+    },
+    {
+      "group": "J",
+      "home": "Austria",
+      "away": "Algeria",
+      "venue": "neutral",
+      "elo_gap": 70.1,
+      "elo_bucket": "0-100",
+      "optimal_w_odds": 0.0,
+      "search_queries": [
+        {
+          "source": "pinnacle",
+          "query": "Pinnacle Austria vs Algeria odds World Cup 2026"
+        },
+        {
+          "source": "bet365",
+          "query": "Bet365 Austria vs Algeria odds World Cup 2026"
+        },
+        {
+          "source": "william_hill",
+          "query": "William Hill Austria vs Algeria World Cup 2026 odds"
+        },
+        {
+          "source": "ladbrokes",
+          "query": "Ladbrokes Austria Algeria World Cup 2026 betting"
+        },
+        {
+          "source": "unibet",
+          "query": "Unibet Austria vs Algeria World Cup 2026"
+        },
+        {
+          "source": "sky_bet",
+          "query": "Sky Bet Austria Algeria World Cup odds"
+        },
+        {
+          "source": "betway",
+          "query": "Betway Austria vs Algeria World Cup 2026"
+        },
+        {
+          "source": "boylesports",
+          "query": "BoyleSports Austria Algeria World Cup"
+        }
+      ]
+    },
+    {
+      "group": "K",
+      "home": "Colombia",
+      "away": "Portugal",
+      "venue": "neutral",
+      "elo_gap": 15.5,
+      "elo_bucket": "0-100",
+      "optimal_w_odds": 0.0,
+      "search_queries": [
+        {
+          "source": "pinnacle",
+          "query": "Pinnacle Colombia vs Portugal odds World Cup 2026"
+        },
+        {
+          "source": "bet365",
+          "query": "Bet365 Colombia vs Portugal odds World Cup 2026"
+        },
+        {
+          "source": "william_hill",
+          "query": "William Hill Colombia vs Portugal World Cup 2026 odds"
+        },
+        {
+          "source": "ladbrokes",
+          "query": "Ladbrokes Colombia Portugal World Cup 2026 betting"
+        },
+        {
+          "source": "unibet",
+          "query": "Unibet Colombia vs Portugal World Cup 2026"
+        },
+        {
+          "source": "sky_bet",
+          "query": "Sky Bet Colombia Portugal World Cup odds"
+        },
+        {
+          "source": "betway",
+          "query": "Betway Colombia vs Portugal World Cup 2026"
+        },
+        {
+          "source": "boylesports",
+          "query": "BoyleSports Colombia Portugal World Cup"
+        }
+      ]
+    },
+    {
+      "group": "K",
+      "home": "DR Congo",
+      "away": "Uzbekistan",
+      "venue": "neutral",
+      "elo_gap": 130.9,
+      "elo_bucket": "100-200",
+      "optimal_w_odds": 0.5,
+      "search_queries": [
+        {
+          "source": "pinnacle",
+          "query": "Pinnacle DR Congo vs Uzbekistan odds World Cup 2026"
+        },
+        {
+          "source": "bet365",
+          "query": "Bet365 DR Congo vs Uzbekistan odds World Cup 2026"
+        },
+        {
+          "source": "william_hill",
+          "query": "William Hill DR Congo vs Uzbekistan World Cup 2026 odds"
+        },
+        {
+          "source": "ladbrokes",
+          "query": "Ladbrokes DR Congo Uzbekistan World Cup 2026 betting"
+        },
+        {
+          "source": "unibet",
+          "query": "Unibet DR Congo vs Uzbekistan World Cup 2026"
+        },
+        {
+          "source": "sky_bet",
+          "query": "Sky Bet DR Congo Uzbekistan World Cup odds"
+        },
+        {
+          "source": "betway",
+          "query": "Betway DR Congo vs Uzbekistan World Cup 2026"
+        },
+        {
+          "source": "boylesports",
+          "query": "BoyleSports DR Congo Uzbekistan World Cup"
+        }
+      ]
+    },
+    {
+      "group": "L",
+      "home": "Croatia",
+      "away": "Ghana",
+      "venue": "neutral",
+      "elo_gap": 272.9,
+      "elo_bucket": "200-300",
+      "optimal_w_odds": 0.5,
+      "search_queries": [
+        {
+          "source": "pinnacle",
+          "query": "Pinnacle Croatia vs Ghana odds World Cup 2026"
+        },
+        {
+          "source": "bet365",
+          "query": "Bet365 Croatia vs Ghana odds World Cup 2026"
+        },
+        {
+          "source": "william_hill",
+          "query": "William Hill Croatia vs Ghana World Cup 2026 odds"
+        },
+        {
+          "source": "ladbrokes",
+          "query": "Ladbrokes Croatia Ghana World Cup 2026 betting"
+        },
+        {
+          "source": "unibet",
+          "query": "Unibet Croatia vs Ghana World Cup 2026"
+        },
+        {
+          "source": "sky_bet",
+          "query": "Sky Bet Croatia Ghana World Cup odds"
+        },
+        {
+          "source": "betway",
+          "query": "Betway Croatia vs Ghana World Cup 2026"
+        },
+        {
+          "source": "boylesports",
+          "query": "BoyleSports Croatia Ghana World Cup"
+        }
+      ]
+    },
+    {
+      "group": "L",
+      "home": "England",
+      "away": "Panama",
+      "venue": "neutral",
+      "elo_gap": 339.0,
+      "elo_bucket": "300+",
+      "optimal_w_odds": 0.15,
+      "search_queries": [
+        {
+          "source": "pinnacle",
+          "query": "Pinnacle England vs Panama odds World Cup 2026"
+        },
+        {
+          "source": "bet365",
+          "query": "Bet365 England vs Panama odds World Cup 2026"
+        },
+        {
+          "source": "william_hill",
+          "query": "William Hill England vs Panama World Cup 2026 odds"
+        },
+        {
+          "source": "ladbrokes",
+          "query": "Ladbrokes England Panama World Cup 2026 betting"
+        },
+        {
+          "source": "unibet",
+          "query": "Unibet England vs Panama World Cup 2026"
+        },
+        {
+          "source": "sky_bet",
+          "query": "Sky Bet England Panama World Cup odds"
+        },
+        {
+          "source": "betway",
+          "query": "Betway England vs Panama World Cup 2026"
+        },
+        {
+          "source": "boylesports",
+          "query": "BoyleSports England Panama World Cup"
+        }
+      ]
+    }
+  ]
+}
