@@ -65,6 +65,20 @@ SCHEDULE = {
     58: ("6/25", "F", "Japan", "Sweden", "AT&T Stadium (Dallas)", "6/26 07:00"),
     59: ("6/25", "D", "United States", "Turkiye", "SoFi Stadium (Los Angeles)", "6/26 10:00"),
     60: ("6/25", "D", "Paraguay", "Australia", "Levi's Stadium (San Francisco)", "6/26 10:00"),
+    # R3 continues 6/26
+    61: ("6/26", "I", "Norway", "France", "Gillette Stadium (Boston)", "6/27 03:00"),
+    62: ("6/26", "I", "Senegal", "Iraq", "BMO Field (Toronto)", "6/27 03:00"),
+    63: ("6/26", "H", "Uruguay", "Spain", "Estadio Akron (Guadalajara)", "6/27 08:00"),
+    64: ("6/26", "H", "Cape Verde", "Saudi Arabia", "NRG Stadium (Houston)", "6/27 08:00"),
+    65: ("6/26", "G", "New Zealand", "Belgium", "BC Place (Vancouver)", "6/27 11:00"),
+    66: ("6/26", "G", "Egypt", "Iran", "Lumen Field (Seattle)", "6/27 11:00"),
+    # R3 final day 6/27
+    67: ("6/27", "L", "Panama", "England", "MetLife Stadium (New York)", "6/28 05:00"),
+    68: ("6/27", "L", "Croatia", "Ghana", "Lincoln Financial Field (Philadelphia)", "6/28 05:00"),
+    69: ("6/27", "K", "Colombia", "Portugal", "Hard Rock Stadium (Miami)", "6/28 07:30"),
+    70: ("6/27", "K", "DR Congo", "Uzbekistan", "Mercedes-Benz Stadium (Atlanta)", "6/28 07:30"),
+    71: ("6/27", "J", "Algeria", "Austria", "Arrowhead Stadium (Kansas City)", "6/28 10:00"),
+    72: ("6/27", "J", "Jordan", "Argentina", "AT&T Stadium (Dallas)", "6/28 10:00"),
 }
 
 FLAG_MAP = {
@@ -78,6 +92,9 @@ FLAG_MAP = {
     "Ecuador": "EC", "Germany": "DE", "Curacao": "CW", "Cote d'Ivoire": "CI",
     "Tunisia": "TN", "Netherlands": "NL", "Japan": "JP", "Sweden": "SE",
     "United States": "US", "Turkiye": "TR", "Paraguay": "PY", "Australia": "AU",
+    "France": "FR", "Senegal": "SN", "Iraq": "IQ", "Uruguay": "UY", "Spain": "ES",
+    "Cape Verde": "CV", "Saudi Arabia": "SA", "New Zealand": "NZ", "Belgium": "BE",
+    "Egypt": "EG", "Iran": "IR",
 }
 
 

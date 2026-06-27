@@ -3,6 +3,7 @@
 .workbuddy/calibration_analysis.json
 .workbuddy/memory/
 .workbuddy/screenshots/
+.workbuddy/automations/
 
 # Python
 __pycache__/

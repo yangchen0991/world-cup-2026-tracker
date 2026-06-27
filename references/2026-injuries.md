@@ -1,20 +1,16 @@
 # 2026世界杯 伤病退出名单（最终版）
 
-> **最后更新**: 2026年6月23日（第15比赛日） | **数据来源**: FIFA官方最终名单 + Yahoo Sports + ESPN + APWin + Sky Sports + US Soccer + Metro UK + 101GreatGoals + Bundesliga.com + Sporting News + NBC New York + The Independent + Reuters + Fox Sports + Sports Mole + OneFootball + L'Équipe + myKhel + India.com + khelnow.com + bulinews.com
+> **最后更新**: 2026年6月27日（第19比赛日） | **数据来源**: FIFA官方最终名单 + Yahoo Sports + ESPN + APWin + Sky Sports + US Soccer + Metro UK + 101GreatGoals + Bundesliga.com + Sporting News + NBC New York + The Independent + Reuters + Fox Sports + Sports Mole + OneFootball + L'Équipe + myKhel + India.com + khelnow.com + bulinews.com + LA Times + dailymail
 > ⚠️ **赛事进行中**: 新增"赛事期间伤病"章节记录比赛日新增伤情
 > **规则**: 球队可在首场比赛前24小时因严重伤病更换球员，门将可在赛事任何阶段替换
 
 ---
 
-## 赛事期间新增伤病（截至6/23）
+## 赛事期间新增伤病（截至6/27）
 
-> ✅ **6/23新增确认**: Cristian Romero(阿根廷)右膝旧伤复发→轮休末轮; Julian Ryerson(挪威)13'伤退; Edouard Mendy(塞内加尔)右大腿受伤含泪离场
-> ✅ **6/22赛果**: 法国3-0伊拉克(Mbappé双响+Dembélé大赛首球/2小时天气延迟), 挪威3-2塞内加尔(Haaland双响/Holmgren Pedersen首球), 阿根廷2-0奥地利(Messi破纪录18球), 约旦1-2阿尔及利亚(逆转绝杀/约旦出局)
-> ✅ **6/20新增伤情**: Nico Schlotterbeck(德国)半场伤退"不乐观", Wilfried Singo(科特迪瓦)腿筋受伤含泪离场
-> ✅ **6/19新增伤情**: Raphinha(巴西)腿筋拉伤40'离场, Scott McKenna(苏格兰)小腿缺阵, Takefusa Kubo(日本)对荷兰重伤轮椅离场
-> ✅ 6/18新增: Ismaël Koné(加拿大)断腿赛季报销, Dzeko/Kolašinac复出
-> ⚠️ 6/17新增: Declan Rice(英格兰)腿筋不适, Marcus Rashford肌肉紧张; Partey签证缺阵
-> ⚠️ **6/16新增伤情**: 伊拉克Ali Jasim颈部受伤被换下, Tino Livramento(英格兰)训练中小腿拉伤确认退出世界杯, Julio Enciso(巴拉圭)持续缺阵
+> ✅ **6/26赛果**: G/H/I组第三轮6场完赛。法国4-1挪威(Dembélé帽子戏法全胜头名); 塞内加尔5-0伊拉克(非洲纪录); 佛得角0-0沙特(历史性晋级!); 西班牙1-0乌拉圭(乌拉圭出局!); 比利时5-1新西兰(末轮爆发头名); 埃及1-1伊朗(Salah伤退/埃及首进淘汰赛)
+> ✅ **6/26新增伤情**: Manuel Ugarte(乌拉圭/重伤担架抬离), Mohamed Salah(埃及/腿筋冰袋伤退57'), Hassan Al Tambakti(沙特/担架抬离33')
+> ✅ **6/26红牌**: Rebin Sulaka(伊拉克/13'DOGSO), Agustín Canobbio(乌拉圭/90+'暴力行为+抓裁判球衣)
 
 | 球员 | 球队 | 位置 | 伤病 | 发生时间 | 状态 | 来源 |
 |------|------|:--:|------|------|:--:|------|
@@ -22,8 +18,8 @@
 | **Raphinha** | 🇧🇷 巴西 | FW | 右大腿后侧肌肉损伤 | 6/19 vs海地 40' | 🔴 **伤疑** — CBF官宣: 留在队中强化治疗, **确定缺席对苏格兰末轮(6/24)** | 101GreatGoals/ESPN/Reuters/myKhel/India.com |
 | **Tino Livramento** | 🏴󠁧󠁢󠁥󠁮󠁧󠁿 英格兰 | RB/LB | 小腿肌肉拉伤 | 6/16 训练 | 🔴 **退出世界杯** (Trevoh Chalobah替补入选) | Sporting News/英足总 |
 | **Takefusa Kubo** | 🇯🇵 日本 | MF | 未明确(轮椅离场) | 6/14 vs荷兰 | 🔴 **严重伤疑** (下一轮存疑) | Tips.gg |
-| **Christian Pulisic** | 🇺🇸 美国 | FW/MF | 左小腿被踢 | 6/12 半场 | 🟡 6/19对澳大利亚缺阵(Pochettino: "希望下轮") | US Soccer/ESPN/Independent |
-| **Neymar** | 🇧🇷 巴西 | FW | 左小腿二级拉伤 | 5月(赛前) | 🟡 连续2场未出场, 仅部分恢复训练 | Independent/Reuters |
+| **Christian Pulisic** | 🇺🇸 美国 | FW/MF | 左小腿被踢 | 6/12 半场 | 🟢 **已复出** — 6/25对土耳其第58分钟替补登场(全场欢呼), 射门中柱+多次威胁。Pulisic: "感觉很棒,期待淘汰赛" | US Soccer/LA Times/Independent |
+| **Neymar** | 🇧🇷 巴西 | FW | 左小腿二级拉伤 | 5月(赛前) | 🟢 **已复出** — 6/24对苏格兰76'替补登场(自2023年以来首次国家队出场)，全场起立鼓掌 | Independent/Reuters/ESPN |
 | **Scott McKenna** | 🏴󠁧󠁢󠁳󠁣󠁴󠁿 苏格兰 | DF | 小腿伤势 | 6/19赛前 | 🟡 对摩洛哥缺阵(Tierney顶替) | 101GreatGoals |
 | **Declan Rice** | 🏴󠁧󠁢󠁥󠁮󠁧󠁿 英格兰 | MF | 腿筋不适 | 6/17 vs克罗地亚(被换下) | 🟡 Tuchel: "没什么大问题" | Independent |
 | **Marcus Rashford** | 🏴󠁧󠁢󠁥󠁮󠁧󠁿 英格兰 | FW | 肌肉紧张 | 6/17 vs克罗地亚赛果 | 🟡 密切观察中 | Independent |
@@ -45,6 +41,16 @@
 | **Cristian Romero** | 🇦🇷 阿根廷 | DF | 右膝旧伤复发(4月同膝) | 6/22 vs奥地利 57' | 🟡 **待观察** — Scaloni:"不确定具体情况,将做检查"。记者Gaston Edul: 将轮休对约旦末轮, 淘汰赛应能回归 | Sports Mole/khelnow.com |
 | **Julian Ryerson** | 🇳🇴 挪威 | DF/RB | 未明确(肌肉伤) | 6/22 vs塞内加尔 13' | 🟡 **待观察** — 被Holmgren Pedersen换下。Dortmund+挪威双重担忧 | USA Today/bulinews.com |
 | **Edouard Mendy** | 🇸🇳 塞内加尔 | GK | 右大腿受伤 | 6/22 vs挪威 63' | 🟡 **待观察** — Haaland爆射后无法继续,含泪被Mory Diaw换下。34岁老将 | archivoprisma/sportstar |
+| **Andy Robertson** | 🏴󠁧󠁢󠁳󠁣󠁴󠁿 苏格兰 | LB | 右脚踝受伤 | 6/24 vs巴西 半场 | 🟡 **待观察** — 半场被Tierney换下，替补席敷冰袋。Robertson: "需要一两天时间看看具体情况"。苏格兰等待最佳第三名判定 | The Independent/Reuters |
+| **Tomas Soucek** | 🇨🇿 捷克 | MF | 严重脚踝伤 | 6/24 vs墨西哥 | 🔴 **担架离场** — 与Ochoa碰撞后脚踝严重受伤。捷克已淘汰故不影响赛事，但可能影响俱乐部季前备战 | The Independent |
+| **Declan Rice** | 🏴󠁧󠁢󠁥󠁮󠁧󠁿 英格兰 | MF | 小腿/腿筋不适 | 6/23 vs加纳赛后 | 🟡 **待观察** — 对加纳打满全场后绑绷带跛行通过混合区。对巴拿马可能轮休 | The Independent |
+| **Reece James** | 🏴󠁧󠁢󠁥󠁮󠁧󠁿 英格兰 | RB | 身体检查 | 6/23 vs加纳赛后 | 🟡 **待观察** — 打满90分钟后英格兰医疗组进行检查。多年伤病困扰史 | The Independent |
+| **Bukayo Saka** | 🏴󠁧󠁢󠁥󠁮󠁧󠁿 英格兰 | FW | 长期跟腱问题 | 赛前(管理) | 🟢 **恢复良好** — 尚未首发(2次替补)。Tuchel: "已无痛感，可能对巴拿马首发" | The Independent |
+| **Alphonso Davies** | 🇨🇦 加拿大 | LB | 大腿后侧拉伤 | 5月(赛前) | 🟢 **即将复出** — 缺席全部3场小组赛。Marsch: "下场比赛他会准备好的" | Global News/The Independent |
+| **Cristian Roldan** | 🇺🇸 美国 | MF | 肌肉拉伤 | 6/25赛前 | 🟡 **待观察** — 6/25对土耳其未进入比赛名单 | LA Times |
+| **Manuel Ugarte** | 🇺🇾 乌拉圭 | MF | 未明确(重伤) | 6/26 vs西班牙 上半场 | 🔴 **担架抬离** — 对西班牙上半场重伤→Nicolás de la Cruz替补。含泪离场。乌拉圭已淘汰故不影响赛事，但可能影响Manchester United俱乐部季前备战 | 101GreatGoals/dailymail |
+| **Mohamed Salah** | 🇪🇬 埃及 | FW | 左腿筋不适 | 6/26 vs伊朗 57' | 🟡 **待观察** — 57'被换下→立即对左腿筋敷冰袋。主帅Hossam Hassan: "Salah说问题不大,会做进一步检查。" 埃及已晋级淘汰赛→对阵澳大利亚前需评估 | Sky Sports/AP News |
+| **Hassan Al Tambakti** | 🇸🇦 沙特 | DF | 未明确(重伤) | 6/26 vs佛得角 33' | 🔴 **担架抬离** — Ali Lajami替换。沙特已淘汰故不影响赛事 | Sky Sports |
 
 ---
 
@@ -101,11 +107,14 @@
 | **Marc-André ter Stegen** | GK | 大腿伤病 | 🟡 中等 |
 | **Lennart Karl** | MF | 大腿肌肉撕裂 | 🟡 中等 |
 
-### 🇯🇵 日本 — 2人
+### 🇯🇵 日本 — 3人
 | 球员 | 位置 | 伤病 | 影响评级 |
 |------|:--:|------|:--:|
 | **Takumi Minamino** | MF | 前十字韧带撕裂 | 🟡 中等 |
 | **Kaoru Mitoma** | FW | 腿筋拉伤 | 🔴 重大 |
+| **Wataru Endo (远藤航)** | MF | 脚部受伤(2月起) | 🔴 重大 ⚠️ 🆕 |
+
+> ⚠️ **远藤航 新增确认**: 利物浦防守中场2月脚部受伤后一直未恢复，确认缺席本届世界杯。33岁老将随即宣布从国家队退役。此前未被2026-injuries.md收录(来源: The Independent 2026-06-25)。日本中场核心损失——远藤航此前是日本防守屏障+预选赛关键球员。
 
 ### 🏴󠁧󠁢󠁥󠁮󠁧󠁿 英格兰 — 3人
 | 球员 | 位置 | 伤病 | 影响评级 |

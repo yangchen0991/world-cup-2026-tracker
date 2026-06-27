@@ -11,9 +11,9 @@
     "elo_gap": 357,
     "venue": "home",
     "prediction": {
-      "home_win": 0.5827,
-      "draw": 0.2681,
-      "away_win": 0.1492
+      "home_win": 0.5042,
+      "draw": 0.1987,
+      "away_win": 0.2971
     },
     "elo_pred": {
       "h": 0.6291,
@@ -50,10 +50,23 @@
     "predicted_direction": "home",
     "direction_correct": true,
     "draw_detected": false,
-    "brier": 0.2683,
-    "rps": 0.0982,
+    "brier": 0.3736,
+    "rps": 0.167,
     "score_hit": true,
     "score_rank": 2,
+    "blend_weight": 0.2,
+    "odds_fusion": {
+      "odds_probs": {
+        "home": 0.2458,
+        "draw": 0.1233,
+        "away": 0.6309
+      },
+      "fusion_weights": {
+        "engine": 0.65,
+        "odds": 0.35
+      },
+      "elo_gap_bucket": "300+"
+    },
     "odds_probs": {
       "home_win": 0.2458,
       "draw": 0.1233,
@@ -74,9 +87,9 @@
     "elo_gap": 53,
     "venue": "neutral",
     "prediction": {
-      "home_win": 0.3741,
-      "draw": 0.2908,
-      "away_win": 0.3352
+      "home_win": 0.3717,
+      "draw": 0.2953,
+      "away_win": 0.333
     },
     "elo_pred": {
       "h": 0.3712,
@@ -113,10 +126,12 @@
     "predicted_direction": "home",
     "direction_correct": true,
     "draw_detected": false,
-    "brier": 0.5887,
-    "rps": 0.252,
+    "brier": 0.5929,
+    "rps": 0.2528,
     "score_hit": false,
     "score_rank": null,
+    "blend_weight": 0.6,
+    "odds_fusion": null,
     "odds_probs": null,
     "odds_brier": null,
     "odds_rps": null
@@ -133,9 +148,9 @@
     "elo_gap": 225,
     "venue": "home",
     "prediction": {
-      "home_win": 0.5448,
-      "draw": 0.2722,
-      "away_win": 0.183
+      "home_win": 0.4561,
+      "draw": 0.2569,
+      "away_win": 0.2869
     },
     "elo_pred": {
       "h": 0.5724,
@@ -172,10 +187,23 @@
     "predicted_direction": "home",
     "direction_correct": false,
     "draw_detected": true,
-    "brier": 0.86,
-    "rps": 0.1651,
+    "brier": 0.8425,
+    "rps": 0.1452,
     "score_hit": true,
     "score_rank": 3,
+    "blend_weight": 0.35,
+    "odds_fusion": {
+      "odds_probs": {
+        "home": 0.3038,
+        "draw": 0.2761,
+        "away": 0.4201
+      },
+      "fusion_weights": {
+        "engine": 0.5,
+        "odds": 0.5
+      },
+      "elo_gap_bucket": "200-300"
+    },
     "odds_probs": {
       "home_win": 0.3038,
       "draw": 0.2761,
@@ -196,9 +224,9 @@
     "elo_gap": 86,
     "venue": "home",
     "prediction": {
-      "home_win": 0.44,
-      "draw": 0.2779,
-      "away_win": 0.282
+      "home_win": 0.4566,
+      "draw": 0.2734,
+      "away_win": 0.27
     },
     "elo_pred": {
       "h": 0.4382,
@@ -235,10 +263,23 @@
     "predicted_direction": "home",
     "direction_correct": true,
     "draw_detected": false,
-    "brier": 0.4704,
-    "rps": 0.1966,
+    "brier": 0.4429,
+    "rps": 0.1841,
     "score_hit": false,
     "score_rank": null,
+    "blend_weight": 0.6,
+    "odds_fusion": {
+      "odds_probs": {
+        "home": 0.4543,
+        "draw": 0.2806,
+        "away": 0.265
+      },
+      "fusion_weights": {
+        "engine": 0.8,
+        "odds": 0.2
+      },
+      "elo_gap_bucket": "<100"
+    },
     "odds_probs": {
       "home_win": 0.4543,
       "draw": 0.2806,
@@ -259,9 +300,9 @@
     "elo_gap": 95,
     "venue": "neutral",
     "prediction": {
-      "home_win": 0.3212,
-      "draw": 0.2877,
-      "away_win": 0.3912
+      "home_win": 0.2892,
+      "draw": 0.287,
+      "away_win": 0.4238
     },
     "elo_pred": {
       "h": 0.3278,
@@ -298,10 +339,23 @@
     "predicted_direction": "away",
     "direction_correct": true,
     "draw_detected": false,
-    "brier": 0.5566,
-    "rps": 0.237,
+    "brier": 0.498,
+    "rps": 0.2078,
     "score_hit": true,
     "score_rank": 1,
+    "blend_weight": 0.6,
+    "odds_fusion": {
+      "odds_probs": {
+        "home": 0.1691,
+        "draw": 0.2671,
+        "away": 0.5638
+      },
+      "fusion_weights": {
+        "engine": 0.8,
+        "odds": 0.2
+      },
+      "elo_gap_bucket": "<100"
+    },
     "odds_probs": {
       "home_win": 0.1691,
       "draw": 0.2671,
@@ -322,9 +376,9 @@
     "elo_gap": 106,
     "venue": "neutral",
     "prediction": {
-      "home_win": 0.3095,
-      "draw": 0.3047,
-      "away_win": 0.3857
+      "home_win": 0.2633,
+      "draw": 0.2906,
+      "away_win": 0.4461
     },
     "elo_pred": {
       "h": 0.3252,
@@ -361,10 +415,23 @@
     "predicted_direction": "away",
     "direction_correct": false,
     "draw_detected": false,
-    "brier": 0.7184,
-    "rps": 0.3128,
+    "brier": 0.8262,
+    "rps": 0.3709,
     "score_hit": false,
     "score_rank": null,
+    "blend_weight": 0.5,
+    "odds_fusion": {
+      "odds_probs": {
+        "home": 0.1775,
+        "draw": 0.2644,
+        "away": 0.5581
+      },
+      "fusion_weights": {
+        "engine": 0.65,
+        "odds": 0.35
+      },
+      "elo_gap_bucket": "100-200"
+    },
     "odds_probs": {
       "home_win": 0.1775,
       "draw": 0.2644,
@@ -385,9 +452,9 @@
     "elo_gap": 172,
     "venue": "neutral",
     "prediction": {
-      "home_win": 0.4122,
-      "draw": 0.2995,
-      "away_win": 0.2883
+      "home_win": 0.5028,
+      "draw": 0.2671,
+      "away_win": 0.2301
     },
     "elo_pred": {
       "h": 0.4204,
@@ -424,10 +491,23 @@
     "predicted_direction": "home",
     "direction_correct": false,
     "draw_detected": true,
-    "brier": 0.7437,
-    "rps": 0.1265,
+    "brier": 0.8429,
+    "rps": 0.1529,
     "score_hit": true,
     "score_rank": 2,
+    "blend_weight": 0.5,
+    "odds_fusion": {
+      "odds_probs": {
+        "home": 0.6598,
+        "draw": 0.2126,
+        "away": 0.1276
+      },
+      "fusion_weights": {
+        "engine": 0.65,
+        "odds": 0.35
+      },
+      "elo_gap_bucket": "100-200"
+    },
     "odds_probs": {
       "home_win": 0.6598,
       "draw": 0.2126,
@@ -448,9 +528,9 @@
     "elo_gap": 347,
     "venue": "neutral",
     "prediction": {
-      "home_win": 0.2286,
-      "draw": 0.3009,
-      "away_win": 0.4706
+      "home_win": 0.1655,
+      "draw": 0.2553,
+      "away_win": 0.5793
     },
     "elo_pred": {
       "h": 0.2666,
@@ -487,10 +567,23 @@
     "predicted_direction": "away",
     "direction_correct": false,
     "draw_detected": true,
-    "brier": 0.7625,
-    "rps": 0.1368,
+    "brier": 0.9176,
+    "rps": 0.1814,
     "score_hit": true,
     "score_rank": 2,
+    "blend_weight": 0.2,
+    "odds_fusion": {
+      "odds_probs": {
+        "home": 0.0806,
+        "draw": 0.1758,
+        "away": 0.7437
+      },
+      "fusion_weights": {
+        "engine": 0.65,
+        "odds": 0.35
+      },
+      "elo_gap_bucket": "300+"
+    },
     "odds_probs": {
       "home_win": 0.0806,
       "draw": 0.1758,
@@ -511,9 +604,9 @@
     "elo_gap": 410,
     "venue": "neutral",
     "prediction": {
-      "home_win": 0.4946,
-      "draw": 0.2946,
-      "away_win": 0.2108
+      "home_win": 0.6571,
+      "draw": 0.2085,
+      "away_win": 0.1345
     },
     "elo_pred": {
       "h": 0.5226,
@@ -550,10 +643,23 @@
     "predicted_direction": "home",
     "direction_correct": true,
     "draw_detected": false,
-    "brier": 0.3867,
-    "rps": 0.1499,
+    "brier": 0.1791,
+    "rps": 0.0678,
     "score_hit": false,
     "score_rank": null,
+    "blend_weight": 0.2,
+    "odds_fusion": {
+      "odds_probs": {
+        "home": 0.904,
+        "draw": 0.0633,
+        "away": 0.0327
+      },
+      "fusion_weights": {
+        "engine": 0.65,
+        "odds": 0.35
+      },
+      "elo_gap_bucket": "300+"
+    },
     "odds_probs": {
       "home_win": 0.904,
       "draw": 0.0633,
@@ -574,9 +680,9 @@
     "elo_gap": 81,
     "venue": "neutral",
     "prediction": {
-      "home_win": 0.3855,
-      "draw": 0.2887,
-      "away_win": 0.3258
+      "home_win": 0.4225,
+      "draw": 0.2836,
+      "away_win": 0.2939
     },
     "elo_pred": {
       "h": 0.3826,
@@ -613,10 +719,23 @@
     "predicted_direction": "home",
     "direction_correct": false,
     "draw_detected": true,
-    "brier": 0.7607,
-    "rps": 0.1274,
+    "brier": 0.7781,
+    "rps": 0.1324,
     "score_hit": false,
     "score_rank": null,
+    "blend_weight": 0.6,
+    "odds_fusion": {
+      "odds_probs": {
+        "home": 0.5804,
+        "draw": 0.2455,
+        "away": 0.1741
+      },
+      "fusion_weights": {
+        "engine": 0.8,
+        "odds": 0.2
+      },
+      "elo_gap_bucket": "<100"
+    },
     "odds_probs": {
       "home_win": 0.5804,
       "draw": 0.2455,
@@ -637,9 +756,9 @@
     "elo_gap": 283,
     "venue": "neutral",
     "prediction": {
-      "home_win": 0.251,
-      "draw": 0.2967,
-      "away_win": 0.4523
+      "home_win": 0.2547,
+      "draw": 0.2872,
+      "away_win": 0.4581
     },
     "elo_pred": {
       "h": 0.2822,
@@ -676,10 +795,23 @@
     "predicted_direction": "away",
     "direction_correct": false,
     "draw_detected": false,
-    "brier": 0.8536,
-    "rps": 0.3828,
+    "brier": 0.8478,
+    "rps": 0.3827,
     "score_hit": true,
     "score_rank": 5,
+    "blend_weight": 0.35,
+    "odds_fusion": {
+      "odds_probs": {
+        "home": 0.2711,
+        "draw": 0.2875,
+        "away": 0.4413
+      },
+      "fusion_weights": {
+        "engine": 0.5,
+        "odds": 0.5
+      },
+      "elo_gap_bucket": "200-300"
+    },
     "odds_probs": {
       "home_win": 0.2711,
       "draw": 0.2875,
@@ -700,9 +832,9 @@
     "elo_gap": 30,
     "venue": "neutral",
     "prediction": {
-      "home_win": 0.3648,
-      "draw": 0.2924,
-      "away_win": 0.3428
+      "home_win": 0.3901,
+      "draw": 0.2921,
+      "away_win": 0.3178
     },
     "elo_pred": {
       "h": 0.362,
@@ -739,10 +871,23 @@
     "predicted_direction": "home",
     "direction_correct": true,
     "draw_detected": false,
-    "brier": 0.6065,
-    "rps": 0.2605,
+    "brier": 0.5583,
+    "rps": 0.2365,
     "score_hit": false,
     "score_rank": null,
+    "blend_weight": 0.6,
+    "odds_fusion": {
+      "odds_probs": {
+        "home": 0.5012,
+        "draw": 0.2721,
+        "away": 0.2267
+      },
+      "fusion_weights": {
+        "engine": 0.8,
+        "odds": 0.2
+      },
+      "elo_gap_bucket": "<100"
+    },
     "odds_probs": {
       "home_win": 0.5012,
       "draw": 0.2721,
@@ -763,9 +908,9 @@
     "elo_gap": 672,
     "venue": "neutral",
     "prediction": {
-      "home_win": 0.5876,
-      "draw": 0.2664,
-      "away_win": 0.1459
+      "home_win": 0.7356,
+      "draw": 0.1811,
+      "away_win": 0.0833
     },
     "elo_pred": {
       "h": 0.6355,
@@ -801,11 +946,24 @@
     ],
     "predicted_direction": "home",
     "direction_correct": false,
-    "draw_detected": true,
-    "brier": 0.9047,
-    "rps": 0.1833,
+    "draw_detected": false,
+    "brier": 1.2186,
+    "rps": 0.274,
     "score_hit": true,
     "score_rank": 4,
+    "blend_weight": 0.2,
+    "odds_fusion": {
+      "odds_probs": {
+        "home": 0.8949,
+        "draw": 0.0783,
+        "away": 0.0268
+      },
+      "fusion_weights": {
+        "engine": 0.65,
+        "odds": 0.35
+      },
+      "elo_gap_bucket": "300+"
+    },
     "odds_probs": {
       "home_win": 0.8949,
       "draw": 0.0783,
@@ -826,9 +984,9 @@
     "elo_gap": 191,
     "venue": "neutral",
     "prediction": {
-      "home_win": 0.4198,
-      "draw": 0.2979,
-      "away_win": 0.2823
+      "home_win": 0.5101,
+      "draw": 0.2647,
+      "away_win": 0.2252
     },
     "elo_pred": {
       "h": 0.4284,
@@ -865,10 +1023,23 @@
     "predicted_direction": "home",
     "direction_correct": false,
     "draw_detected": true,
-    "brier": 0.7489,
-    "rps": 0.128,
+    "brier": 0.8516,
+    "rps": 0.1555,
     "score_hit": true,
     "score_rank": 2,
+    "blend_weight": 0.5,
+    "odds_fusion": {
+      "odds_probs": {
+        "home": 0.6593,
+        "draw": 0.2124,
+        "away": 0.1283
+      },
+      "fusion_weights": {
+        "engine": 0.65,
+        "odds": 0.35
+      },
+      "elo_gap_bucket": "100-200"
+    },
     "odds_probs": {
       "home_win": 0.6593,
       "draw": 0.2124,
@@ -889,9 +1060,9 @@
     "elo_gap": 255,
     "venue": "neutral",
     "prediction": {
-      "home_win": 0.2596,
-      "draw": 0.2993,
-      "away_win": 0.4412
+      "home_win": 0.1831,
+      "draw": 0.2564,
+      "away_win": 0.5605
     },
     "elo_pred": {
       "h": 0.289,
@@ -928,10 +1099,23 @@
     "predicted_direction": "away",
     "direction_correct": false,
     "draw_detected": true,
-    "brier": 0.753,
-    "rps": 0.131,
+    "brier": 0.9006,
+    "rps": 0.1738,
     "score_hit": true,
     "score_rank": 2,
+    "blend_weight": 0.35,
+    "odds_fusion": {
+      "odds_probs": {
+        "home": 0.1169,
+        "draw": 0.2208,
+        "away": 0.6623
+      },
+      "fusion_weights": {
+        "engine": 0.5,
+        "odds": 0.5
+      },
+      "elo_gap_bucket": "200-300"
+    },
     "odds_probs": {
       "home_win": 0.1169,
       "draw": 0.2208,
@@ -952,9 +1136,9 @@
     "elo_gap": 255,
     "venue": "neutral",
     "prediction": {
-      "home_win": 0.4412,
-      "draw": 0.2993,
-      "away_win": 0.2596
+      "home_win": 0.4871,
+      "draw": 0.2823,
+      "away_win": 0.2306
     },
     "elo_pred": {
       "h": 0.4556,
@@ -991,10 +1175,23 @@
     "predicted_direction": "home",
     "direction_correct": false,
     "draw_detected": true,
-    "brier": 0.753,
-    "rps": 0.131,
+    "brier": 0.8055,
+    "rps": 0.1452,
     "score_hit": false,
     "score_rank": null,
+    "blend_weight": 0.35,
+    "odds_fusion": {
+      "odds_probs": {
+        "home": 0.5155,
+        "draw": 0.2725,
+        "away": 0.2119
+      },
+      "fusion_weights": {
+        "engine": 0.5,
+        "odds": 0.5
+      },
+      "elo_gap_bucket": "200-300"
+    },
     "odds_probs": {
       "home_win": 0.5155,
       "draw": 0.2725,
@@ -1015,9 +1212,9 @@
     "elo_gap": 193,
     "venue": "neutral",
     "prediction": {
-      "home_win": 0.4206,
-      "draw": 0.2977,
-      "away_win": 0.2816
+      "home_win": 0.5091,
+      "draw": 0.2651,
+      "away_win": 0.2258
     },
     "elo_pred": {
       "h": 0.4293,
@@ -1054,10 +1251,23 @@
     "predicted_direction": "home",
     "direction_correct": true,
     "draw_detected": false,
-    "brier": 0.5036,
-    "rps": 0.2075,
+    "brier": 0.3622,
+    "rps": 0.146,
     "score_hit": false,
     "score_rank": null,
+    "blend_weight": 0.5,
+    "odds_fusion": {
+      "odds_probs": {
+        "home": 0.6543,
+        "draw": 0.2144,
+        "away": 0.1314
+      },
+      "fusion_weights": {
+        "engine": 0.65,
+        "odds": 0.35
+      },
+      "elo_gap_bucket": "100-200"
+    },
     "odds_probs": {
       "home_win": 0.6543,
       "draw": 0.2144,
@@ -1078,9 +1288,9 @@
     "elo_gap": 322,
     "venue": "neutral",
     "prediction": {
-      "home_win": 0.2359,
-      "draw": 0.3033,
-      "away_win": 0.4609
+      "home_win": 0.1668,
+      "draw": 0.244,
+      "away_win": 0.5893
     },
     "elo_pred": {
       "h": 0.2727,
@@ -1117,10 +1327,23 @@
     "predicted_direction": "away",
     "direction_correct": true,
     "draw_detected": false,
-    "brier": 0.4383,
-    "rps": 0.1732,
+    "brier": 0.256,
+    "rps": 0.0983,
     "score_hit": false,
     "score_rank": null,
+    "blend_weight": 0.2,
+    "odds_fusion": {
+      "odds_probs": {
+        "home": 0.0675,
+        "draw": 0.1352,
+        "away": 0.7973
+      },
+      "fusion_weights": {
+        "engine": 0.65,
+        "odds": 0.35
+      },
+      "elo_gap_bucket": "300+"
+    },
     "odds_probs": {
       "home_win": 0.0675,
       "draw": 0.1352,
@@ -1141,9 +1364,9 @@
     "elo_gap": 385,
     "venue": "neutral",
     "prediction": {
-      "home_win": 0.4851,
-      "draw": 0.2971,
-      "away_win": 0.2178
+      "home_win": 0.5523,
+      "draw": 0.2719,
+      "away_win": 0.1758
     },
     "elo_pred": {
       "h": 0.5117,
@@ -1180,10 +1403,23 @@
     "predicted_direction": "home",
     "direction_correct": true,
     "draw_detected": false,
-    "brier": 0.4008,
-    "rps": 0.1563,
+    "brier": 0.3053,
+    "rps": 0.1157,
     "score_hit": false,
     "score_rank": null,
+    "blend_weight": 0.2,
+    "odds_fusion": {
+      "odds_probs": {
+        "home": 0.6291,
+        "draw": 0.2361,
+        "away": 0.1349
+      },
+      "fusion_weights": {
+        "engine": 0.65,
+        "odds": 0.35
+      },
+      "elo_gap_bucket": "300+"
+    },
     "odds_probs": {
       "home_win": 0.6291,
       "draw": 0.2361,
@@ -1204,9 +1440,9 @@
     "elo_gap": 129,
     "venue": "neutral",
     "prediction": {
-      "home_win": 0.3949,
-      "draw": 0.303,
-      "away_win": 0.3021
+      "home_win": 0.5018,
+      "draw": 0.2687,
+      "away_win": 0.2295
     },
     "elo_pred": {
       "h": 0.4024,
@@ -1243,10 +1479,23 @@
     "predicted_direction": "home",
     "direction_correct": false,
     "draw_detected": true,
-    "brier": 0.733,
-    "rps": 0.1236,
+    "brier": 0.8393,
+    "rps": 0.1522,
     "score_hit": true,
     "score_rank": 2,
+    "blend_weight": 0.5,
+    "odds_fusion": {
+      "odds_probs": {
+        "home": 0.7003,
+        "draw": 0.205,
+        "away": 0.0947
+      },
+      "fusion_weights": {
+        "engine": 0.65,
+        "odds": 0.35
+      },
+      "elo_gap_bucket": "100-200"
+    },
     "odds_probs": {
       "home_win": 0.7003,
       "draw": 0.205,
@@ -1267,9 +1516,9 @@
     "elo_gap": 426,
     "venue": "neutral",
     "prediction": {
-      "home_win": 0.5006,
-      "draw": 0.293,
-      "away_win": 0.2064
+      "home_win": 0.6099,
+      "draw": 0.244,
+      "away_win": 0.1461
     },
     "elo_pred": {
       "h": 0.5295,
@@ -1305,11 +1554,24 @@
     ],
     "predicted_direction": "home",
     "direction_correct": false,
-    "draw_detected": true,
-    "brier": 0.7931,
-    "rps": 0.1466,
+    "draw_detected": false,
+    "brier": 0.9649,
+    "rps": 0.1967,
     "score_hit": true,
     "score_rank": 2,
+    "blend_weight": 0.2,
+    "odds_fusion": {
+      "odds_probs": {
+        "home": 0.7538,
+        "draw": 0.1703,
+        "away": 0.076
+      },
+      "fusion_weights": {
+        "engine": 0.65,
+        "odds": 0.35
+      },
+      "elo_gap_bucket": "300+"
+    },
     "odds_probs": {
       "home_win": 0.7538,
       "draw": 0.1703,
@@ -1330,9 +1592,9 @@
     "elo_gap": 110,
     "venue": "neutral",
     "prediction": {
-      "home_win": 0.3873,
-      "draw": 0.3044,
-      "away_win": 0.3082
+      "home_win": 0.4541,
+      "draw": 0.2863,
+      "away_win": 0.2597
     },
     "elo_pred": {
       "h": 0.3945,
@@ -1369,10 +1631,23 @@
     "predicted_direction": "home",
     "direction_correct": true,
     "draw_detected": false,
-    "brier": 0.563,
-    "rps": 0.2352,
+    "brier": 0.4474,
+    "rps": 0.1827,
     "score_hit": false,
     "score_rank": null,
+    "blend_weight": 0.5,
+    "odds_fusion": {
+      "odds_probs": {
+        "home": 0.578,
+        "draw": 0.2525,
+        "away": 0.1695
+      },
+      "fusion_weights": {
+        "engine": 0.65,
+        "odds": 0.35
+      },
+      "elo_gap_bucket": "100-200"
+    },
     "odds_probs": {
       "home_win": 0.578,
       "draw": 0.2525,
@@ -1393,9 +1668,9 @@
     "elo_gap": 113,
     "venue": "neutral",
     "prediction": {
-      "home_win": 0.3073,
-      "draw": 0.3042,
-      "away_win": 0.3885
+      "home_win": 0.3421,
+      "draw": 0.3048,
+      "away_win": 0.3531
     },
     "elo_pred": {
       "h": 0.3235,
@@ -1432,10 +1707,23 @@
     "predicted_direction": "away",
     "direction_correct": false,
     "draw_detected": false,
-    "brier": 0.7233,
-    "rps": 0.3154,
+    "brier": 0.6504,
+    "rps": 0.2788,
     "score_hit": true,
     "score_rank": 4,
+    "blend_weight": 0.5,
+    "odds_fusion": {
+      "odds_probs": {
+        "home": 0.4069,
+        "draw": 0.3058,
+        "away": 0.2873
+      },
+      "fusion_weights": {
+        "engine": 0.65,
+        "odds": 0.35
+      },
+      "elo_gap_bucket": "100-200"
+    },
     "odds_probs": {
       "home_win": 0.4069,
       "draw": 0.3058,
@@ -1456,9 +1744,9 @@
     "elo_gap": 270,
     "venue": "neutral",
     "prediction": {
-      "home_win": 0.255,
-      "draw": 0.2979,
-      "away_win": 0.4471
+      "home_win": 0.1622,
+      "draw": 0.2349,
+      "away_win": 0.6029
     },
     "elo_pred": {
       "h": 0.2854,
@@ -1495,10 +1783,23 @@
     "predicted_direction": "away",
     "direction_correct": true,
     "draw_detected": false,
-    "brier": 0.4595,
-    "rps": 0.1854,
+    "brier": 0.2392,
+    "rps": 0.092,
     "score_hit": false,
     "score_rank": null,
+    "blend_weight": 0.35,
+    "odds_fusion": {
+      "odds_probs": {
+        "home": 0.0809,
+        "draw": 0.1806,
+        "away": 0.7384
+      },
+      "fusion_weights": {
+        "engine": 0.5,
+        "odds": 0.5
+      },
+      "elo_gap_bucket": "200-300"
+    },
     "odds_probs": {
       "home_win": 0.0809,
       "draw": 0.1806,
@@ -1519,9 +1820,9 @@
     "elo_gap": 231,
     "venue": "neutral",
     "prediction": {
-      "home_win": 0.4316,
-      "draw": 0.3014,
-      "away_win": 0.267
+      "home_win": 0.4786,
+      "draw": 0.2866,
+      "away_win": 0.2349
     },
     "elo_pred": {
       "h": 0.4454,
@@ -1558,10 +1859,23 @@
     "predicted_direction": "home",
     "direction_correct": false,
     "draw_detected": true,
-    "brier": 0.7456,
-    "rps": 0.1288,
+    "brier": 0.7932,
+    "rps": 0.1421,
     "score_hit": true,
     "score_rank": 2,
+    "blend_weight": 0.35,
+    "odds_fusion": {
+      "odds_probs": {
+        "home": 0.5124,
+        "draw": 0.2768,
+        "away": 0.2108
+      },
+      "fusion_weights": {
+        "engine": 0.5,
+        "odds": 0.5
+      },
+      "elo_gap_bucket": "200-300"
+    },
     "odds_probs": {
       "home_win": 0.5124,
       "draw": 0.2768,
@@ -1582,9 +1896,9 @@
     "elo_gap": 317,
     "venue": "neutral",
     "prediction": {
-      "home_win": 0.4589,
-      "draw": 0.3037,
-      "away_win": 0.2373
+      "home_win": 0.524,
+      "draw": 0.2789,
+      "away_win": 0.1971
     },
     "elo_pred": {
       "h": 0.4823,
@@ -1621,10 +1935,23 @@
     "predicted_direction": "home",
     "direction_correct": true,
     "draw_detected": false,
-    "brier": 0.4413,
-    "rps": 0.1746,
+    "brier": 0.3432,
+    "rps": 0.1327,
     "score_hit": false,
     "score_rank": null,
+    "blend_weight": 0.2,
+    "odds_fusion": {
+      "odds_probs": {
+        "home": 0.6158,
+        "draw": 0.2334,
+        "away": 0.1507
+      },
+      "fusion_weights": {
+        "engine": 0.65,
+        "odds": 0.35
+      },
+      "elo_gap_bucket": "300+"
+    },
     "odds_probs": {
       "home_win": 0.6158,
       "draw": 0.2334,
@@ -1645,9 +1972,9 @@
     "elo_gap": 255,
     "venue": "home",
     "prediction": {
-      "home_win": 0.5556,
-      "draw": 0.2689,
-      "away_win": 0.1754
+      "home_win": 0.6968,
+      "draw": 0.1951,
+      "away_win": 0.1081
     },
     "elo_pred": {
       "h": 0.5854,
@@ -1684,10 +2011,23 @@
     "predicted_direction": "home",
     "direction_correct": true,
     "draw_detected": false,
-    "brier": 0.3006,
-    "rps": 0.1141,
+    "brier": 0.1417,
+    "rps": 0.0518,
     "score_hit": false,
     "score_rank": null,
+    "blend_weight": 0.35,
+    "odds_fusion": {
+      "odds_probs": {
+        "home": 0.7697,
+        "draw": 0.1588,
+        "away": 0.0715
+      },
+      "fusion_weights": {
+        "engine": 0.5,
+        "odds": 0.5
+      },
+      "elo_gap_bucket": "200-300"
+    },
     "odds_probs": {
       "home_win": 0.7697,
       "draw": 0.1588,
@@ -1708,9 +2048,9 @@
     "elo_gap": 73,
     "venue": "co_host",
     "prediction": {
-      "home_win": 0.4314,
-      "draw": 0.2798,
-      "away_win": 0.2888
+      "home_win": 0.4133,
+      "draw": 0.2763,
+      "away_win": 0.3105
     },
     "elo_pred": {
       "h": 0.4293,
@@ -1747,10 +2087,23 @@
     "predicted_direction": "home",
     "direction_correct": true,
     "draw_detected": false,
-    "brier": 0.485,
-    "rps": 0.2034,
+    "brier": 0.517,
+    "rps": 0.2203,
     "score_hit": true,
     "score_rank": 1,
+    "blend_weight": 0.6,
+    "odds_fusion": {
+      "odds_probs": {
+        "home": 0.2902,
+        "draw": 0.2778,
+        "away": 0.4321
+      },
+      "fusion_weights": {
+        "engine": 0.8,
+        "odds": 0.2
+      },
+      "elo_gap_bucket": "<100"
+    },
     "odds_probs": {
       "home_win": 0.2902,
       "draw": 0.2778,
@@ -1771,9 +2124,9 @@
     "elo_gap": 27,
     "venue": "home",
     "prediction": {
-      "home_win": 0.4643,
-      "draw": 0.2726,
-      "away_win": 0.2631
+      "home_win": 0.5171,
+      "draw": 0.2535,
+      "away_win": 0.2294
     },
     "elo_pred": {
       "h": 0.4634,
@@ -1810,10 +2163,23 @@
     "predicted_direction": "home",
     "direction_correct": true,
     "draw_detected": false,
-    "brier": 0.4305,
-    "rps": 0.1781,
+    "brier": 0.3501,
+    "rps": 0.1429,
     "score_hit": true,
     "score_rank": 5,
+    "blend_weight": 0.6,
+    "odds_fusion": {
+      "odds_probs": {
+        "home": 0.6097,
+        "draw": 0.2308,
+        "away": 0.1595
+      },
+      "fusion_weights": {
+        "engine": 0.8,
+        "odds": 0.2
+      },
+      "elo_gap_bucket": "<100"
+    },
     "odds_probs": {
       "home_win": 0.6097,
       "draw": 0.2308,
@@ -1834,9 +2200,9 @@
     "elo_gap": 161,
     "venue": "neutral",
     "prediction": {
-      "home_win": 0.2918,
-      "draw": 0.3004,
-      "away_win": 0.4078
+      "home_win": 0.2468,
+      "draw": 0.2853,
+      "away_win": 0.4679
     },
     "elo_pred": {
       "h": 0.3119,
@@ -1873,10 +2239,23 @@
     "predicted_direction": "away",
     "direction_correct": true,
     "draw_detected": false,
-    "brier": 0.5261,
-    "rps": 0.2179,
+    "brier": 0.4254,
+    "rps": 0.172,
     "score_hit": true,
     "score_rank": 1,
+    "blend_weight": 0.5,
+    "odds_fusion": {
+      "odds_probs": {
+        "home": 0.1667,
+        "draw": 0.2609,
+        "away": 0.5724
+      },
+      "fusion_weights": {
+        "engine": 0.65,
+        "odds": 0.35
+      },
+      "elo_gap_bucket": "100-200"
+    },
     "odds_probs": {
       "home_win": 0.1667,
       "draw": 0.2609,
@@ -1897,9 +2276,9 @@
     "elo_gap": 428,
     "venue": "neutral",
     "prediction": {
-      "home_win": 0.5014,
-      "draw": 0.2928,
-      "away_win": 0.2058
+      "home_win": 0.6534,
+      "draw": 0.214,
+      "away_win": 0.1326
     },
     "elo_pred": {
       "h": 0.5304,
@@ -1936,10 +2315,23 @@
     "predicted_direction": "home",
     "direction_correct": true,
     "draw_detected": false,
-    "brier": 0.3767,
-    "rps": 0.1455,
+    "brier": 0.1835,
+    "rps": 0.0689,
     "score_hit": false,
     "score_rank": null,
+    "blend_weight": 0.2,
+    "odds_fusion": {
+      "odds_probs": {
+        "home": 0.8762,
+        "draw": 0.0854,
+        "away": 0.0384
+      },
+      "fusion_weights": {
+        "engine": 0.65,
+        "odds": 0.35
+      },
+      "elo_gap_bucket": "300+"
+    },
     "odds_probs": {
       "home_win": 0.8762,
       "draw": 0.0854,
@@ -1960,9 +2352,9 @@
     "elo_gap": 47,
     "venue": "neutral",
     "prediction": {
-      "home_win": 0.3717,
-      "draw": 0.2912,
-      "away_win": 0.3372
+      "home_win": 0.3892,
+      "draw": 0.2957,
+      "away_win": 0.3151
     },
     "elo_pred": {
       "h": 0.3688,
@@ -1999,10 +2391,23 @@
     "predicted_direction": "home",
     "direction_correct": false,
     "draw_detected": false,
-    "brier": 0.6623,
-    "rps": 0.2888,
+    "brier": 0.708,
+    "rps": 0.3103,
     "score_hit": true,
     "score_rank": 4,
+    "blend_weight": 0.6,
+    "odds_fusion": {
+      "odds_probs": {
+        "home": 0.4692,
+        "draw": 0.2951,
+        "away": 0.2357
+      },
+      "fusion_weights": {
+        "engine": 0.8,
+        "odds": 0.2
+      },
+      "elo_gap_bucket": "<100"
+    },
     "odds_probs": {
       "home_win": 0.4692,
       "draw": 0.2951,
@@ -2023,9 +2428,9 @@
     "elo_gap": 299,
     "venue": "neutral",
     "prediction": {
-      "home_win": 0.4586,
-      "draw": 0.2952,
-      "away_win": 0.2462
+      "home_win": 0.525,
+      "draw": 0.2626,
+      "away_win": 0.2124
     },
     "elo_pred": {
       "h": 0.4745,
@@ -2062,10 +2467,23 @@
     "predicted_direction": "home",
     "direction_correct": true,
     "draw_detected": false,
-    "brier": 0.4409,
-    "rps": 0.1769,
+    "brier": 0.3397,
+    "rps": 0.1354,
     "score_hit": false,
     "score_rank": null,
+    "blend_weight": 0.35,
+    "odds_fusion": {
+      "odds_probs": {
+        "home": 0.566,
+        "draw": 0.2414,
+        "away": 0.1926
+      },
+      "fusion_weights": {
+        "engine": 0.5,
+        "odds": 0.5
+      },
+      "elo_gap_bucket": "200-300"
+    },
     "odds_probs": {
       "home_win": 0.566,
       "draw": 0.2414,
@@ -2086,9 +2504,9 @@
     "elo_gap": 260,
     "venue": "neutral",
     "prediction": {
-      "home_win": 0.4432,
-      "draw": 0.2988,
-      "away_win": 0.258
+      "home_win": 0.562,
+      "draw": 0.2467,
+      "away_win": 0.1912
     },
     "elo_pred": {
       "h": 0.4578,
@@ -2125,10 +2543,23 @@
     "predicted_direction": "home",
     "direction_correct": true,
     "draw_detected": false,
-    "brier": 0.4659,
-    "rps": 0.1883,
+    "brier": 0.2893,
+    "rps": 0.1142,
     "score_hit": false,
     "score_rank": null,
+    "blend_weight": 0.35,
+    "odds_fusion": {
+      "odds_probs": {
+        "home": 0.6626,
+        "draw": 0.2024,
+        "away": 0.135
+      },
+      "fusion_weights": {
+        "engine": 0.5,
+        "odds": 0.5
+      },
+      "elo_gap_bucket": "200-300"
+    },
     "odds_probs": {
       "home_win": 0.6626,
       "draw": 0.2024,
@@ -2149,9 +2580,9 @@
     "elo_gap": 433,
     "venue": "neutral",
     "prediction": {
-      "home_win": 0.5033,
-      "draw": 0.2922,
-      "away_win": 0.2045
+      "home_win": 0.6483,
+      "draw": 0.2201,
+      "away_win": 0.1315
     },
     "elo_pred": {
       "h": 0.5325,
@@ -2187,11 +2618,24 @@
     ],
     "predicted_direction": "home",
     "direction_correct": false,
-    "draw_detected": true,
-    "brier": 0.7961,
-    "rps": 0.1476,
+    "draw_detected": false,
+    "brier": 1.0458,
+    "rps": 0.2188,
     "score_hit": true,
     "score_rank": 4,
+    "blend_weight": 0.2,
+    "odds_fusion": {
+      "odds_probs": {
+        "home": 0.8569,
+        "draw": 0.1045,
+        "away": 0.0386
+      },
+      "fusion_weights": {
+        "engine": 0.65,
+        "odds": 0.35
+      },
+      "elo_gap_bucket": "300+"
+    },
     "odds_probs": {
       "home_win": 0.8569,
       "draw": 0.1045,
@@ -2212,9 +2656,9 @@
     "elo_gap": 248,
     "venue": "neutral",
     "prediction": {
-      "home_win": 0.4384,
-      "draw": 0.2999,
-      "away_win": 0.2617
+      "home_win": 0.5648,
+      "draw": 0.2544,
+      "away_win": 0.1808
     },
     "elo_pred": {
       "h": 0.4526,
@@ -2251,10 +2695,23 @@
     "predicted_direction": "home",
     "direction_correct": true,
     "draw_detected": false,
-    "brier": 0.4738,
-    "rps": 0.1919,
+    "brier": 0.2868,
+    "rps": 0.111,
     "score_hit": false,
     "score_rank": null,
+    "blend_weight": 0.35,
+    "odds_fusion": {
+      "odds_probs": {
+        "home": 0.6751,
+        "draw": 0.2155,
+        "away": 0.1095
+      },
+      "fusion_weights": {
+        "engine": 0.5,
+        "odds": 0.5
+      },
+      "elo_gap_bucket": "200-300"
+    },
     "odds_probs": {
       "home_win": 0.6751,
       "draw": 0.2155,
@@ -2275,9 +2732,9 @@
     "elo_gap": 537,
     "venue": "neutral",
     "prediction": {
-      "home_win": 0.5414,
-      "draw": 0.2813,
-      "away_win": 0.1774
+      "home_win": 0.6911,
+      "draw": 0.2005,
+      "away_win": 0.1084
     },
     "elo_pred": {
       "h": 0.5776,
@@ -2314,10 +2771,23 @@
     "predicted_direction": "home",
     "direction_correct": true,
     "draw_detected": false,
-    "brier": 0.3209,
-    "rps": 0.1209,
+    "brier": 0.1474,
+    "rps": 0.0536,
     "score_hit": false,
     "score_rank": null,
+    "blend_weight": 0.2,
+    "odds_fusion": {
+      "odds_probs": {
+        "home": 0.8826,
+        "draw": 0.0852,
+        "away": 0.0322
+      },
+      "fusion_weights": {
+        "engine": 0.65,
+        "odds": 0.35
+      },
+      "elo_gap_bucket": "300+"
+    },
     "odds_probs": {
       "home_win": 0.8826,
       "draw": 0.0852,
@@ -2338,9 +2808,9 @@
     "elo_gap": 95,
     "venue": "neutral",
     "prediction": {
-      "home_win": 0.3912,
-      "draw": 0.2877,
-      "away_win": 0.3212
+      "home_win": 0.4474,
+      "draw": 0.2746,
+      "away_win": 0.278
     },
     "elo_pred": {
       "h": 0.3884,
@@ -2377,10 +2847,23 @@
     "predicted_direction": "home",
     "direction_correct": false,
     "draw_detected": true,
-    "brier": 0.7636,
-    "rps": 0.1281,
+    "brier": 0.8037,
+    "rps": 0.1387,
     "score_hit": true,
     "score_rank": 3,
+    "blend_weight": 0.6,
+    "odds_fusion": {
+      "odds_probs": {
+        "home": 0.6815,
+        "draw": 0.2054,
+        "away": 0.1131
+      },
+      "fusion_weights": {
+        "engine": 0.8,
+        "odds": 0.2
+      },
+      "elo_gap_bucket": "<100"
+    },
     "odds_probs": {
       "home_win": 0.6815,
       "draw": 0.2054,
@@ -2401,9 +2884,9 @@
     "elo_gap": 390,
     "venue": "neutral",
     "prediction": {
-      "home_win": 0.487,
-      "draw": 0.2966,
-      "away_win": 0.2164
+      "home_win": 0.5778,
+      "draw": 0.2601,
+      "away_win": 0.1621
     },
     "elo_pred": {
       "h": 0.5139,
@@ -2440,10 +2923,23 @@
     "predicted_direction": "home",
     "direction_correct": false,
     "draw_detected": true,
-    "brier": 0.7788,
-    "rps": 0.142,
+    "brier": 0.9076,
+    "rps": 0.1801,
     "score_hit": false,
     "score_rank": null,
+    "blend_weight": 0.2,
+    "odds_fusion": {
+      "odds_probs": {
+        "home": 0.697,
+        "draw": 0.2041,
+        "away": 0.099
+      },
+      "fusion_weights": {
+        "engine": 0.65,
+        "odds": 0.35
+      },
+      "elo_gap_bucket": "300+"
+    },
     "odds_probs": {
       "home_win": 0.697,
       "draw": 0.2041,
@@ -2464,9 +2960,9 @@
     "elo_gap": 159,
     "venue": "neutral",
     "prediction": {
-      "home_win": 0.2925,
-      "draw": 0.3006,
-      "away_win": 0.407
+      "home_win": 0.2442,
+      "draw": 0.2811,
+      "away_win": 0.4747
     },
     "elo_pred": {
       "h": 0.3124,
@@ -2503,10 +2999,23 @@
     "predicted_direction": "away",
     "direction_correct": true,
     "draw_detected": false,
-    "brier": 0.5276,
-    "rps": 0.2187,
+    "brier": 0.4146,
+    "rps": 0.1678,
     "score_hit": false,
     "score_rank": null,
+    "blend_weight": 0.5,
+    "odds_fusion": {
+      "odds_probs": {
+        "home": 0.1577,
+        "draw": 0.2483,
+        "away": 0.5939
+      },
+      "fusion_weights": {
+        "engine": 0.65,
+        "odds": 0.35
+      },
+      "elo_gap_bucket": "100-200"
+    },
     "odds_probs": {
       "home_win": 0.1577,
       "draw": 0.2483,
@@ -2527,9 +3036,9 @@
     "elo_gap": 462,
     "venue": "neutral",
     "prediction": {
-      "home_win": 0.5141,
-      "draw": 0.2892,
-      "away_win": 0.1967
+      "home_win": 0.6749,
+      "draw": 0.2056,
+      "away_win": 0.1195
     },
     "elo_pred": {
       "h": 0.5451,
@@ -2566,10 +3075,23 @@
     "predicted_direction": "home",
     "direction_correct": true,
     "draw_detected": false,
-    "brier": 0.3584,
-    "rps": 0.1374,
+    "brier": 0.1622,
+    "rps": 0.06,
     "score_hit": false,
     "score_rank": null,
+    "blend_weight": 0.2,
+    "odds_fusion": {
+      "odds_probs": {
+        "home": 0.9052,
+        "draw": 0.0732,
+        "away": 0.0216
+      },
+      "fusion_weights": {
+        "engine": 0.65,
+        "odds": 0.35
+      },
+      "elo_gap_bucket": "300+"
+    },
     "odds_probs": {
       "home_win": 0.9052,
       "draw": 0.0732,
@@ -2590,9 +3112,9 @@
     "elo_gap": 53,
     "venue": "neutral",
     "prediction": {
-      "home_win": 0.3741,
-      "draw": 0.2908,
-      "away_win": 0.3352
+      "home_win": 0.3768,
+      "draw": 0.2942,
+      "away_win": 0.329
     },
     "elo_pred": {
       "h": 0.3712,
@@ -2629,10 +3151,23 @@
     "predicted_direction": "home",
     "direction_correct": true,
     "draw_detected": false,
-    "brier": 0.5887,
-    "rps": 0.252,
+    "brier": 0.5832,
+    "rps": 0.2483,
     "score_hit": false,
     "score_rank": null,
+    "blend_weight": 0.6,
+    "odds_fusion": {
+      "odds_probs": {
+        "home": 0.3975,
+        "draw": 0.2896,
+        "away": 0.3129
+      },
+      "fusion_weights": {
+        "engine": 0.8,
+        "odds": 0.2
+      },
+      "elo_gap_bucket": "<100"
+    },
     "odds_probs": {
       "home_win": 0.3975,
       "draw": 0.2896,
@@ -2653,9 +3188,9 @@
     "elo_gap": 295,
     "venue": "neutral",
     "prediction": {
-      "home_win": 0.457,
-      "draw": 0.2956,
-      "away_win": 0.2474
+      "home_win": 0.5748,
+      "draw": 0.2489,
+      "away_win": 0.1763
     },
     "elo_pred": {
       "h": 0.4728,
@@ -2692,10 +3227,23 @@
     "predicted_direction": "home",
     "direction_correct": true,
     "draw_detected": false,
-    "brier": 0.4434,
-    "rps": 0.178,
+    "brier": 0.2738,
+    "rps": 0.1059,
     "score_hit": true,
     "score_rank": 4,
+    "blend_weight": 0.35,
+    "odds_fusion": {
+      "odds_probs": {
+        "home": 0.6679,
+        "draw": 0.2133,
+        "away": 0.1188
+      },
+      "fusion_weights": {
+        "engine": 0.5,
+        "odds": 0.5
+      },
+      "elo_gap_bucket": "200-300"
+    },
     "odds_probs": {
       "home_win": 0.6679,
       "draw": 0.2133,
@@ -2716,9 +3264,9 @@
     "elo_gap": 39,
     "venue": "neutral",
     "prediction": {
-      "home_win": 0.3398,
-      "draw": 0.2917,
-      "away_win": 0.3684
+      "home_win": 0.2949,
+      "draw": 0.2805,
+      "away_win": 0.4246
     },
     "elo_pred": {
       "h": 0.341,
@@ -2755,10 +3303,23 @@
     "predicted_direction": "away",
     "direction_correct": true,
     "draw_detected": false,
-    "brier": 0.5995,
-    "rps": 0.2571,
+    "brier": 0.4967,
+    "rps": 0.209,
     "score_hit": true,
     "score_rank": 5,
+    "blend_weight": 0.6,
+    "odds_fusion": {
+      "odds_probs": {
+        "home": 0.1244,
+        "draw": 0.2168,
+        "away": 0.6588
+      },
+      "fusion_weights": {
+        "engine": 0.8,
+        "odds": 0.2
+      },
+      "elo_gap_bucket": "<100"
+    },
     "odds_probs": {
       "home_win": 0.1244,
       "draw": 0.2168,
@@ -2779,9 +3340,9 @@
     "elo_gap": 248,
     "venue": "neutral",
     "prediction": {
-      "home_win": 0.4384,
-      "draw": 0.2999,
-      "away_win": 0.2617
+      "home_win": 0.6528,
+      "draw": 0.1984,
+      "away_win": 0.1489
     },
     "elo_pred": {
       "h": 0.4526,
@@ -2818,10 +3379,23 @@
     "predicted_direction": "home",
     "direction_correct": true,
     "draw_detected": false,
-    "brier": 0.4738,
-    "rps": 0.1919,
+    "brier": 0.1821,
+    "rps": 0.0713,
     "score_hit": false,
     "score_rank": null,
+    "blend_weight": 0.35,
+    "odds_fusion": {
+      "odds_probs": {
+        "home": 0.8509,
+        "draw": 0.1034,
+        "away": 0.0456
+      },
+      "fusion_weights": {
+        "engine": 0.5,
+        "odds": 0.5
+      },
+      "elo_gap_bucket": "200-300"
+    },
     "odds_probs": {
       "home_win": 0.8509,
       "draw": 0.1034,
@@ -2842,9 +3416,9 @@
     "elo_gap": 422,
     "venue": "neutral",
     "prediction": {
-      "home_win": 0.4991,
-      "draw": 0.2934,
-      "away_win": 0.2075
+      "home_win": 0.6316,
+      "draw": 0.2304,
+      "away_win": 0.1381
     },
     "elo_pred": {
       "h": 0.5278,
@@ -2880,11 +3454,24 @@
     ],
     "predicted_direction": "home",
     "direction_correct": false,
-    "draw_detected": true,
-    "brier": 0.7914,
-    "rps": 0.1461,
+    "draw_detected": false,
+    "brier": 1.0103,
+    "rps": 0.209,
     "score_hit": true,
     "score_rank": 4,
+    "blend_weight": 0.2,
+    "odds_fusion": {
+      "odds_probs": {
+        "home": 0.8195,
+        "draw": 0.1301,
+        "away": 0.0504
+      },
+      "fusion_weights": {
+        "engine": 0.65,
+        "odds": 0.35
+      },
+      "elo_gap_bucket": "300+"
+    },
     "odds_probs": {
       "home_win": 0.8195,
       "draw": 0.1301,
@@ -2905,9 +3492,9 @@
     "elo_gap": 199,
     "venue": "neutral",
     "prediction": {
-      "home_win": 0.2797,
-      "draw": 0.2972,
-      "away_win": 0.423
+      "home_win": 0.2189,
+      "draw": 0.2624,
+      "away_win": 0.5187
     },
     "elo_pred": {
       "h": 0.3027,
@@ -2944,10 +3531,23 @@
     "predicted_direction": "away",
     "direction_correct": true,
     "draw_detected": false,
-    "brier": 0.4995,
-    "rps": 0.2055,
+    "brier": 0.3484,
+    "rps": 0.1398,
     "score_hit": true,
     "score_rank": 1,
+    "blend_weight": 0.5,
+    "odds_fusion": {
+      "odds_probs": {
+        "home": 0.1162,
+        "draw": 0.2089,
+        "away": 0.6749
+      },
+      "fusion_weights": {
+        "engine": 0.65,
+        "odds": 0.35
+      },
+      "elo_gap_bucket": "100-200"
+    },
     "odds_probs": {
       "home_win": 0.1162,
       "draw": 0.2089,
@@ -2968,9 +3568,9 @@
     "elo_gap": 448,
     "venue": "neutral",
     "prediction": {
-      "home_win": 0.5089,
-      "draw": 0.2907,
-      "away_win": 0.2004
+      "home_win": 0.5713,
+      "draw": 0.2667,
+      "away_win": 0.162
     },
     "elo_pred": {
       "h": 0.5391,
@@ -3007,10 +3607,23 @@
     "predicted_direction": "home",
     "direction_correct": false,
     "draw_detected": true,
-    "brier": 0.8022,
-    "rps": 0.1496,
+    "brier": 0.8904,
+    "rps": 0.1763,
     "score_hit": true,
     "score_rank": 4,
+    "blend_weight": 0.2,
+    "odds_fusion": {
+      "odds_probs": {
+        "home": 0.6225,
+        "draw": 0.2429,
+        "away": 0.1346
+      },
+      "fusion_weights": {
+        "engine": 0.65,
+        "odds": 0.35
+      },
+      "elo_gap_bucket": "300+"
+    },
     "odds_probs": {
       "home_win": 0.6225,
       "draw": 0.2429,

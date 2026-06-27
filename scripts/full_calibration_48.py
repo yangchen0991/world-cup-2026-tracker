@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-2026世界杯 48场全面校准分析 (v8.0)
+2026世界杯 48场全面校准分析 (v9.0)
 ====================================
 基于全部48场完赛数据，执行五维诊断:
 1. 方向正确率趋势 (按比赛日/轮次)
@@ -9,9 +9,14 @@
 4. 比分预测精度 (MC top-5命中率)
 5. 引擎vs博彩概率校准对比 (Brier/RPS/ECE)
 
+v9.0 升级 (2026-06-27):
+  A. 自适应blend_weight — 按ELO差距动态调整 (0.60/0.50/0.35/0.20)
+  B. 概率拉伸函数 — max_prob>40%时线性拉伸1.5x
+  C. 博彩数据融合管道 — P_final = w_engine*P_engine + w_odds*P_odds
+
 输出: .workbuddy/calibration_dataset_48.json + .workbuddy/calibration_report_48.json
 
-Author: HardyHeron | Version: 8.0.0 | Date: 2026-06-24
+Author: HardyHeron | Version: 9.0.0 | Date: 2026-06-27
 """
 
 import json
@@ -246,15 +251,120 @@ def adaptive_draw_prior(elo_gap: float) -> float:
         return 0.35
 
 
-def fused_predict(home_elo: float, away_elo: float, venue: str = "neutral",
-                  w_elo: float = 0.45, w_poisson: float = 0.55) -> Dict:
+def adaptive_blend_weight(elo_gap: float) -> float:
     """
-    融合预测 — 无博彩数据时的降级模式 (v8.0优化)
+    v9.0 P0-A: 自适应blend_weight — 按ELO差距动态调整
 
-    v8.0变更:
-    - blend_weight: 0.6 → 0.40 (降低过度平局修正)
-    - DrawCalibrator: 固定0.304 → 自适应(基于ELO差)
-    - 平局保护阈值: max(h,a)<45% → <40% (更保守)
+    v8.0问题: blend_weight=0.50对所有比赛一视同仁, 导致强队场次概率被压缩
+    v9.0方案: ELO差越大 → blend_weight越小 → 减少平局先验对强队预测的干扰
+
+    - ELO差<100:   blend=0.60 (均势场次→更多平局先验, 保持平局检出能力)
+    - ELO差100-200: blend=0.50 (中等场次, v8.0默认值)
+    - ELO差200-300: blend=0.35 (较强队→减少平局压缩, 提升方向辨别力)
+    - ELO差>300:   blend=0.20 (碾压场次→最小平局压缩, 让强队概率充分表达)
+
+    预期效果: 300+桶强队概率从47%提升至65-70%, Brier从0.5747降至~0.50
+              200-300桶概率从45%提升至55%, Brier从0.5853降至~0.52
+              总体Brier预计从0.5926降至0.55-0.56
+    """
+    if elo_gap < 100:
+        return 0.60
+    elif elo_gap < 200:
+        return 0.50
+    elif elo_gap < 300:
+        return 0.35
+    else:
+        return 0.20
+
+
+def probability_stretch(probs: Tuple[float, float, float],
+                        threshold: float = 0.40,
+                        stretch_factor: float = 1.5) -> Tuple[float, float, float]:
+    """
+    v9.0 P0-B: 概率拉伸函数 — 解决"概率压缩症"
+
+    v8.0问题: 引擎最大预测概率58.8%, 无法表达高置信度
+    v9.0方案: 对max_prob>40%的概率应用线性拉伸
+
+    公式: if max_prob > threshold:
+              max_prob = threshold + (max_prob - threshold) * stretch_factor
+
+    效果:
+      45% → 47.5%  (微调)
+      50% → 55.0%  (中等拉伸)
+      55% → 62.5%  (显著拉伸)
+      58.8% → 68.2% (接近博彩水平)
+
+    非最大概率按比例压缩以保持归一化
+
+    Args:
+        probs: (home_win, draw, away_win) 概率元组
+        threshold: 拉伸阈值 (默认0.40)
+        stretch_factor: 拉伸倍数 (默认1.5)
+
+    Returns:
+        拉伸后的归一化概率元组
+    """
+    h, d, a = probs
+    max_prob = max(h, d, a)
+
+    if max_prob <= threshold:
+        return h, d, a
+
+    # 拉伸最大概率
+    new_max = threshold + (max_prob - threshold) * stretch_factor
+    delta = new_max - max_prob
+
+    # 从非最大概率中按比例扣除
+    if h == max_prob:
+        other_total = d + a
+        if other_total > 0:
+            d -= delta * (d / other_total)
+            a -= delta * (a / other_total)
+        h = new_max
+    elif d == max_prob:
+        other_total = h + a
+        if other_total > 0:
+            h -= delta * (h / other_total)
+            a -= delta * (a / other_total)
+        d = new_max
+    else:  # a == max_prob
+        other_total = h + d
+        if other_total > 0:
+            h -= delta * (h / other_total)
+            d -= delta * (d / other_total)
+        a = new_max
+
+    # 归一化
+    total = h + d + a
+    if total > 0:
+        return h / total, d / total, a / total
+    return probs
+
+
+def fused_predict(home_elo: float, away_elo: float, venue: str = "neutral",
+                  w_elo: float = 0.45, w_poisson: float = 0.55,
+                  odds_data: Optional[Dict] = None) -> Dict:
+    """
+    融合预测 — v9.0三重升级 (A+B+C)
+
+    v9.0变更:
+    A. 自适应blend_weight — 按ELO差距动态调整 (0.60/0.50/0.35/0.20)
+    B. 概率拉伸函数 — max_prob>40%时线性拉伸1.5x
+    C. 博彩数据融合 — 可选odds_data注入, P_final = w*P_engine + (1-w)*P_odds
+
+    v8.0遗留:
+    - DrawCalibrator: 自适应先验(基于ELO差)
+    - 平局保护: max(h,a)<40%时强制平局≥25%
+
+    Args:
+        home_elo: 主队ELO评分
+        away_elo: 客队ELO评分
+        venue: 场地类型 ("home"/"co_host"/"neutral")
+        w_elo: ELO预测权重 (默认0.45)
+        w_poisson: Poisson预测权重 (默认0.55)
+        odds_data: 可选博彩赔率 {"home": 1.45, "draw": 4.50, "away": 7.00}
+                   如果提供, 将执行v9.0-C博彩融合
     """
     elo_gap = abs(home_elo - away_elo)
 
@@ -278,7 +388,7 @@ def fused_predict(home_elo: float, away_elo: float, venue: str = "neutral",
     final_d /= total
     final_a /= total
 
-    # v8.0: 平局保护 — 阈值从45%降至40%
+    # v8.0: 平局保护 — 阈值40%
     if max(final_h, final_a) < 0.40 and final_d < 0.25:
         deficit = 0.25 - final_d
         final_d = 0.25
@@ -293,14 +403,49 @@ def fused_predict(home_elo: float, away_elo: float, venue: str = "neutral",
         final_d /= total
         final_a /= total
 
-    # v8.0: 自适应DrawCalibrator — blend_weight 0.6→0.50, prior自适应
+    # v9.0 P0-A: 自适应blend_weight (替代v8.0固定0.50)
     bayesian_draw = adaptive_draw_prior(elo_gap)
-    blend_weight = 0.50  # v8.0: 从0.6降至0.50
+    blend_weight = adaptive_blend_weight(elo_gap)  # v9.0: 自适应
     final_d = blend_weight * final_d + (1 - blend_weight) * bayesian_draw
     total = final_h + final_d + final_a
     final_h /= total
     final_d /= total
     final_a /= total
+
+    # v9.0 P0-B: 概率拉伸 (解决概率压缩症)
+    final_h, final_d, final_a = probability_stretch((final_h, final_d, final_a))
+
+    # v9.0 P0-C: 博彩数据融合 (如果提供了赔率数据)
+    odds_fusion_info = None
+    if odds_data and all(k in odds_data for k in ["home", "draw", "away"]):
+        odds_h, odds_d, odds_a = shin_devig(odds_data["home"], odds_data["draw"], odds_data["away"])
+
+        # 按ELO差动态调整融合权重
+        if elo_gap < 100:
+            w_engine, w_odds = 0.80, 0.20  # 均势→引擎平局优势更重要
+        elif elo_gap < 200:
+            w_engine, w_odds = 0.65, 0.35  # 中等→平衡
+        elif elo_gap < 300:
+            w_engine, w_odds = 0.50, 0.50  # 中强→博彩信息更重要
+        else:
+            w_engine, w_odds = 0.65, 0.35  # 碾压→引擎优势区但博彩补充
+
+        fused_h = w_engine * final_h + w_odds * odds_h
+        fused_d = w_engine * final_d + w_odds * odds_d
+        fused_a = w_engine * final_a + w_odds * odds_a
+
+        # 归一化
+        total_f = fused_h + fused_d + fused_a
+        if total_f > 0:
+            final_h = fused_h / total_f
+            final_d = fused_d / total_f
+            final_a = fused_a / total_f
+
+        odds_fusion_info = {
+            "odds_probs": {"home": round(odds_h, 4), "draw": round(odds_d, 4), "away": round(odds_a, 4)},
+            "fusion_weights": {"engine": w_engine, "odds": w_odds},
+            "elo_gap_bucket": "<100" if elo_gap < 100 else ("100-200" if elo_gap < 200 else ("200-300" if elo_gap < 300 else "300+")),
+        }
 
     return {
         "home_win": round(final_h, 4),
@@ -310,6 +455,8 @@ def fused_predict(home_elo: float, away_elo: float, venue: str = "neutral",
         "poisson_pred": {"h": round(pois_h, 4), "d": round(pois_d, 4), "a": round(pois_a, 4)},
         "top_scores": [(s, round(p, 4)) for s, p in top_scores],
         "elo_gap": elo_gap,
+        "blend_weight": round(blend_weight, 2),
+        "odds_fusion": odds_fusion_info,
     }
 
 
@@ -396,8 +543,16 @@ def run_full_calibration():
         else:
             result = "draw"
 
-        # 引擎预测
-        pred = fused_predict(h_elo, a_elo, venue)
+        # v9.0-C: 获取博彩数据并传入fused_predict
+        odds_entry = odds_data.get(str(mid), {})
+        odds_for_predict = None
+        if odds_entry and "odds" in odds_entry and odds_entry["odds"]:
+            o = odds_entry["odds"]
+            if all(k in o for k in ["home", "draw", "away"]):
+                odds_for_predict = o
+
+        # 引擎预测 (v9.0: 含博彩融合)
+        pred = fused_predict(h_elo, a_elo, venue, odds_data=odds_for_predict)
 
         # 方向正确性
         max_prob = max(pred["home_win"], pred["draw"], pred["away_win"])
@@ -459,6 +614,8 @@ def run_full_calibration():
             "rps": round(rps, 4),
             "score_hit": score_hit,
             "score_rank": score_rank,
+            "blend_weight": pred.get("blend_weight"),
+            "odds_fusion": pred.get("odds_fusion"),
             "odds_probs": odds_probs,
             "odds_brier": round(odds_brier, 4) if odds_brier else None,
             "odds_rps": round(odds_rps, 4) if odds_rps else None,
@@ -655,7 +812,7 @@ def run_full_calibration():
 def format_report(results, report):
     lines = []
     lines.append("=" * 70)
-    lines.append("  2026世界杯 48场全面校准分析报告 (v8.0)")
+    lines.append("  2026世界杯 48场全面校准分析报告 (v9.0)")
     lines.append("=" * 70)
     lines.append("")
 
